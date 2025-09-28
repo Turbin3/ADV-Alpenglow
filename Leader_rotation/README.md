@@ -26,4 +26,6 @@
 
 ![alt text](execution_trace.png)
 
+### Temporal Properties
 
+![alt text](temporal_properties.png)
