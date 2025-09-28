@@ -1,9 +1,8 @@
 ---------------------------- MODULE alpenglowCertificates ----------------------------
-(***************************************************************************)
-(* TLA+ specification for Solana Alpenglow consensus protocol focusing on  *)
-(* certificate generation and aggregation as described in the whitepaper   *)
-(* sections 2.4 and 2.5                                                   *)
-(***************************************************************************)
+(*
+ * Alpenglow Consensus Protocol - Certificate Generation
+ * Based on Solana Alpenglow whitepaper sections 2.4 and 2.5
+ *)
 
 EXTENDS Naturals, FiniteSets, Sequences, TLC
 

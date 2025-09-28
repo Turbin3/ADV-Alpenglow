@@ -1,0 +1,127 @@
+digraph AlpenglowConsensus {
+    // Graph settings
+    rankdir=TB;
+    size="12,16";
+    dpi=300;
+    bgcolor=white;
+    
+    // Node styles
+    node [shape=box, style=filled, fontname="Arial", fontsize=10];
+    edge [fontname="Arial", fontsize=8];
+    
+    // Color scheme
+    init [fillcolor=lightblue, label="Initial State\ntime=0, pools empty\nstake: n1=34%, n2=34%, n3=32%"];
+    
+    // Voting states
+    voting1 [fillcolor=lightgreen, label="NotarVote Phase\nAccumulating votes\nfor blocks"];
+    
+    voting2 [fillcolor=lightgreen, label="SkipVote Phase\nNodes vote to skip\nif no valid block"];
+    
+    voting3 [fillcolor=lightgreen, label="FinalVote Phase\n(After notarization)\nSecond round voting"];
+    
+    // Certificate generation states  
+    cert_fast [fillcolor=gold, label="Fast Finalization Cert\nStake ≥ 60%\nSingle round"];
+    
+    cert_notar [fillcolor=orange, label="Notarization Cert\nStake ≥ 40%\nRequires second round"];
+    
+    cert_skip [fillcolor=gray90, label="Skip Certificate\nMajority skip votes\nNo block for slot"];
+    
+    cert_final [fillcolor=orange, label="Finalization Cert\n(After notarization)\nFinal round complete"];
+    
+    // Finalization states
+    fast_final [fillcolor=green, label="Fast Finalized\nBlock finalized\nvia fast path"];
+    
+    slow_final [fillcolor=darkgreen, label="Slow Finalized\nBlock finalized\nvia slow path"];
+    
+    skipped [fillcolor=lightgray, label="Slot Skipped\nNo block finalized\nMove to next slot"];
+    
+    // Network states
+    network1 [fillcolor=lightyellow, label="Network Actions\nMessage delivery\nPartition management"];
+    
+    time1 [fillcolor=lightcyan, label="Time Advancement\nGlobal time progress\nGST tracking"];
+    
+    leader1 [fillcolor=lightpink, label="Leader Rotation\n(Post-GST)\nRound progression"];
+    
+    // Main flow transitions
+    init -> voting1 [label="CastNotarVote\n(node, slot, block)"];
+    init -> voting2 [label="CastSkipVote\n(node, slot)"];
+    
+    voting1 -> cert_fast [label="GenerateFastFinalizationCert\nStake ≥ 60%"];
+    voting1 -> cert_notar [label="GenerateNotarizationCert\nStake ≥ 40%"];
+    voting1 -> voting1 [label="Continue voting\nThreshold not met"];
+    
+    voting2 -> cert_skip [label="GenerateSkipCert\nMajority skip votes"];
+    voting2 -> voting2 [label="Continue skip voting"];
+    
+    // Certificate to finalization
+    cert_fast -> fast_final [label="FastFinalizeBlock\nImmediate finalization"];
+    
+    cert_notar -> voting3 [label="Await FinalVotes\nSecond round"];
+    voting3 -> cert_final [label="GenerateFinalizationCert\nFinal votes ≥ 40%"];
+    cert_final -> slow_final [label="SlowFinalizeBlock\nTwo-round finalization"];
+    
+    cert_skip -> skipped [label="Block skipped\nNo finalization"];
+    
+    // Concurrent network actions
+    init -> network1 [label="NetworkActions", style=dashed];
+    voting1 -> network1 [label="NetworkActions", style=dashed];
+    voting2 -> network1 [label="NetworkActions", style=dashed];
+    voting3 -> network1 [label="NetworkActions", style=dashed];
+    network1 -> network1 [label="Continuous\nnetwork management", style=dashed];
+    
+    // Time management
+    init -> time1 [label="AdvanceTime", style=dotted];
+    voting1 -> time1 [label="AdvanceTime", style=dotted];
+    voting2 -> time1 [label="AdvanceTime", style=dotted]; 
+    voting3 -> time1 [label="AdvanceTime", style=dotted];
+    time1 -> time1 [label="Time progression\nbounded ≤ 15", style=dotted];
+    
+    // Leader rotation (post-GST)
+    time1 -> leader1 [label="RotateLeader\ntime ≥ 2", style=dotted];
+    leader1 -> leader1 [label="Round progression\nbounded ≤ 5", style=dotted];
+    
+    // Byzantine actions (shown as self-loops)
+    voting1 -> voting1 [label="ByzantineActions\nEquivocation/Malicious", color=red, style=dashed];
+    voting2 -> voting2 [label="ByzantineActions\nEquivocation/Malicious", color=red, style=dashed];
+    voting3 -> voting3 [label="ByzantineActions\nEquivocation/Malicious", color=red, style=dashed];
+    
+    // Fallback voting paths
+    voting1 -> voting1 [label="CastNotarFallbackVote\nFallback mechanism"];
+    voting2 -> voting2 [label="CastSkipFallbackVote\nFallback mechanism"];
+    
+    // Final states
+    fast_final [fillcolor=green, shape=doublecircle];
+    slow_final [fillcolor=darkgreen, shape=doublecircle];
+    skipped [fillcolor=lightgray, shape=doublecircle];
+    
+    // Subgraph for legend
+    subgraph cluster_legend {
+        label="Legend";
+        style=dashed;
+        
+        leg_main [shape=box, fillcolor=lightblue, label="Main Protocol Flow"];
+        leg_network [shape=box, fillcolor=lightyellow, label="Network Actions", style=dashed];
+        leg_time [shape=box, fillcolor=lightcyan, label="Time Management", style=dotted];
+        leg_byzantine [shape=box, fillcolor=white, label="Byzantine Actions", color=red, style=dashed];
+        
+        leg_main -> leg_network [style=invis];
+        leg_network -> leg_time [style=invis];
+        leg_time -> leg_byzantine [style=invis];
+    }
+    
+    // Threshold annotations
+    subgraph cluster_thresholds {
+        label="Certificate Thresholds";
+        style=filled;
+        fillcolor=lightyellow;
+        
+        th1 [shape=plaintext, label="Fast Finalization: ≥60% stake"];
+        th2 [shape=plaintext, label="Notarization: ≥40% stake"]; 
+        th3 [shape=plaintext, label="Skip: Majority skip votes"];
+        th4 [shape=plaintext, label="Finalization: ≥40% stake"];
+        
+        th1 -> th2 [style=invis];
+        th2 -> th3 [style=invis];
+        th3 -> th4 [style=invis];
+    }
+}

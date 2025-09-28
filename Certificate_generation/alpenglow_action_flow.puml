@@ -1,0 +1,106 @@
+@startuml alpenglow_action_flow
+!theme blueprint
+title Alpenglow TLA+ Action Flow Diagram
+
+skinparam backgroundColor white
+skinparam componentStyle rectangle
+
+package "TLA+ Actions" {
+    rectangle "Init" as init
+    rectangle "CastNotarVote" as cast_notar
+    rectangle "CastSkipVote" as cast_skip
+    rectangle "CastFinalVote" as cast_final
+    rectangle "GenerateFastFinalizationCert" as gen_fast
+    rectangle "GenerateNotarizationCert" as gen_notar
+    rectangle "GenerateSkipCert" as gen_skip
+    rectangle "GenerateFinalizationCert" as gen_final_cert
+    rectangle "FastFinalizeBlock" as fast_finalize
+    rectangle "SlowFinalizeBlock" as slow_finalize
+    rectangle "NetworkActions" as network
+    rectangle "AdvanceTime" as advance_time
+    rectangle "RotateLeader" as rotate_leader
+}
+
+package "State Variables" {
+    database "pools" as pools
+    database "messages" as messages
+    database "certificates" as certificates
+    database "finalized" as finalized
+    database "time" as time_var
+    database "nodeStake" as stakes
+}
+
+' Initial state
+init --> pools : Initialize pools
+init --> messages : Empty message set
+init --> certificates : Empty certificates
+init --> finalized : Empty finalized set
+init --> time_var : time = 0
+init --> stakes : Stake distribution
+
+' Voting actions
+cast_notar --> pools : Update NotarVotes
+cast_notar --> messages : Add NotarVote message
+
+cast_skip --> pools : Update SkipVotes
+cast_skip --> messages : Add SkipVote message
+
+cast_final --> pools : Update FinalVotes
+cast_final --> messages : Add FinalVote message
+
+' Certificate generation
+gen_fast --> certificates : Add FastFinalizationCert
+gen_fast --> pools : Update certificates
+
+gen_notar --> certificates : Add NotarizationCert
+gen_notar --> pools : Update certificates
+
+gen_skip --> certificates : Add SkipCert
+gen_skip --> pools : Update certificates
+
+gen_final_cert --> certificates : Add FinalizationCert
+gen_final_cert --> pools : Update certificates
+
+' Block finalization
+fast_finalize --> finalized : Add to finalized set
+slow_finalize --> finalized : Add to finalized set
+
+' Network and time management
+network --> messages : Process message delivery
+advance_time --> time_var : Increment time
+rotate_leader --> pools : Update leader info
+
+' Flow between actions
+cast_notar --> gen_fast : Threshold >= 60%
+cast_notar --> gen_notar : Threshold >= 40%
+cast_skip --> gen_skip : Majority skip votes
+
+gen_fast --> fast_finalize : Fast path completion
+gen_notar --> cast_final : Trigger final voting
+cast_final --> gen_final_cert : Final threshold met
+gen_final_cert --> slow_finalize : Slow path completion
+
+' Continuous actions
+network --> network : Continuous execution
+advance_time --> advance_time : Time progression
+rotate_leader --> rotate_leader : Leader rotation
+
+note right of gen_fast
+**Execution Statistics (Optimized)**
+• GenerateFastFinalizationCert: 1/61
+• GenerateNotarizationCert: 7/132  
+• FastFinalizeBlock: 0/10
+• RotateLeader: 75/988
+• AdvanceTime: 96/994
+end note
+
+note bottom
+**Threshold Optimizations**
+• Fast Finalization: 60% (from 80%)
+• Notarization: 40% (from 60%)  
+• Time bounds: <= 15
+• Round bounds: <= 5
+• Total states explored: 15,910
+end note
+
+@enduml

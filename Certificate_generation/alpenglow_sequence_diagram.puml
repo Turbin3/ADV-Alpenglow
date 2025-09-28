@@ -1,0 +1,73 @@
+@startuml alpenglow_sequence_diagram
+!theme blueprint
+title Alpenglow Consensus Protocol - Certificate Generation Flow
+
+actor "Block Producer" as BP
+participant "Node n1 (34%)" as N1
+participant "Node n2 (34%)" as N2  
+participant "Node n3 (32%)" as N3
+participant "Consensus Layer" as CL
+
+== Block Proposal Phase ==
+BP -> N1: Propose Block(slot=s1, block=b1)
+BP -> N2: Propose Block(slot=s1, block=b1) 
+BP -> N3: Propose Block(slot=s1, block=b1)
+
+== Voting Phase ==
+note over N1, N3: Nodes evaluate block and cast votes
+
+N1 -> CL: CastNotarVote(s1, b1) [34% stake]
+N2 -> CL: CastNotarVote(s1, b1) [34% stake]
+N3 -> CL: CastNotarVote(s1, b1) [32% stake]
+
+note over CL: Total notarization votes: 100% stake
+
+== Certificate Generation (Threshold Met) ==
+alt Fast Finalization Path (≥60% stake reached)
+    CL -> CL: GenerateFastFinalizationCert(s1, b1)
+    note right: 100% ≥ 60% threshold met\nFast finalization possible
+    
+    CL -> CL: FastFinalizeBlock(s1, b1)
+    note right: Block finalized via fast path
+
+else Slow Finalization Path (≥40% stake reached)
+    CL -> CL: GenerateNotarizationCert(s1, b1)
+    note right: 100% ≥ 40% threshold met\nNotarization certificate generated
+    
+    == Second Voting Round ==
+    N1 -> CL: CastFinalVote(s1, b1) [34% stake]
+    N2 -> CL: CastFinalVote(s1, b1) [34% stake]
+    N3 -> CL: CastFinalVote(s1, b1) [32% stake]
+    
+    CL -> CL: GenerateFinalizationCert(s1, b1) 
+    note right: Final votes ≥ 40% threshold
+    
+    CL -> CL: SlowFinalizeBlock(s1, b1)
+    note right: Block finalized via slow path
+end
+
+== Network Actions ==
+loop Continuous Network Management
+    CL -> CL: NetworkActions()
+    note right: Handle message delivery\nManage network partitions\nProcess byzantine behavior
+end
+
+== Time Progression ==
+loop Time Advancement
+    CL -> CL: AdvanceTime()
+    note right: Global state time: GST = 3\nCurrent time bounded: ≤ 15
+    
+    alt After GST (time ≥ 3)
+        CL -> CL: RotateLeader()
+        note right: Leader rotation in post-GST\nRound progression: ≤ 5
+    end
+end
+
+== Byzantine Fault Tolerance ==
+note over N1, N3: Protocol tolerates ≤20% Byzantine stake\nSafety properties maintained with 100% honest stake
+
+== Final State ==
+CL -> BP: Block(s1, b1) Finalized
+note over BP: Finalization achieved via:\n• Fast path: min(δ60%, single round)\n• Slow path: min(2×δ40%, two rounds)
+
+@enduml
