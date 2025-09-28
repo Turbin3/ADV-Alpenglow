@@ -2,17 +2,17 @@
 TLC2 Version 2.20 of Day Month 20?? (rev: 4c54d98)
 @!@!@ENDMSG 2262 @!@!@
 @!@!@STARTMSG 2187:0 @!@!@
-Running breadth-first search Model-Checking with fp 50 and seed 1189227486753083990 with 1 worker on 16 cores with 7097MB heap and 64MB offheap memory [pid: 63523] (Linux 6.16.8-200.fc42.x86_64 amd64, Red Hat, Inc. 21.0.8 x86_64, MSBDiskFPSet, DiskStateQueue).
+Running breadth-first search Model-Checking with fp 94 and seed -8182284138518878026 with 1 worker on 16 cores with 7097MB heap and 64MB offheap memory [pid: 65170] (Linux 6.16.8-200.fc42.x86_64 amd64, Red Hat, Inc. 21.0.8 x86_64, MSBDiskFPSet, DiskStateQueue).
 @!@!@ENDMSG 2187 @!@!@
 @!@!@STARTMSG 2220:0 @!@!@
 Starting SANY...
 @!@!@ENDMSG 2220 @!@!@
 Parsing file /home/apaar/code/tla+/Leader_rotation/LeaderRotation.tla
-Parsing file /tmp/tlc-6142178170705133869/Integers.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
-Parsing file /tmp/tlc-6142178170705133869/Sequences.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
-Parsing file /tmp/tlc-6142178170705133869/FiniteSets.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
-Parsing file /tmp/tlc-6142178170705133869/TLC.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
-Parsing file /tmp/tlc-6142178170705133869/Naturals.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-14806722741354619413/Integers.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Parsing file /tmp/tlc-14806722741354619413/Sequences.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-14806722741354619413/FiniteSets.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-14806722741354619413/TLC.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-14806722741354619413/Naturals.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
 Semantic processing of module Naturals
 Semantic processing of module Integers
 Semantic processing of module Sequences
@@ -24,7 +24,7 @@ Linting of module LeaderRotation
 SANY finished.
 @!@!@ENDMSG 2219 @!@!@
 @!@!@STARTMSG 2185:0 @!@!@
-Starting... (2025-09-29 03:46:52)
+Starting... (2025-09-29 04:02:51)
 @!@!@ENDMSG 2185 @!@!@
 @!@!@STARTMSG 2212:0 @!@!@
 Implied-temporal checking--satisfiability problem has 14 branches.
@@ -33,28 +33,28 @@ Implied-temporal checking--satisfiability problem has 14 branches.
 Computing initial states...
 @!@!@ENDMSG 2189 @!@!@
 @!@!@STARTMSG 2190:0 @!@!@
-Finished computing initial states: 1 distinct state generated at 2025-09-29 03:46:53.
+Finished computing initial states: 1 distinct state generated at 2025-09-29 04:02:51.
 @!@!@ENDMSG 2190 @!@!@
 @!@!@STARTMSG 2192:0 @!@!@
-Checking 14 branches of temporal properties for the current state space with 13954 total distinct states at (2025-09-29 03:46:56)
+Checking 14 branches of temporal properties for the current state space with 15384 total distinct states at (2025-09-29 04:02:54)
 @!@!@ENDMSG 2192 @!@!@
 @!@!@STARTMSG 2267:0 @!@!@
-Finished checking temporal properties in 00s at 2025-09-29 03:46:56
+Finished checking temporal properties in 00s at 2025-09-29 04:02:55
 @!@!@ENDMSG 2267 @!@!@
 @!@!@STARTMSG 2200:0 @!@!@
-Progress(6) at 2025-09-29 03:46:56: 5,216 states generated (5,216 s/min), 1,541 distinct states found (1,541 ds/min), 947 states left on queue.
+Progress(6) at 2025-09-29 04:02:55: 5,895 states generated (5,895 s/min), 1,670 distinct states found (1,670 ds/min), 994 states left on queue.
 @!@!@ENDMSG 2200 @!@!@
 @!@!@STARTMSG 2192:0 @!@!@
-Checking 14 branches of temporal properties for the current state space with 303657 total distinct states at (2025-09-29 03:47:56)
+Checking 14 branches of temporal properties for the current state space with 328732 total distinct states at (2025-09-29 04:03:55)
 @!@!@ENDMSG 2192 @!@!@
 @!@!@STARTMSG 2267:0 @!@!@
-Finished checking temporal properties in 01s at 2025-09-29 03:47:58
+Finished checking temporal properties in 02s at 2025-09-29 04:03:57
 @!@!@ENDMSG 2267 @!@!@
 @!@!@STARTMSG 2200:0 @!@!@
-Progress(11) at 2025-09-29 03:47:58: 140,055 states generated (134,839 s/min), 28,760 distinct states found (27,219 ds/min), 11,694 states left on queue.
+Progress(11) at 2025-09-29 04:03:57: 152,128 states generated (146,233 s/min), 31,065 distinct states found (29,395 ds/min), 12,512 states left on queue.
 @!@!@ENDMSG 2200 @!@!@
 @!@!@STARTMSG 2201:0 @!@!@
-The coverage statistics at 2025-09-29 03:47:58 (see https://explain.tlapl.us/module-coverage-statistics for how to interpret the following statistics).
+The coverage statistics at 2025-09-29 04:03:57 (see https://explain.tlapl.us/module-coverage-statistics for how to interpret the following statistics).
 @!@!@ENDMSG 2201 @!@!@
 @!@!@STARTMSG 2779:0 @!@!@
 <epoch line 30, col 5 to line 30, col 9 of module LeaderRotation>: 1
@@ -72,7 +72,7 @@ The coverage statistics at 2025-09-29 03:47:58 (see https://explain.tlapl.us/mod
 <windowStarts line 33, col 5 to line 33, col 16 of module LeaderRotation>: 1
 @!@!@ENDMSG 2779 @!@!@
 @!@!@STARTMSG 2779:0 @!@!@
-<blocks line 34, col 5 to line 34, col 10 of module LeaderRotation>: 272
+<blocks line 34, col 5 to line 34, col 10 of module LeaderRotation>: 136
 @!@!@ENDMSG 2779 @!@!@
 @!@!@STARTMSG 2779:0 @!@!@
 <timeoutExtension line 37, col 5 to line 37, col 20 of module LeaderRotation>: 10
@@ -84,10 +84,10 @@ The coverage statistics at 2025-09-29 03:47:58 (see https://explain.tlapl.us/mod
 <parentReady line 35, col 5 to line 35, col 15 of module LeaderRotation>: 3
 @!@!@ENDMSG 2779 @!@!@
 @!@!@STARTMSG 2779:0 @!@!@
-<finalized line 38, col 5 to line 38, col 13 of module LeaderRotation>: 116
+<finalized line 38, col 5 to line 38, col 13 of module LeaderRotation>: 139
 @!@!@ENDMSG 2779 @!@!@
 @!@!@STARTMSG 2779:0 @!@!@
-<slotState line 40, col 5 to line 40, col 13 of module LeaderRotation>: 862
+<slotState line 40, col 5 to line 40, col 13 of module LeaderRotation>: 701
 @!@!@ENDMSG 2779 @!@!@
 @!@!@STARTMSG 2773:0 @!@!@
 <Init line 80, col 1 to line 80, col 4 of module LeaderRotation>: 1:1
@@ -150,238 +150,238 @@ The coverage statistics at 2025-09-29 03:47:58 (see https://explain.tlapl.us/mod
   ||line 91, col 27 to line 91, col 36 of module LeaderRotation: 1
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2772:0 @!@!@
-<EmitParentReady line 96, col 1 to line 96, col 18 of module LeaderRotation>: 33:11065
+<EmitParentReady line 96, col 1 to line 96, col 18 of module LeaderRotation>: 33:11636
 @!@!@ENDMSG 2772 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 97, col 8 to line 97, col 25 of module LeaderRotation: 146374
+  line 97, col 8 to line 97, col 25 of module LeaderRotation: 158727
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 97, col 8 to line 97, col 8 of module LeaderRotation: 136888
+  |line 97, col 8 to line 97, col 8 of module LeaderRotation: 148792
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 97, col 14 to line 97, col 25 of module LeaderRotation: 136888
+  |line 97, col 14 to line 97, col 25 of module LeaderRotation: 148792
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 98, col 8 to line 98, col 22 of module LeaderRotation: 43708
+  line 98, col 8 to line 98, col 22 of module LeaderRotation: 47141
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 98, col 9 to line 98, col 22 of module LeaderRotation: 34222
+  |line 98, col 9 to line 98, col 22 of module LeaderRotation: 37198
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 99, col 11 to line 99, col 15 of module LeaderRotation: 21182
+  line 99, col 11 to line 99, col 15 of module LeaderRotation: 21898
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 99, col 11 to line 99, col 11 of module LeaderRotation: 17087
+  |line 99, col 11 to line 99, col 11 of module LeaderRotation: 17803
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 100, col 33 to line 100, col 38 of module LeaderRotation: 6970
+  line 100, col 33 to line 100, col 38 of module LeaderRotation: 7541
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 100, col 21 to line 100, col 29 of module LeaderRotation: 17087
+  line 100, col 21 to line 100, col 29 of module LeaderRotation: 17803
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 101, col 8 to line 101, col 54 of module LeaderRotation: 11065
+  line 101, col 8 to line 101, col 54 of module LeaderRotation: 11636
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 103, col 8 to line 105, col 45 of module LeaderRotation: 11065
+  line 103, col 8 to line 105, col 45 of module LeaderRotation: 11636
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2775:0 @!@!@
-  |line 103, col 21 to line 105, col 45 of module LeaderRotation: 11065:88520
+  |line 103, col 21 to line 105, col 45 of module LeaderRotation: 11636:93088
 @!@!@ENDMSG 2775 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 103, col 31 to line 103, col 40 of module LeaderRotation: 11065
+  ||line 103, col 31 to line 103, col 40 of module LeaderRotation: 11636
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 106, col 8 to line 107, col 76 of module LeaderRotation: 11065
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2772:0 @!@!@
-<ProduceBlock line 111, col 1 to line 111, col 15 of module LeaderRotation (114 5 120 76)>: 488:34572
-@!@!@ENDMSG 2772 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  line 114, col 8 to line 114, col 31 of module LeaderRotation: 34572
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  |line 114, col 8 to line 114, col 18 of module LeaderRotation: 136888
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  |line 114, col 20 to line 114, col 30 of module LeaderRotation: 136888
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  line 115, col 8 to line 115, col 33 of module LeaderRotation: 103112
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  |line 115, col 8 to line 115, col 19 of module LeaderRotation: 68540
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  line 116, col 8 to line 116, col 26 of module LeaderRotation: 69144
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  |line 116, col 9 to line 116, col 26 of module LeaderRotation: 34572
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  line 117, col 8 to line 117, col 53 of module LeaderRotation: 34572
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  line 118, col 8 to line 118, col 57 of module LeaderRotation: 34572
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  line 119, col 8 to line 120, col 76 of module LeaderRotation: 34572
+  line 106, col 8 to line 107, col 76 of module LeaderRotation: 11636
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2772:0 @!@!@
-<TimeoutSlot line 123, col 1 to line 123, col 14 of module LeaderRotation>: 495:41379
+<ProduceBlock line 111, col 1 to line 111, col 15 of module LeaderRotation (114 5 120 76)>: 491:39230
 @!@!@ENDMSG 2772 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 124, col 8 to line 124, col 31 of module LeaderRotation: 178267
+  line 114, col 8 to line 114, col 31 of module LeaderRotation: 39230
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 124, col 8 to line 124, col 19 of module LeaderRotation: 136888
+  |line 114, col 8 to line 114, col 18 of module LeaderRotation: 148792
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 125, col 8 to line 125, col 26 of module LeaderRotation: 82758
+  |line 114, col 20 to line 114, col 30 of module LeaderRotation: 148792
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 125, col 9 to line 125, col 26 of module LeaderRotation: 41379
+  line 115, col 8 to line 115, col 33 of module LeaderRotation: 116810
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 126, col 8 to line 126, col 55 of module LeaderRotation: 41379
+  |line 115, col 8 to line 115, col 19 of module LeaderRotation: 77580
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 127, col 8 to line 128, col 76 of module LeaderRotation: 41379
+  line 116, col 8 to line 116, col 26 of module LeaderRotation: 78460
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 116, col 9 to line 116, col 26 of module LeaderRotation: 39230
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 117, col 8 to line 117, col 53 of module LeaderRotation: 39230
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 118, col 8 to line 118, col 57 of module LeaderRotation: 39230
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 119, col 8 to line 120, col 76 of module LeaderRotation: 39230
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2772:0 @!@!@
-<ExtendTimeouts line 131, col 1 to line 131, col 14 of module LeaderRotation (135 5 139 69)>: 7574:14997
+<TimeoutSlot line 123, col 1 to line 123, col 14 of module LeaderRotation>: 495:43020
 @!@!@ENDMSG 2772 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 133, col 29 to line 133, col 46 of module LeaderRotation: 94534
+  line 124, col 8 to line 124, col 31 of module LeaderRotation: 191812
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 133, col 29 to line 133, col 29 of module LeaderRotation: 49543
+  |line 124, col 8 to line 124, col 19 of module LeaderRotation: 148792
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 133, col 38 to line 133, col 46 of module LeaderRotation: 49543
+  line 125, col 8 to line 125, col 26 of module LeaderRotation: 86040
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 132, col 36 to line 132, col 82 of module LeaderRotation: 17112
+  |line 125, col 9 to line 125, col 26 of module LeaderRotation: 43020
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 136, col 8 to line 137, col 64 of module LeaderRotation: 14998
+  line 126, col 8 to line 126, col 55 of module LeaderRotation: 43020
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 127, col 8 to line 128, col 76 of module LeaderRotation: 43020
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<ExtendTimeouts line 131, col 1 to line 131, col 14 of module LeaderRotation (135 5 139 69)>: 8167:16242
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 133, col 29 to line 133, col 46 of module LeaderRotation: 102527
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 133, col 29 to line 133, col 29 of module LeaderRotation: 53801
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 133, col 38 to line 133, col 46 of module LeaderRotation: 53801
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 132, col 36 to line 132, col 82 of module LeaderRotation: 18599
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 136, col 8 to line 137, col 64 of module LeaderRotation: 16242
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2775:0 @!@!@
-  |line 136, col 28 to line 137, col 64 of module LeaderRotation: 14998:119984
+  |line 136, col 28 to line 137, col 64 of module LeaderRotation: 16242:129936
 @!@!@ENDMSG 2775 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 136, col 35 to line 136, col 44 of module LeaderRotation: 14998
+  ||line 136, col 35 to line 136, col 44 of module LeaderRotation: 16242
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 138, col 8 to line 139, col 69 of module LeaderRotation: 14997
+  line 138, col 8 to line 139, col 69 of module LeaderRotation: 16242
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2772:0 @!@!@
-<FinalizeBlock line 142, col 1 to line 142, col 16 of module LeaderRotation>: 2859:20692
+<FinalizeBlock line 142, col 1 to line 142, col 16 of module LeaderRotation>: 3081:23163
 @!@!@ENDMSG 2772 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 143, col 8 to line 143, col 25 of module LeaderRotation: 157588
+  line 143, col 8 to line 143, col 25 of module LeaderRotation: 171955
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 143, col 8 to line 143, col 16 of module LeaderRotation: 136896
+  |line 143, col 8 to line 143, col 16 of module LeaderRotation: 148792
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 144, col 8 to line 144, col 25 of module LeaderRotation: 54663
+  line 144, col 8 to line 144, col 25 of module LeaderRotation: 61513
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 144, col 8 to line 144, col 8 of module LeaderRotation: 33971
+  |line 144, col 8 to line 144, col 8 of module LeaderRotation: 38350
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 144, col 17 to line 144, col 25 of module LeaderRotation: 33971
+  |line 144, col 17 to line 144, col 25 of module LeaderRotation: 38350
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 145, col 8 to line 145, col 38 of module LeaderRotation: 20692
+  line 145, col 8 to line 145, col 38 of module LeaderRotation: 23163
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 145, col 21 to line 145, col 38 of module LeaderRotation: 20692
+  |line 145, col 21 to line 145, col 38 of module LeaderRotation: 23163
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 145, col 21 to line 145, col 29 of module LeaderRotation: 20692
+  ||line 145, col 21 to line 145, col 29 of module LeaderRotation: 23163
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2775:0 @!@!@
-  ||line 145, col 36 to line 145, col 38 of module LeaderRotation: 20692:1419458
+  ||line 145, col 36 to line 145, col 38 of module LeaderRotation: 23163:1423518
 @!@!@ENDMSG 2775 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 145, col 37 to line 145, col 37 of module LeaderRotation: 20692
+  |||line 145, col 37 to line 145, col 37 of module LeaderRotation: 23163
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 146, col 8 to line 147, col 76 of module LeaderRotation: 20692
+  line 146, col 8 to line 147, col 76 of module LeaderRotation: 23163
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2772:0 @!@!@
-<AdvanceSlot line 164, col 1 to line 164, col 11 of module LeaderRotation>: 17055:17100
+<AdvanceSlot line 164, col 1 to line 164, col 11 of module LeaderRotation>: 18542:18587
 @!@!@ENDMSG 2772 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 165, col 8 to line 165, col 28 of module LeaderRotation: 17100
+  line 165, col 8 to line 165, col 28 of module LeaderRotation: 18587
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 165, col 8 to line 165, col 18 of module LeaderRotation: 17112
+  |line 165, col 8 to line 165, col 18 of module LeaderRotation: 18599
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 165, col 22 to line 165, col 28 of module LeaderRotation: 17112
+  |line 165, col 22 to line 165, col 28 of module LeaderRotation: 18599
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 166, col 8 to line 166, col 37 of module LeaderRotation: 17100
+  line 166, col 8 to line 166, col 37 of module LeaderRotation: 18587
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 167, col 8 to line 168, col 87 of module LeaderRotation: 17100
+  line 167, col 8 to line 168, col 87 of module LeaderRotation: 18587
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2772:0 @!@!@
 <Next line 171, col 1 to line 171, col 4 of module LeaderRotation (176 8 176 49)>: 257:659
 @!@!@ENDMSG 2772 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 155, col 8 to line 155, col 25 of module LeaderRotation: 34883
+  line 155, col 8 to line 155, col 25 of module LeaderRotation: 37857
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 155, col 8 to line 155, col 8 of module LeaderRotation: 34224
+  |line 155, col 8 to line 155, col 8 of module LeaderRotation: 37198
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 155, col 14 to line 155, col 25 of module LeaderRotation: 34224
+  |line 155, col 14 to line 155, col 25 of module LeaderRotation: 37198
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 153, col 52 to line 153, col 72 of module LeaderRotation: 53055
+  line 153, col 52 to line 153, col 72 of module LeaderRotation: 56533
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 153, col 52 to line 153, col 63 of module LeaderRotation: 50419
+  |line 153, col 52 to line 153, col 63 of module LeaderRotation: 53897
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 153, col 36 to line 153, col 48 of module LeaderRotation: 34224
+  line 153, col 36 to line 153, col 48 of module LeaderRotation: 37198
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 152, col 26 to line 152, col 41 of module LeaderRotation: 34224
+  |line 152, col 26 to line 152, col 41 of module LeaderRotation: 37198
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 63, col 21 to line 63, col 34 of module LeaderRotation: 34224
+  ||line 63, col 21 to line 63, col 34 of module LeaderRotation: 37198
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 53, col 24 to line 53, col 49 of module LeaderRotation: 34224
+  |||line 53, col 24 to line 53, col 49 of module LeaderRotation: 37198
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2775:0 @!@!@
-  |||line 54, col 8 to line 54, col 50 of module LeaderRotation: 34224:171120
+  |||line 54, col 8 to line 54, col 50 of module LeaderRotation: 37198:185990
 @!@!@ENDMSG 2775 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 136896
+  ||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 148792
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 34224
+  ||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 37198
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 63, col 33 to line 63, col 33 of module LeaderRotation: 34224
+  |||line 63, col 33 to line 63, col 33 of module LeaderRotation: 37198
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 152, col 40 to line 152, col 40 of module LeaderRotation: 34224
+  ||line 152, col 40 to line 152, col 40 of module LeaderRotation: 37198
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
   line 157, col 8 to line 157, col 28 of module LeaderRotation: 659
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 157, col 8 to line 157, col 17 of module LeaderRotation: 907
+  |line 157, col 8 to line 157, col 17 of module LeaderRotation: 917
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 157, col 22 to line 157, col 28 of module LeaderRotation: 907
+  |line 157, col 22 to line 157, col 28 of module LeaderRotation: 917
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
   line 158, col 8 to line 158, col 26 of module LeaderRotation: 1550
@@ -396,641 +396,626 @@ The coverage statistics at 2025-09-29 03:47:58 (see https://explain.tlapl.us/mod
   line 160, col 8 to line 161, col 70 of module LeaderRotation: 659
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 176, col 48 to line 176, col 48 of module LeaderRotation: 34224
+  line 176, col 48 to line 176, col 48 of module LeaderRotation: 37198
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 176, col 17 to line 176, col 28 of module LeaderRotation: 17112
+  line 176, col 17 to line 176, col 28 of module LeaderRotation: 18599
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2774:0 @!@!@
 <TypeInvariant line 66, col 1 to line 66, col 13 of module LeaderRotation>
 @!@!@ENDMSG 2774 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 67, col 5 to line 77, col 85 of module LeaderRotation: 28762
+  line 67, col 5 to line 77, col 85 of module LeaderRotation: 31067
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2774:0 @!@!@
 <LeaderUniqueness line 190, col 1 to line 190, col 16 of module LeaderRotation>
 @!@!@ENDMSG 2774 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 191, col 5 to line 194, col 62 of module LeaderRotation: 28762
+  line 191, col 5 to line 194, col 62 of module LeaderRotation: 31067
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 192, col 9 to line 194, col 62 of module LeaderRotation: 230096
+  |line 192, col 9 to line 194, col 62 of module LeaderRotation: 248536
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 193, col 13 to line 194, col 62 of module LeaderRotation: 230096
+  ||line 193, col 13 to line 194, col 62 of module LeaderRotation: 248536
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 193, col 16 to line 193, col 36 of module LeaderRotation: 230096
+  |||line 193, col 16 to line 193, col 36 of module LeaderRotation: 248536
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 194, col 16 to line 194, col 62 of module LeaderRotation: 230096
+  |||line 194, col 16 to line 194, col 62 of module LeaderRotation: 248537
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 194, col 33 to line 194, col 62 of module LeaderRotation: 460192
+  ||||line 194, col 33 to line 194, col 62 of module LeaderRotation: 497088
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 194, col 33 to line 194, col 53 of module LeaderRotation: 460192
+  |||||line 194, col 33 to line 194, col 53 of module LeaderRotation: 497088
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 194, col 58 to line 194, col 62 of module LeaderRotation: 230096
+  |||||line 194, col 58 to line 194, col 62 of module LeaderRotation: 248544
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 194, col 25 to line 194, col 29 of module LeaderRotation: 230096
+  ||||line 194, col 25 to line 194, col 29 of module LeaderRotation: 248544
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 192, col 18 to line 192, col 22 of module LeaderRotation: 230096
+  ||line 192, col 18 to line 192, col 22 of module LeaderRotation: 248544
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 191, col 14 to line 191, col 23 of module LeaderRotation: 28762
+  |line 191, col 14 to line 191, col 23 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2774:0 @!@!@
 <WindowIntegrity line 197, col 1 to line 197, col 15 of module LeaderRotation>
 @!@!@ENDMSG 2774 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 198, col 5 to line 200, col 66 of module LeaderRotation: 28762
+  line 198, col 5 to line 200, col 66 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 198, col 8 to line 198, col 73 of module LeaderRotation: 28762
+  |line 198, col 8 to line 198, col 73 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 198, col 32 to line 198, col 73 of module LeaderRotation: 57524
+  ||line 198, col 32 to line 198, col 73 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 198, col 32 to line 198, col 60 of module LeaderRotation: 57524
+  |||line 198, col 32 to line 198, col 60 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 198, col 44 to line 198, col 59 of module LeaderRotation: 57524
+  ||||line 198, col 44 to line 198, col 59 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 57524
+  |||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 57524
+  ||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 57524
+  ||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 230096
+  |||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 57524
+  |||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 57524
+  ||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 198, col 58 to line 198, col 58 of module LeaderRotation: 57524
+  |||||line 198, col 58 to line 198, col 58 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 198, col 64 to line 198, col 73 of module LeaderRotation: 57524
+  |||line 198, col 64 to line 198, col 73 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 198, col 17 to line 198, col 28 of module LeaderRotation: 28762
+  ||line 198, col 17 to line 198, col 28 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 199, col 8 to line 200, col 66 of module LeaderRotation: 28762
+  |line 199, col 8 to line 200, col 66 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 200, col 11 to line 200, col 66 of module LeaderRotation: 115048
+  ||line 200, col 11 to line 200, col 66 of module LeaderRotation: 124276
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 200, col 11 to line 200, col 17 of module LeaderRotation: 115048
+  |||line 200, col 11 to line 200, col 17 of module LeaderRotation: 124276
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 200, col 22 to line 200, col 66 of module LeaderRotation: 57524
+  |||line 200, col 22 to line 200, col 66 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 200, col 22 to line 200, col 61 of module LeaderRotation: 57524
+  ||||line 200, col 22 to line 200, col 61 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 200, col 22 to line 200, col 38 of module LeaderRotation: 57524
+  |||||line 200, col 22 to line 200, col 38 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 57524
+  ||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 57524
+  |||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 57524
+  |||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 230096
+  ||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 57524
+  ||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 57524
+  |||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 200, col 36 to line 200, col 37 of module LeaderRotation: 57524
+  ||||||line 200, col 36 to line 200, col 37 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 200, col 45 to line 200, col 61 of module LeaderRotation: 57524
+  |||||line 200, col 45 to line 200, col 61 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 57524
+  ||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 57524
+  |||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 57524
+  |||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 230096
+  ||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 57524
+  ||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 57524
+  |||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 200, col 59 to line 200, col 60 of module LeaderRotation: 57524
+  ||||||line 200, col 59 to line 200, col 60 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 200, col 65 to line 200, col 66 of module LeaderRotation: 57524
+  ||||line 200, col 65 to line 200, col 66 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 199, col 22 to line 199, col 33 of module LeaderRotation: 28762
+  ||line 199, col 22 to line 199, col 33 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2774:0 @!@!@
 <ParentReadyCorrectness line 203, col 1 to line 203, col 22 of module LeaderRotation>
 @!@!@ENDMSG 2774 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 204, col 5 to line 204, col 62 of module LeaderRotation: 28762
+  line 204, col 5 to line 204, col 62 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 204, col 27 to line 204, col 62 of module LeaderRotation: 230096
+  |line 204, col 27 to line 204, col 62 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 204, col 27 to line 204, col 40 of module LeaderRotation: 230096
+  ||line 204, col 27 to line 204, col 40 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 204, col 45 to line 204, col 62 of module LeaderRotation: 32211
+  ||line 204, col 45 to line 204, col 62 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 204, col 14 to line 204, col 23 of module LeaderRotation: 28762
+  |line 204, col 14 to line 204, col 23 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2774:0 @!@!@
 <BlockProductionSafety line 207, col 1 to line 207, col 21 of module LeaderRotation>
 @!@!@ENDMSG 2774 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 208, col 5 to line 209, col 61 of module LeaderRotation: 28762
+  line 208, col 5 to line 209, col 61 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 209, col 9 to line 209, col 61 of module LeaderRotation: 230096
+  |line 209, col 9 to line 209, col 61 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 209, col 9 to line 209, col 26 of module LeaderRotation: 230096
+  ||line 209, col 9 to line 209, col 26 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 209, col 31 to line 209, col 61 of module LeaderRotation: 67609
+  ||line 209, col 31 to line 209, col 61 of module LeaderRotation: 75302
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 208, col 14 to line 208, col 23 of module LeaderRotation: 28762
+  |line 208, col 14 to line 208, col 23 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2774:0 @!@!@
 <WindowCompleteness line 212, col 1 to line 212, col 18 of module LeaderRotation>
 @!@!@ENDMSG 2774 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 213, col 5 to line 216, col 56 of module LeaderRotation: 28762
+  line 213, col 5 to line 216, col 56 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 214, col 9 to line 216, col 56 of module LeaderRotation: 57524
+  |line 214, col 9 to line 216, col 56 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 214, col 9 to line 214, col 22 of module LeaderRotation: 57524
+  ||line 214, col 9 to line 214, col 22 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 215, col 13 to line 216, col 56 of module LeaderRotation: 32211
+  ||line 215, col 13 to line 216, col 56 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 216, col 17 to line 216, col 56 of module LeaderRotation: 128844
+  |||line 216, col 17 to line 216, col 56 of module LeaderRotation: 143772
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 215, col 25 to line 215, col 40 of module LeaderRotation: 32211
+  |||line 215, col 25 to line 215, col 40 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 32211
+  ||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 32211
+  |||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2775:0 @!@!@
-  |||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 32211:161055
+  |||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 35943:179715
 @!@!@ENDMSG 2775 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 128844
+  ||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 143772
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 32211
+  ||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 32211
+  |||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 215, col 39 to line 215, col 39 of module LeaderRotation: 32211
+  ||||line 215, col 39 to line 215, col 39 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 213, col 14 to line 213, col 25 of module LeaderRotation: 28762
+  |line 213, col 14 to line 213, col 25 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2774:0 @!@!@
 <NoBlockAfterTimeout line 219, col 1 to line 219, col 19 of module LeaderRotation>
 @!@!@ENDMSG 2774 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 220, col 5 to line 221, col 55 of module LeaderRotation: 28762
+  line 220, col 5 to line 221, col 55 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 221, col 9 to line 221, col 55 of module LeaderRotation: 230096
+  |line 221, col 9 to line 221, col 55 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 221, col 9 to line 221, col 32 of module LeaderRotation: 230096
+  ||line 221, col 9 to line 221, col 32 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 221, col 37 to line 221, col 55 of module LeaderRotation: 41501
+  ||line 221, col 37 to line 221, col 55 of module LeaderRotation: 43044
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 220, col 14 to line 220, col 23 of module LeaderRotation: 28762
+  |line 220, col 14 to line 220, col 23 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2774:0 @!@!@
 <WindowProductionSafety line 224, col 1 to line 224, col 22 of module LeaderRotation>
 @!@!@ENDMSG 2774 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 225, col 5 to line 228, col 78 of module LeaderRotation: 28762
+  line 225, col 5 to line 228, col 78 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 226, col 9 to line 228, col 78 of module LeaderRotation: 57524
+  |line 226, col 9 to line 228, col 78 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 226, col 9 to line 226, col 22 of module LeaderRotation: 57524
+  ||line 226, col 9 to line 226, col 22 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 227, col 13 to line 228, col 78 of module LeaderRotation: 32211
+  ||line 227, col 13 to line 228, col 78 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 228, col 17 to line 228, col 78 of module LeaderRotation: 128844
+  |||line 228, col 17 to line 228, col 78 of module LeaderRotation: 143772
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 228, col 17 to line 228, col 45 of module LeaderRotation: 128844
+  ||||line 228, col 17 to line 228, col 45 of module LeaderRotation: 143772
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 228, col 50 to line 228, col 78 of module LeaderRotation: 67609
+  ||||line 228, col 50 to line 228, col 78 of module LeaderRotation: 75302
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 227, col 25 to line 227, col 40 of module LeaderRotation: 32211
+  |||line 227, col 25 to line 227, col 40 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 32211
+  ||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 32211
+  |||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2775:0 @!@!@
-  |||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 32211:161055
+  |||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 35943:179715
 @!@!@ENDMSG 2775 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 128844
+  ||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 143772
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 32211
+  ||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 32211
+  |||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 227, col 39 to line 227, col 39 of module LeaderRotation: 32211
+  ||||line 227, col 39 to line 227, col 39 of module LeaderRotation: 35943
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 225, col 14 to line 225, col 25 of module LeaderRotation: 28762
+  |line 225, col 14 to line 225, col 25 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2774:0 @!@!@
 <LeaderRotationInvariant line 271, col 1 to line 271, col 23 of module LeaderRotation>
 @!@!@ENDMSG 2774 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  line 272, col 5 to line 279, col 29 of module LeaderRotation: 28763
+  line 272, col 5 to line 279, col 29 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 272, col 8 to line 272, col 20 of module LeaderRotation: 28763
+  |line 272, col 8 to line 272, col 20 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 273, col 8 to line 273, col 23 of module LeaderRotation: 28763
+  |line 273, col 8 to line 273, col 23 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 191, col 5 to line 194, col 62 of module LeaderRotation: 28763
+  ||line 191, col 5 to line 194, col 62 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 192, col 9 to line 194, col 62 of module LeaderRotation: 230104
+  |||line 192, col 9 to line 194, col 62 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 193, col 13 to line 194, col 62 of module LeaderRotation: 230104
+  ||||line 193, col 13 to line 194, col 62 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 193, col 16 to line 193, col 36 of module LeaderRotation: 230104
+  |||||line 193, col 16 to line 193, col 36 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 194, col 16 to line 194, col 62 of module LeaderRotation: 230104
+  |||||line 194, col 16 to line 194, col 62 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 194, col 33 to line 194, col 62 of module LeaderRotation: 460208
+  ||||||line 194, col 33 to line 194, col 62 of module LeaderRotation: 497104
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 194, col 33 to line 194, col 53 of module LeaderRotation: 460208
+  |||||||line 194, col 33 to line 194, col 53 of module LeaderRotation: 497104
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 194, col 58 to line 194, col 62 of module LeaderRotation: 230104
+  |||||||line 194, col 58 to line 194, col 62 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 194, col 25 to line 194, col 29 of module LeaderRotation: 230104
+  ||||||line 194, col 25 to line 194, col 29 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 192, col 18 to line 192, col 22 of module LeaderRotation: 230104
+  ||||line 192, col 18 to line 192, col 22 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 191, col 14 to line 191, col 23 of module LeaderRotation: 28763
+  |||line 191, col 14 to line 191, col 23 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 274, col 8 to line 274, col 22 of module LeaderRotation: 28763
+  |line 274, col 8 to line 274, col 22 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 198, col 5 to line 200, col 66 of module LeaderRotation: 28763
+  ||line 198, col 5 to line 200, col 66 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 198, col 8 to line 198, col 73 of module LeaderRotation: 28763
+  |||line 198, col 8 to line 198, col 73 of module LeaderRotation: 31069
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 198, col 32 to line 198, col 73 of module LeaderRotation: 57526
+  ||||line 198, col 32 to line 198, col 73 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 198, col 32 to line 198, col 60 of module LeaderRotation: 57526
+  |||||line 198, col 32 to line 198, col 60 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 198, col 44 to line 198, col 59 of module LeaderRotation: 57526
+  ||||||line 198, col 44 to line 198, col 59 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 57526
+  |||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 57526
+  ||||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 57526
+  ||||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 230104
+  |||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 248552
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 57526
+  |||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 57526
+  ||||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 62138
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 198, col 58 to line 198, col 58 of module LeaderRotation: 57526
+  |||||||line 198, col 58 to line 198, col 58 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 198, col 64 to line 198, col 73 of module LeaderRotation: 57526
+  |||||line 198, col 64 to line 198, col 73 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 198, col 17 to line 198, col 28 of module LeaderRotation: 28763
+  ||||line 198, col 17 to line 198, col 28 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 199, col 8 to line 200, col 66 of module LeaderRotation: 28763
+  |||line 199, col 8 to line 200, col 66 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 200, col 11 to line 200, col 66 of module LeaderRotation: 115052
+  ||||line 200, col 11 to line 200, col 66 of module LeaderRotation: 124280
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 200, col 11 to line 200, col 17 of module LeaderRotation: 115052
+  |||||line 200, col 11 to line 200, col 17 of module LeaderRotation: 124280
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 200, col 22 to line 200, col 66 of module LeaderRotation: 57526
+  |||||line 200, col 22 to line 200, col 66 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 200, col 22 to line 200, col 61 of module LeaderRotation: 57526
+  ||||||line 200, col 22 to line 200, col 61 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 200, col 22 to line 200, col 38 of module LeaderRotation: 57526
+  |||||||line 200, col 22 to line 200, col 38 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 57526
+  ||||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 57526
+  |||||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 57526
+  |||||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 230104
+  ||||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 248560
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 57526
+  ||||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 57526
+  |||||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 200, col 36 to line 200, col 37 of module LeaderRotation: 57526
+  ||||||||line 200, col 36 to line 200, col 37 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 200, col 45 to line 200, col 61 of module LeaderRotation: 57526
+  |||||||line 200, col 45 to line 200, col 61 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 57526
+  ||||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 57526
+  |||||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 57526
+  |||||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 230104
+  ||||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 248560
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 57526
+  ||||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 57526
+  |||||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 200, col 59 to line 200, col 60 of module LeaderRotation: 57526
+  ||||||||line 200, col 59 to line 200, col 60 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 200, col 65 to line 200, col 66 of module LeaderRotation: 57526
+  ||||||line 200, col 65 to line 200, col 66 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 199, col 22 to line 199, col 33 of module LeaderRotation: 28763
+  ||||line 199, col 22 to line 199, col 33 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 275, col 8 to line 275, col 29 of module LeaderRotation: 28763
+  |line 275, col 8 to line 275, col 29 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 204, col 5 to line 204, col 62 of module LeaderRotation: 28763
+  ||line 204, col 5 to line 204, col 62 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 204, col 27 to line 204, col 62 of module LeaderRotation: 230104
+  |||line 204, col 27 to line 204, col 62 of module LeaderRotation: 248560
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 204, col 27 to line 204, col 40 of module LeaderRotation: 230104
+  ||||line 204, col 27 to line 204, col 40 of module LeaderRotation: 248560
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 204, col 45 to line 204, col 62 of module LeaderRotation: 32212
+  ||||line 204, col 45 to line 204, col 62 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 204, col 14 to line 204, col 23 of module LeaderRotation: 28763
+  |||line 204, col 14 to line 204, col 23 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 276, col 8 to line 276, col 28 of module LeaderRotation: 28763
+  |line 276, col 8 to line 276, col 28 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 208, col 5 to line 209, col 61 of module LeaderRotation: 28763
+  ||line 208, col 5 to line 209, col 61 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 209, col 9 to line 209, col 61 of module LeaderRotation: 230104
+  |||line 209, col 9 to line 209, col 61 of module LeaderRotation: 248560
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 209, col 9 to line 209, col 26 of module LeaderRotation: 230104
+  ||||line 209, col 9 to line 209, col 26 of module LeaderRotation: 248560
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 209, col 31 to line 209, col 61 of module LeaderRotation: 67612
+  ||||line 209, col 31 to line 209, col 61 of module LeaderRotation: 75305
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 208, col 14 to line 208, col 23 of module LeaderRotation: 28763
+  |||line 208, col 14 to line 208, col 23 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 277, col 8 to line 277, col 25 of module LeaderRotation: 28763
+  |line 277, col 8 to line 277, col 25 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 213, col 5 to line 216, col 56 of module LeaderRotation: 28763
+  ||line 213, col 5 to line 216, col 56 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 214, col 9 to line 216, col 56 of module LeaderRotation: 57526
+  |||line 214, col 9 to line 216, col 56 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 214, col 9 to line 214, col 22 of module LeaderRotation: 57526
+  ||||line 214, col 9 to line 214, col 22 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 215, col 13 to line 216, col 56 of module LeaderRotation: 32212
+  ||||line 215, col 13 to line 216, col 56 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 216, col 17 to line 216, col 56 of module LeaderRotation: 128848
+  |||||line 216, col 17 to line 216, col 56 of module LeaderRotation: 143780
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 215, col 25 to line 215, col 40 of module LeaderRotation: 32212
+  |||||line 215, col 25 to line 215, col 40 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 32212
+  ||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 32212
+  |||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2775:0 @!@!@
-  |||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 32212:161060
+  |||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 35945:179725
 @!@!@ENDMSG 2775 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 128848
+  ||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 143780
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 32212
+  ||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 32212
+  |||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 215, col 39 to line 215, col 39 of module LeaderRotation: 32212
+  ||||||line 215, col 39 to line 215, col 39 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 213, col 14 to line 213, col 25 of module LeaderRotation: 28763
+  |||line 213, col 14 to line 213, col 25 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 278, col 8 to line 278, col 26 of module LeaderRotation: 28763
+  |line 278, col 8 to line 278, col 26 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 220, col 5 to line 221, col 55 of module LeaderRotation: 28763
+  ||line 220, col 5 to line 221, col 55 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 221, col 9 to line 221, col 55 of module LeaderRotation: 230104
+  |||line 221, col 9 to line 221, col 55 of module LeaderRotation: 248560
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 221, col 9 to line 221, col 32 of module LeaderRotation: 230104
+  ||||line 221, col 9 to line 221, col 32 of module LeaderRotation: 248560
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 221, col 37 to line 221, col 55 of module LeaderRotation: 41502
+  ||||line 221, col 37 to line 221, col 55 of module LeaderRotation: 43044
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 221, col 38 to line 221, col 55 of module LeaderRotation: 41502
+  |||line 220, col 14 to line 220, col 23 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 221, col 38 to line 221, col 46 of module LeaderRotation: 41502
+  |line 279, col 8 to line 279, col 29 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 220, col 14 to line 220, col 23 of module LeaderRotation: 28763
+  ||line 225, col 5 to line 228, col 78 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |line 279, col 8 to line 279, col 29 of module LeaderRotation: 28763
+  |||line 226, col 9 to line 228, col 78 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||line 225, col 5 to line 228, col 78 of module LeaderRotation: 28763
+  ||||line 226, col 9 to line 226, col 22 of module LeaderRotation: 62140
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 226, col 9 to line 228, col 78 of module LeaderRotation: 57526
+  ||||line 227, col 13 to line 228, col 78 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 226, col 9 to line 226, col 22 of module LeaderRotation: 57526
+  |||||line 228, col 17 to line 228, col 78 of module LeaderRotation: 143780
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||line 227, col 13 to line 228, col 78 of module LeaderRotation: 32212
+  ||||||line 228, col 17 to line 228, col 45 of module LeaderRotation: 143780
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 228, col 17 to line 228, col 78 of module LeaderRotation: 128848
+  ||||||line 228, col 50 to line 228, col 78 of module LeaderRotation: 75305
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 228, col 17 to line 228, col 45 of module LeaderRotation: 128848
+  |||||line 227, col 25 to line 227, col 40 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 228, col 50 to line 228, col 78 of module LeaderRotation: 67612
+  ||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||line 227, col 25 to line 227, col 40 of module LeaderRotation: 32212
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 63, col 21 to line 63, col 34 of module LeaderRotation: 32212
-@!@!@ENDMSG 2221 @!@!@
-@!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 32212
+  |||||||line 53, col 24 to line 53, col 49 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2775:0 @!@!@
-  |||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 32212:161060
+  |||||||line 54, col 8 to line 54, col 50 of module LeaderRotation: 35945:179725
 @!@!@ENDMSG 2775 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 128848
+  ||||||||line 54, col 9 to line 54, col 23 of module LeaderRotation: 143780
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 32212
+  ||||||||line 54, col 33 to line 54, col 49 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 32212
+  |||||||line 63, col 33 to line 63, col 33 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  ||||||line 227, col 39 to line 227, col 39 of module LeaderRotation: 32212
+  ||||||line 227, col 39 to line 227, col 39 of module LeaderRotation: 35945
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2221:0 @!@!@
-  |||line 225, col 14 to line 225, col 25 of module LeaderRotation: 28763
+  |||line 225, col 14 to line 225, col 25 of module LeaderRotation: 31070
 @!@!@ENDMSG 2221 @!@!@
 @!@!@STARTMSG 2202:0 @!@!@
 End of statistics.
 @!@!@ENDMSG 2202 @!@!@
-@!@!@STARTMSG 2192:0 @!@!@
-Checking 14 branches of temporal properties for the current state space with 586005 total distinct states at (2025-09-29 03:48:58)
-@!@!@ENDMSG 2192 @!@!@
-@!@!@STARTMSG 2267:0 @!@!@
-Finished checking temporal properties in 05s at 2025-09-29 03:49:03
-@!@!@ENDMSG 2267 @!@!@
-@!@!@STARTMSG 2200:0 @!@!@
-Progress(12) at 2025-09-29 03:49:03: 277,801 states generated (137,746 s/min), 53,318 distinct states found (24,558 ds/min), 18,708 states left on queue.
-@!@!@ENDMSG 2200 @!@!@

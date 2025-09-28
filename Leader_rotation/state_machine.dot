@@ -1,0 +1,41 @@
+digraph StateMachine {
+    // Diagram showing the slot state machine in the TLA+ specification
+    rankdir=LR;
+    node [shape=ellipse, style=filled];
+    
+    // Define the states
+    WAITING [fillcolor=lightblue, label="WAITING\n(Initial state)"];
+    PRODUCING [fillcolor=lightgreen, label="PRODUCING\n(ParentReady emitted\nfor window)"];
+    COMPLETED [fillcolor=lightcoral, label="COMPLETED\n(Block produced)"];
+    TIMEOUT [fillcolor=orange, label="TIMEOUT\n(No block produced)"];
+    
+    // State transitions with action labels
+    WAITING -> PRODUCING [label="EmitParentReady(s)\n(sets ALL slots in window\nto PRODUCING state)", color=blue, fontcolor=blue];
+    WAITING -> TIMEOUT [label="TimeoutSlot(s)\n(no block produced)", color=red, fontcolor=red];
+    PRODUCING -> COMPLETED [label="ProduceBlock(s)\n(leader produces block)", color=green, fontcolor=green];
+    PRODUCING -> TIMEOUT [label="TimeoutSlot(s)\n(timeout occurs)", color=red, fontcolor=red];
+    
+    // Self-loops for stable states
+    COMPLETED -> COMPLETED [label="stable", color=gray, fontcolor=gray, style=dashed];
+    TIMEOUT -> TIMEOUT [label="stable", color=gray, fontcolor=gray, style=dashed];
+    
+    // Title and legend
+    label="TLA+ Slot State Machine\nfor Solana Alpenglow Leader Rotation";
+    labelloc=t;
+    fontsize=14;
+    fontname=Arial;
+    
+    // Legend subgraph
+    subgraph cluster_legend {
+        label="Actions";
+        style=dotted;
+        
+        node [shape=box, style=filled, fillcolor=white];
+        EmitParentReady [label="EmitParentReady(s):\nSets ALL slots in window\nto PRODUCING state"];
+        ProduceBlock [label="ProduceBlock(s):\nLeader produces block\nfor any slot in window"];
+        TimeoutSlot [label="TimeoutSlot(s):\nTimeout occurs,\nno block produced"];
+        
+        // Make legend nodes invisible in main graph
+        {rank=same; EmitParentReady; ProduceBlock; TimeoutSlot;}
+    }
+}

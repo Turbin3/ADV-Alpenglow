@@ -1,0 +1,80 @@
+digraph TemporalProperties {
+    // Diagram showing temporal properties and safety invariants
+    rankdir=LR;
+    node [shape=box];
+    
+    // Safety Properties (Always hold)
+    subgraph cluster_safety {
+        label="Safety Properties (□P - Always true)";
+        style=filled;
+        fillcolor=lightgreen;
+        
+        LeaderUniqueness [label="LeaderUniqueness\n□(Each slot has exactly\none designated leader)", shape=ellipse];
+        
+        WindowIntegrity [label="WindowIntegrity\n□(Windows have correct size\nand don't overlap)", shape=ellipse];
+        
+        ParentReadyCorrectness [label="ParentReadyCorrectness\n□(ParentReady only emitted\nfor window start slots)", shape=ellipse];
+        
+        BlockProductionSafety [label="BlockProductionSafety\n□(Blocks only produced after\nParentReady for window)", shape=ellipse];
+        
+        WindowCompleteness [label="WindowCompleteness\n□(Leader produces blocks for\nall slots in window)", shape=ellipse];
+        
+        WindowProductionSafety [label="WindowProductionSafety\n□(All slots in window can\nbe in PRODUCING state)", shape=ellipse, style=filled, fillcolor=yellow];
+        
+        NoBlockAfterTimeout [label="NoBlockAfterTimeout\n□(No block produced\nin timeout state)", shape=ellipse];
+    }
+    
+    // Liveness Properties (Eventually hold)  
+    subgraph cluster_liveness {
+        label="Liveness Properties (◇P - Eventually true)";
+        style=filled;
+        fillcolor=lightblue;
+        
+        EventualParentReady [label="EventualParentReady\n◇(All windows get ParentReady)", shape=hexagon];
+        
+        EventualBlockProduction [label="EventualBlockProduction\n◇(All blocks produced\nif no timeout)", shape=hexagon];
+        
+        EventualHandoff [label="EventualHandoff\n◇(Handoffs complete\nbetween windows)", shape=hexagon];
+        
+        WindowEfficiency [label="WindowEfficiency\n◇(Blocks produced without\ndelay within windows)", shape=hexagon];
+    }
+    
+    // Temporal Stability Properties
+    subgraph cluster_stability {
+        label="Stability Properties (□◇P or □□P)";
+        style=filled;
+        fillcolor=lightcyan;
+        
+        ParentReadyStable [label="ParentReadyStable\n□(parentReady[s] ⟹ □parentReady[s])\nOnce true, stays true", shape=diamond];
+        
+        BlockProductionStable [label="BlockProductionStable\n□(blocks[s].produced ⟹ □blocks[s].produced)\nOnce produced, stays produced", shape=diamond];
+        
+        FinalizationStable [label="FinalizationStable\n□(s ∈ finalized ⟹ □(s ∈ finalized))\nOnce finalized, stays finalized", shape=diamond];
+    }
+    
+    // Dependencies between properties
+    LeaderUniqueness -> WindowIntegrity [label="enables", style=dashed];
+    ParentReadyCorrectness -> BlockProductionSafety [label="ensures", style=dashed];
+    WindowProductionSafety -> EventualBlockProduction [label="supports", style=dashed, color=blue];
+    BlockProductionSafety -> ParentReadyStable [label="maintains", style=dashed];
+    EventualBlockProduction -> WindowEfficiency [label="achieves", style=dashed, color=blue];
+    
+    // Title
+    label="TLA+ Temporal Properties and Safety Invariants\nfor Solana Alpenglow Leader Rotation";
+    labelloc=t;
+    fontsize=14;
+    fontname=Arial;
+    
+    // Legend
+    subgraph cluster_legend {
+        label="Property Types";
+        style=dotted;
+        
+        safety_ex [label="Safety\n(□P)", shape=ellipse, style=filled, fillcolor=lightgreen];
+        liveness_ex [label="Liveness\n(◇P)", shape=hexagon, style=filled, fillcolor=lightblue]; 
+        stability_ex [label="Stability\n(□□P)", shape=diamond, style=filled, fillcolor=lightcyan];
+        critical_ex [label="Critical Fix\n(WindowProductionSafety)", shape=ellipse, style=filled, fillcolor=yellow];
+        
+        {rank=same; safety_ex; liveness_ex; stability_ex; critical_ex;}
+    }
+}

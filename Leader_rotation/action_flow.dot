@@ -1,0 +1,59 @@
+digraph ActionFlow {
+    // Diagram showing the flow of actions in the TLA+ specification
+    rankdir=TB;
+    node [shape=box, style=rounded];
+    
+    // Initial state
+    Init [label="Init\nSlots 1-8: WAITING\nparentReady: all FALSE", shape=ellipse, style=filled, fillcolor=lightblue];
+    
+    // Actions
+    EmitParentReady [label="EmitParentReady(s)\n• s ∈ windowStarts\n• Sets ALL slots in window\n  to PRODUCING state\n• parentReady[s] = TRUE", style=filled, fillcolor=lightgreen];
+    
+    ProduceBlock [label="ProduceBlock(s)\n• parentReady[windowStart] = TRUE\n• slotState[s] = PRODUCING\n• blocks[s].produced = TRUE\n• slotState[s] = COMPLETED", style=filled, fillcolor=lightcoral];
+    
+    TimeoutSlot [label="TimeoutSlot(s)\n• slotState[s] = WAITING\n• blocks[s] not produced\n• slotState[s] = TIMEOUT", style=filled, fillcolor=orange];
+    
+    FinalizeBlock [label="FinalizeBlock(s)\n• blocks[s].produced = TRUE\n• Add s to finalized set", style=filled, fillcolor=lightpink];
+    
+    CompleteHandoff [label="CompleteHandoff(s)\n• All blocks in window produced\n• handoffComplete[s] = TRUE\n• Enables next window", style=filled, fillcolor=lightyellow];
+    
+    AdvanceSlot [label="AdvanceSlot\n• currentSlot++\n• Progress through slots", style=filled, fillcolor=lightgray];
+    
+    // Flow connections
+    Init -> EmitParentReady [label="Window start slot"];
+    EmitParentReady -> ProduceBlock [label="Window slots ready"];
+    ProduceBlock -> FinalizeBlock [label="Block produced"];
+    FinalizeBlock -> CompleteHandoff [label="All window blocks done"];
+    CompleteHandoff -> EmitParentReady [label="Next window", style=dashed];
+    
+    Init -> TimeoutSlot [label="No ParentReady", color=red];
+    EmitParentReady -> TimeoutSlot [label="Production fails", color=red];
+    
+    // Concurrent actions
+    subgraph {
+        rank=same;
+        ProduceBlock;
+        TimeoutSlot;
+        AdvanceSlot;
+    }
+    
+    AdvanceSlot -> AdvanceSlot [label="Continue", style=dashed, color=gray];
+    
+    // Title
+    label="TLA+ Action Flow Diagram\nfor Solana Alpenglow Leader Rotation";
+    labelloc=t;
+    fontsize=14;
+    fontname=Arial;
+    
+    // Annotations
+    subgraph cluster_notes {
+        label="Key Properties";
+        style=dotted;
+        
+        note1 [label="WindowProductionSafety:\nAll slots in window can be PRODUCING", shape=note, style=filled, fillcolor=white];
+        note2 [label="BlockProductionSafety:\nBlocks only after ParentReady", shape=note, style=filled, fillcolor=white];
+        note3 [label="WindowIntegrity:\nNo overlapping windows", shape=note, style=filled, fillcolor=white];
+        
+        {rank=same; note1; note2; note3;}
+    }
+}

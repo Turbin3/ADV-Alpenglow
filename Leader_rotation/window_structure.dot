@@ -1,0 +1,62 @@
+digraph WindowStructure {
+    // Diagram showing the window structure and leader rotation
+    rankdir=TB;
+    node [shape=record];
+    
+    // Window 1 (slots 1-4)
+    subgraph cluster_window1 {
+        label="Window 1 (Leader: n1)";
+        style=filled;
+        fillcolor=lightblue;
+        
+        slot1 [label="Slot 1\n(Window Start)\nState: PRODUCING", shape=box, style=filled, fillcolor=lightgreen];
+        slot2 [label="Slot 2\nState: PRODUCING", shape=box, style=filled, fillcolor=lightgreen];  
+        slot3 [label="Slot 3\nState: PRODUCING", shape=box, style=filled, fillcolor=lightgreen];
+        slot4 [label="Slot 4\nState: PRODUCING", shape=box, style=filled, fillcolor=lightgreen];
+        
+        slot1 -> slot2 -> slot3 -> slot4 [style=dashed, label="Same Window"];
+    }
+    
+    // Window 2 (slots 5-8)
+    subgraph cluster_window2 {
+        label="Window 2 (Leader: n2)";
+        style=filled;
+        fillcolor=lightcyan;
+        
+        slot5 [label="Slot 5\n(Window Start)\nState: WAITING", shape=box, style=filled, fillcolor=lightyellow];
+        slot6 [label="Slot 6\nState: WAITING", shape=box, style=filled, fillcolor=lightyellow];
+        slot7 [label="Slot 7\nState: WAITING", shape=box, style=filled, fillcolor=lightyellow];
+        slot8 [label="Slot 8\nState: WAITING", shape=box, style=filled, fillcolor=lightyellow];
+        
+        slot5 -> slot6 -> slot7 -> slot8 [style=dashed, label="Same Window"];
+    }
+    
+    // ParentReady event
+    parentready1 [label="EmitParentReady(1)\nSets slots 1,2,3,4\nto PRODUCING", shape=diamond, style=filled, fillcolor=orange];
+    parentready1 -> slot1 [label="Triggers", color=red, fontcolor=red];
+    parentready1 -> slot2 [label="", color=red, style=dashed];
+    parentready1 -> slot3 [label="", color=red, style=dashed]; 
+    parentready1 -> slot4 [label="", color=red, style=dashed];
+    
+    // Window transition
+    slot4 -> slot5 [label="Window Handoff\nCompleteHandoff(1)", color=blue, fontcolor=blue, constraint=false];
+    
+    // Title
+    label="TLA+ Window Structure and Leader Rotation\n(WindowSize = 4, MaxSlot = 8)";
+    labelloc=t;
+    fontsize=14;
+    fontname=Arial;
+    
+    // Legend
+    subgraph cluster_legend {
+        label="State Colors";
+        style=dotted;
+        
+        node [shape=box];
+        producing [label="PRODUCING", style=filled, fillcolor=lightgreen];
+        waiting [label="WAITING", style=filled, fillcolor=lightyellow];
+        event [label="ParentReady Event", shape=diamond, style=filled, fillcolor=orange];
+        
+        {rank=same; producing; waiting; event;}
+    }
+}
