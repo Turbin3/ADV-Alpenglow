@@ -1,0 +1,21 @@
+# TLA+ Model Checker outputs
+states/
+*.log
+
+# White-paper 
+*.pdf
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# IDE files
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
