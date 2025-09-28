@@ -1,0 +1,63 @@
+digraph AlpenglowStateMachine {
+    // Graph attributes
+    rankdir=LR;
+    node [shape=circle, style=filled, fontname="Arial"];
+    edge [fontname="Arial", fontsize=9];
+    
+    // Title
+    label="Alpenglow Consensus State Machine - Timeout & Skip Logic";
+    fontsize=16;
+    fontname="Arial Bold";
+    labelloc=t;
+    
+    // States
+    S0 [label="Initial\nState", fillcolor=lightblue];
+    S1 [label="Parent\nReady", fillcolor=lightgreen];
+    S2 [label="Timeouts\nScheduled", fillcolor=lightyellow];
+    S3 [label="Time\nAdvancing", fillcolor=lightyellow];
+    S4 [label="Timeout\nFired", fillcolor=lightcoral];
+    S5 [label="Skip Votes\nCast", fillcolor=lightcoral];
+    S6 [label="Skip Cert\nGenerated", fillcolor=gold];
+    S7 [label="Normal\nVoting", fillcolor=lightgreen];
+    S8 [label="Block\nNotarized", fillcolor=gold];
+    S9 [label="Byzantine\nBehavior", fillcolor=mediumpurple];
+    
+    // State transitions
+    S0 -> S1 [label="ParentReadyEvent\nparent becomes ready"];
+    S1 -> S2 [label="SetTimeouts\nschedule window timeouts"];
+    S2 -> S3 [label="AdvanceTime\nincrement clocks"];
+    S3 -> S3 [label="AdvanceTime\n(loop until timeout)"];
+    S3 -> S4 [label="TimeoutTrigger\nlocalTime ≥ timeoutTime"];
+    S4 -> S5 [label="TrySkipWindow\nhonest skip voting"];
+    S5 -> S6 [label="GenerateSkipCertificate\n≥50% stake collected"];
+    
+    // Normal path (no timeout)
+    S1 -> S7 [label="TryNotarizeBlock\nnormal voting path", color=blue];
+    S7 -> S8 [label="GenerateNotarCertificate\n≥60% stake collected", color=blue];
+    
+    // Byzantine paths
+    S2 -> S9 [label="ByzantineSkipVote\nmalicious behavior", color=purple];
+    S3 -> S9 [label="ByzantineNotarVote\nmalicious behavior", color=purple];
+    S9 -> S5 [label="contribute to\nskip votes", color=purple];
+    S9 -> S7 [label="contribute to\nnotar votes", color=purple];
+    
+    // Self-loops for continuous actions
+    S3 -> S7 [label="TryNotarizeBlock\n(concurrent with timeout)", style=dashed];
+    S5 -> S5 [label="EvaluateSafeToSkip\ncontinuous safety check", style=dotted];
+    
+    // Final states styling
+    S6 [shape=doublecircle, fillcolor=gold];
+    S8 [shape=doublecircle, fillcolor=gold];
+    
+    // Legend
+    subgraph cluster_legend {
+        label="Legend";
+        style=filled;
+        color=lightgray;
+        
+        leg1 [label="🔵 Normal Consensus", shape=plaintext];
+        leg2 [label="🔴 Timeout & Skip", shape=plaintext];
+        leg3 [label="🟣 Byzantine Actions", shape=plaintext];
+        leg4 [label="⚪ Double Circle = Final State", shape=plaintext];
+    }
+}

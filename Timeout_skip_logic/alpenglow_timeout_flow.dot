@@ -1,0 +1,151 @@
+digraph AlpenglowTimeoutFlow {
+    // Graph attributes
+    rankdir=TB;
+    node [shape=box, style=rounded, fontname="Arial"];
+    edge [fontname="Arial", fontsize=10];
+    
+    // Color scheme
+    subgraph cluster_legend {
+        label="Alpenglow Consensus Timeout & Skip Logic";
+        fontsize=16;
+        fontname="Arial Bold";
+        style=filled;
+        color=lightgrey;
+        
+        legend1 [label="🔵 Normal Flow" shape=plaintext];
+        legend2 [label="🔴 Timeout Flow" shape=plaintext];
+        legend3 [label="🟡 Certificate Generation" shape=plaintext];
+        legend4 [label="🟣 Byzantine Behavior" shape=plaintext];
+    }
+    
+    // Initial state
+    init [label="Init\n• All nodes start\n• Parent ready = FALSE\n• No timeouts scheduled", 
+          style=filled, fillcolor=lightblue];
+    
+    // Parent ready event
+    parent_ready [label="ParentReadyEvent\n• Block parent becomes ready\n• Triggers timeout scheduling", 
+                  style=filled, fillcolor=lightgreen];
+    
+    // Timeout scheduling
+    set_timeouts [label="SetTimeouts\n• Schedule timeouts for window slots\n• timeout = localTime + 1 (simplified)\n• Create timeout records", 
+                  style=filled, fillcolor=lightgreen];
+    
+    // Time advancement
+    advance_time [label="AdvanceTime\n• Increment local clocks\n• localTime[n] += 1", 
+                  style=filled, fillcolor=lightyellow];
+    
+    // Timeout trigger - key action
+    timeout_trigger [label="TimeoutTrigger\n• localTime[n] ≥ timeout[\"timeoutTime\"]\n• Mark timeout as active\n• Enable skip voting", 
+                     style=filled, fillcolor=lightcoral];
+    
+    // Normal voting path
+    try_notarize [label="TryNotarizeBlock\n• Normal block voting\n• Cast notarization vote\n• Requires 60% stake", 
+                  style=filled, fillcolor=lightgreen];
+    
+    // Skip voting path (after timeout)
+    try_skip [label="TrySkipWindow\n• Cast skip vote after timeout\n• Only if timeout is active\n• Honest behavior", 
+              style=filled, fillcolor=lightcoral];
+    
+    // Byzantine skip voting
+    byzantine_skip [label="ByzantineSkipVote\n• Byzantine nodes vote maliciously\n• Can vote without timeout\n• Disrupts consensus", 
+                    style=filled, fillcolor=mediumpurple];
+    
+    // Certificate generation - the goal
+    skip_cert [label="GenerateSkipCertificate\n• Aggregate skip votes\n• Requires ≥50% stake threshold\n• Creates skip certificate", 
+               style=filled, fillcolor=gold];
+    
+    notar_cert [label="GenerateNotarCertificate\n• Aggregate notarization votes\n• Requires ≥60% stake\n• Block is notarized", 
+                style=filled, fillcolor=gold];
+    
+    // Safe to skip evaluation
+    safe_skip [label="EvaluateSafeToSkip\n• Check if skip is safe\n• Based on stake thresholds\n• Byzantine resilience", 
+               style=filled, fillcolor=lightyellow];
+    
+    // Flow connections
+    init -> parent_ready [label="Block parent\nbecomes available"];
+    parent_ready -> set_timeouts [label="Schedule timeouts\nfor window slots"];
+    set_timeouts -> advance_time [label="Time progresses"];
+    advance_time -> timeout_trigger [label="Timeout fires\nwhen localTime ≥ timeoutTime", color=red];
+    
+    // Normal path
+    parent_ready -> try_notarize [label="Normal voting\n(no timeout)", color=blue];
+    try_notarize -> notar_cert [label="≥60% stake\nvotes collected", color=blue];
+    
+    // Timeout path
+    timeout_trigger -> try_skip [label="Honest nodes\nvote to skip", color=red];
+    try_skip -> skip_cert [label="≥50% stake\nfor skip certificate", color=red];
+    
+    // Byzantine behavior
+    byzantine_skip -> skip_cert [label="Byzantine votes\ncan contribute", color=purple];
+    
+    // Safety evaluation
+    skip_cert -> safe_skip [label="Evaluate safety\nof skip decision"];
+    try_skip -> safe_skip [label="Continuous safety\nmonitoring"];
+    
+    // Invariants (as separate cluster)
+    subgraph cluster_invariants {
+        label="Safety Invariants";
+        style=filled;
+        color=lightgray;
+        
+        type_inv [label="TypeInvariant\n• All variables have correct types\n• State consistency"];
+        skip_safety [label="SkipCertSafety\n• Skip certificates are safe\n• No conflicting certificates"];
+        byzantine_res [label="ByzantineResilience\n• System works with <33% Byzantine\n• Safety under adversarial conditions"];
+    }
+    
+    // Stakes and thresholds (as table)
+    subgraph cluster_stakes {
+        label="Stake Distribution & Thresholds";
+        style=filled;
+        color=lightsteelblue;
+        
+        stakes [label=<
+            <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+            <TR><TD BGCOLOR="lightblue"><B>Node</B></TD><TD BGCOLOR="lightblue"><B>Stake</B></TD><TD BGCOLOR="lightblue"><B>Role</B></TD></TR>
+            <TR><TD>n1</TD><TD>30</TD><TD>Honest Leader</TD></TR>
+            <TR><TD>n2</TD><TD>25</TD><TD>Honest</TD></TR>
+            <TR><TD>n3</TD><TD>25</TD><TD>Honest</TD></TR>
+            <TR><TD>n4</TD><TD>20</TD><TD>Byzantine</TD></TR>
+            <TR><TD COLSPAN="3" BGCOLOR="lightyellow"><B>Thresholds</B></TD></TR>
+            <TR><TD>Skip Cert</TD><TD>50%</TD><TD>≥50 stake</TD></TR>
+            <TR><TD>Notarization</TD><TD>60%</TD><TD>≥60 stake</TD></TR>
+            <TR><TD>Safe Skip</TD><TD>40%</TD><TD>≥40 stake</TD></TR>
+            </TABLE>
+        >, shape=plaintext];
+    }
+    
+    // Timeline visualization
+    subgraph cluster_timeline {
+        label="Successful Timeout→Skip→Certificate Timeline";
+        style=filled;
+        color=mistyrose;
+        rankdir=LR;
+        
+        t0 [label="t=0\nInit", shape=circle];
+        t1 [label="t=1\nParentReady", shape=circle];  
+        t2 [label="t=2\nSetTimeouts", shape=circle];
+        t3 [label="t=3\nTimeoutTrigger", shape=circle, style=filled, fillcolor=lightcoral];
+        t4 [label="t=4\nTrySkipWindow", shape=circle, style=filled, fillcolor=lightcoral];
+        t5 [label="t=5\nSkipCertificate", shape=circle, style=filled, fillcolor=gold];
+        
+        t0 -> t1 -> t2 -> t3 -> t4 -> t5 [color=red, style=bold];
+    }
+    
+    // Coverage results
+    subgraph cluster_results {
+        label="TLA+ Verification Results ✅";
+        style=filled;
+        color=lightgreen;
+        
+        results [label=<
+            <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+            <TR><TD BGCOLOR="darkgreen" FONTCOLOR="white"><B>Action</B></TD><TD BGCOLOR="darkgreen" FONTCOLOR="white"><B>Coverage</B></TD><TD BGCOLOR="darkgreen" FONTCOLOR="white"><B>Status</B></TD></TR>
+            <TR><TD>SetTimeouts</TD><TD>26,620</TD><TD BGCOLOR="lightgreen">✅ PASS</TD></TR>
+            <TR><TD>TimeoutTrigger</TD><TD>12,246</TD><TD BGCOLOR="lightgreen">✅ PASS</TD></TR>
+            <TR><TD>TrySkipWindow</TD><TD>1,647</TD><TD BGCOLOR="lightgreen">✅ PASS</TD></TR>
+            <TR><TD>GenerateSkipCertificate</TD><TD>508</TD><TD BGCOLOR="lightgreen">✅ PASS</TD></TR>
+            <TR><TD>TryNotarizeBlock</TD><TD>11,404</TD><TD BGCOLOR="lightgreen">✅ PASS</TD></TR>
+            </TABLE>
+        >, shape=plaintext];
+    }
+}
