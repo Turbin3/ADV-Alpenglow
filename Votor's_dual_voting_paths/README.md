@@ -2,6 +2,14 @@
 
 Formal verification of Solana's Alpenglow consensus protocol using TLA+ specification language, focusing on the **dual voting paths** mechanism described in the Alpenglow whitepaper.
 
+## Coverage
+
+![alt text](coverage.png)
+
+## Flow
+
+![alt text](alpenglow_states.png)
+
 ## Overview
 
 This repository contains a TLA+ formal specification that models and verifies:
