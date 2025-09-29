@@ -1,4 +1,4 @@
-# Solana Alpenglow Votor - Formal Verification
+# Solana Alpenglow - Formal Verification
 
 Formal verification of Solana's Alpenglow consensus protocol using TLA+ specification language, focusing on the **Votor's dual voting paths, Rotor's erasure-coded block propagation, Certificate generation, Timeout mechanisms and skip certificate logic, Leader rotation and window management** mechanism described in the Alpenglow whitepaper.
 
