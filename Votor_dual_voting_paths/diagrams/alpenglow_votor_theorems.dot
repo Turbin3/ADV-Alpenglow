@@ -1,0 +1,186 @@
+digraph AlpenglowVotorTheorems {
+    // Graph for mathematical foundations
+    rankdir=TB;
+    bgcolor="white";
+    fontname="Arial";
+    fontsize=14;
+    
+    // Node styles
+    node [shape=box, style=filled, fontname="Arial", fontsize=11];
+    
+    // ============================================================================
+    // ASSUMPTIONS (FROM ALPENGLOW PAPER)
+    // ============================================================================
+    
+    subgraph cluster_assumptions {
+        label="Alpenglow Paper Assumptions";
+        style=filled;
+        color=lightgray;
+        
+        assumption1 [label="Assumption 1:\nByzantine nodes control\n< 20% of total stake", fillcolor=lightcoral];
+        assumption2 [label="Assumption 2:\nPartial synchrony model\nwith GST", fillcolor=lightblue];
+        assumption3 [label="Assumption 3:\nCorrect nodes have\n> 60% total stake", fillcolor=lightgreen];
+    }
+    
+    // ============================================================================
+    // MATHEMATICAL THRESHOLDS
+    // ============================================================================
+    
+    subgraph cluster_thresholds {
+        label="Voting Thresholds";
+        style=filled;
+        color=lightyellow;
+        
+        threshold_fast [label="Fast Path:\nstake ≥ 80%\nSingle Round", fillcolor=green, fontcolor=white];
+        threshold_slow [label="Slow Path:\nstake ≥ 60%\nTwo Rounds", fillcolor=orange, fontcolor=white];
+        
+        formula_fast [label="Fast Finalization Time:\nmin(δ₈₀%)", shape=ellipse, fillcolor=lightgreen];
+        formula_slow [label="Slow Finalization Time:\n2δ₆₀%", shape=ellipse, fillcolor=lightsalmon];
+        formula_concurrent [label="Concurrent Execution:\nmin(δ₈₀%, 2δ₆₀%)", shape=ellipse, fillcolor=gold];
+    }
+    
+    // ============================================================================
+    // MAIN THEOREMS
+    // ============================================================================
+    
+    subgraph cluster_theorems {
+        label="Main Theorems (Sections 2.9-2.10)";
+        style=filled;
+        color=lavender;
+        
+        theorem1 [label="Theorem 1 - Safety:\nByzantine stake < 20%\n⟹ □ChainConsistency", 
+                 fillcolor=lightpink, shape=note];
+        
+        theorem2 [label="Theorem 2 - Liveness:\n(clock ≥ GST ∧ networkSync ∧\n correct stake > 60%)\n⟹ ◇Finalization", 
+                 fillcolor=lightcyan, shape=note];
+    }
+    
+    // ============================================================================
+    // SAFETY PROPERTIES
+    // ============================================================================
+    
+    subgraph cluster_safety {
+        label="Safety Properties (Always Hold)";
+        style=filled;
+        color=mistyrose;
+        
+        chain_consistency [label="ChainConsistency:\nNo two different blocks\nfinalized in same slot", 
+                          fillcolor=pink];
+        
+        no_conflict [label="NoConflictingFinalization:\nExactly one finalization\nper slot", 
+                    fillcolor=pink];
+        
+        byzantine_safety [label="ByzantineFaultSafety:\nSafety under < 20%\nByzantine stake", 
+                         fillcolor=pink];
+        
+        finalization_consistency [label="FinalizationConsistency:\nFinalized blocks are valid", 
+                                fillcolor=pink];
+    }
+    
+    // ============================================================================
+    // LIVENESS PROPERTIES  
+    // ============================================================================
+    
+    subgraph cluster_liveness {
+        label="Liveness Properties (Eventually Hold)";
+        style=filled;
+        color=lightcyan;
+        
+        eventual_final [label="EventualFinalization:\nAll proposed blocks\neventually finalized", 
+                       fillcolor=cyan, fontcolor=black];
+        
+        fast_liveness [label="FastPathLiveness:\n80% participation\n⟹ ◇fast finalization", 
+                      fillcolor=cyan, fontcolor=black];
+        
+        slow_liveness [label="SlowPathLiveness:\n60% participation\n⟹ ◇slow finalization", 
+                      fillcolor=cyan, fontcolor=black];
+        
+        concurrent_liveness [label="ConcurrentFinalization:\nWhichever path completes\nfirst wins", 
+                           fillcolor=cyan, fontcolor=black];
+    }
+    
+    // ============================================================================
+    // FORMAL VERIFICATION CONDITIONS
+    // ============================================================================
+    
+    subgraph cluster_verification {
+        label="Formal Verification Conditions";
+        style=filled;
+        color=wheat;
+        
+        type_ok [label="TypeOK:\nAll variables have\ncorrect types", fillcolor=khaki];
+        
+        init_condition [label="Init:\nWell-defined initial\nstate", fillcolor=khaki];
+        
+        next_relation [label="Next:\nAll possible state\ntransitions", fillcolor=khaki];
+        
+        spec [label="Spec:\nComplete system\nspecification", fillcolor=khaki];
+    }
+    
+    // ============================================================================
+    // MATHEMATICAL RELATIONSHIPS
+    // ============================================================================
+    
+    // Assumptions enable theorems
+    assumption1 -> theorem1 [color=red, label="enables"];
+    {assumption2, assumption3} -> theorem2 [color=blue, label="enables"];
+    
+    // Theorems guarantee properties
+    theorem1 -> {chain_consistency, no_conflict, byzantine_safety, finalization_consistency} 
+        [color=red, style=dashed, label="guarantees"];
+        
+    theorem2 -> {eventual_final, fast_liveness, slow_liveness, concurrent_liveness} 
+        [color=blue, style=dashed, label="guarantees"];
+    
+    // Thresholds enable paths
+    threshold_fast -> formula_fast [color=green];
+    threshold_slow -> formula_slow [color=orange];
+    {formula_fast, formula_slow} -> formula_concurrent [color=gold];
+    
+    // Verification conditions support theorems
+    {type_ok, init_condition, next_relation, spec} -> {theorem1, theorem2} 
+        [style=dotted, label="verified by"];
+    
+    // Fast path properties
+    threshold_fast -> fast_liveness [color=green, label="80%"];
+    formula_fast -> fast_liveness [color=green];
+    
+    // Slow path properties  
+    threshold_slow -> slow_liveness [color=orange, label="60%"];
+    formula_slow -> slow_liveness [color=orange];
+    
+    // Concurrent execution
+    formula_concurrent -> concurrent_liveness [color=gold];
+    
+    // ============================================================================
+    // MATHEMATICAL FORMULAS
+    // ============================================================================
+    
+    subgraph cluster_formulas {
+        label="Key Mathematical Formulas";
+        style=filled;
+        color=white;
+        
+        stake_calc [label="TotalStake(S) = Σ_{n∈S} nodeStake[n]", 
+                   shape=ellipse, fillcolor=lightgray];
+        
+        threshold_check [label="HasThreshold(type, block, slot, %):\nstakeCurrent × 100 ≥ % × stakeTotal", 
+                        shape=ellipse, fillcolor=lightgray];
+        
+        fast_condition [label="CanFastFinalize(s,b):\nproposedBlocks[s] = b ∧\nHasThreshold(\"notar\", b, s, 80)", 
+                       shape=ellipse, fillcolor=lightgreen];
+        
+        slow_condition [label="CanSlowFinalize(s,b):\nproposedBlocks[s] = b ∧\nnotarCertificates[s] = b ∧\nHasThresholdNull(\"final\", s, 60)", 
+                       shape=ellipse, fillcolor=lightsalmon];
+    }
+    
+    // Connect formulas to thresholds
+    stake_calc -> threshold_check [label="used in"];
+    threshold_check -> {fast_condition, slow_condition} [label="used in"];
+    fast_condition -> threshold_fast [style=dotted];
+    slow_condition -> threshold_slow [style=dotted];
+    
+    // Title
+    labelloc="t";
+    label="Alpenglow Votor: Mathematical Foundations and Formal Verification\nTheorems, Properties, and Verification Conditions";
+}

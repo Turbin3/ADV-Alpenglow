@@ -1,0 +1,159 @@
+digraph LeaderRotation_Overview {
+    rankdir=TB;
+    bgcolor="white";
+    fontname="Arial";
+    fontsize="14";
+    
+    // Title
+    label="Solana Alpenglow Leader Rotation System Overview";
+    labelloc="t";
+    fontsize="16";
+    fontcolor="darkblue";
+    
+    // Graph attributes
+    node [fontname="Arial", fontsize="10", shape="box", style="filled"];
+    edge [fontname="Arial", fontsize="9"];
+    
+    // Cluster for Constants/Parameters
+    subgraph cluster_constants {
+        label="Protocol Constants";
+        style="filled";
+        fillcolor="lightgray";
+        fontcolor="darkgreen";
+        
+        WindowSize [label="WindowSize\n(Blocks per window)", fillcolor="lightblue"];
+        MaxEpoch [label="MaxEpoch", fillcolor="lightblue"];
+        MaxSlot [label="MaxSlot", fillcolor="lightblue"];
+        BlockTime [label="BlockTime\n(Δ_block)", fillcolor="lightblue"];
+        TimeoutBase [label="TimeoutBase\n(Δ_timeout)", fillcolor="lightblue"];
+        Nodes [label="Validator Nodes", fillcolor="lightblue"];
+    }
+    
+    // Cluster for State Variables
+    subgraph cluster_state {
+        label="System State";
+        style="filled";
+        fillcolor="lightyellow";
+        fontcolor="darkred";
+        
+        epoch [label="epoch\n(Current epoch)", fillcolor="yellow"];
+        currentSlot [label="currentSlot\n(Current slot)", fillcolor="yellow"];
+        leaderSchedule [label="leaderSchedule\n(slot → leader)", fillcolor="yellow"];
+        windowStarts [label="windowStarts\n(Window boundary slots)", fillcolor="yellow"];
+        slotState [label="slotState\n(WAITING|PRODUCING|\nCOMPLETED|TIMEOUT)", fillcolor="yellow"];
+    }
+    
+    // Cluster for Block Management
+    subgraph cluster_blocks {
+        label="Block Management";
+        style="filled";
+        fillcolor="lightgreen";
+        fontcolor="darkblue";
+        
+        blocks [label="blocks\n(Block production)", fillcolor="lightcyan"];
+        parentReady [label="parentReady\n(Window activation)", fillcolor="lightcyan"];
+        finalized [label="finalized\n(Finalized blocks)", fillcolor="lightcyan"];
+        handoffComplete [label="handoffComplete\n(Window transitions)", fillcolor="lightcyan"];
+    }
+    
+    // Cluster for Timeout Management
+    subgraph cluster_timeouts {
+        label="Timeout Management";
+        style="filled";
+        fillcolor="mistyrose";
+        fontcolor="darkred";
+        
+        timeouts [label="timeouts\n(Base timeout per slot)", fillcolor="pink"];
+        timeoutExtension [label="timeoutExtension\n(Dynamic extensions)", fillcolor="pink"];
+        StandstillTime [label="StandstillTime\n(Δ_standstill)", fillcolor="lightblue"];
+        TimeoutInc [label="TimeoutInc\n(Extension factor ε)", fillcolor="lightblue"];
+    }
+    
+    // Actions/Transitions cluster
+    subgraph cluster_actions {
+        label="System Actions";
+        style="filled";
+        fillcolor="lavender";
+        fontcolor="purple";
+        
+        EmitParentReady [label="EmitParentReady\n(Activate window)", fillcolor="plum"];
+        ProduceBlock [label="ProduceBlock\n(Leader produces)", fillcolor="plum"];
+        TimeoutSlot [label="TimeoutSlot\n(Handle timeout)", fillcolor="plum"];
+        FinalizeBlock [label="FinalizeBlock\n(Consensus finalization)", fillcolor="plum"];
+        CompleteHandoff [label="CompleteHandoff\n(Window transition)", fillcolor="plum"];
+        ExtendTimeouts [label="ExtendTimeouts\n(Dynamic adjustment)", fillcolor="plum"];
+        AdvanceSlot [label="AdvanceSlot\n(Time progression)", fillcolor="plum"];
+    }
+    
+    // Properties cluster
+    subgraph cluster_properties {
+        label="Safety & Liveness Properties";
+        style="filled";
+        fillcolor="honeydew";
+        fontcolor="darkgreen";
+        
+        LeaderUniqueness [label="LeaderUniqueness\n(One leader per slot)", fillcolor="lightgreen"];
+        WindowIntegrity [label="WindowIntegrity\n(Non-overlapping windows)", fillcolor="lightgreen"];
+        BlockProductionSafety [label="BlockProductionSafety\n(ParentReady prerequisite)", fillcolor="lightgreen"];
+        WindowEfficiency [label="WindowEfficiency\n(Timely block production)", fillcolor="lightgreen"];
+    }
+    
+    // Key relationships and flows
+    
+    // Constants influence state
+    WindowSize -> windowStarts [label="determines", color="blue"];
+    Nodes -> leaderSchedule [label="populates", color="blue"];
+    TimeoutBase -> timeouts [label="initializes", color="blue"];
+    
+    // State relationships
+    currentSlot -> slotState [label="updates", color="green"];
+    windowStarts -> parentReady [label="triggers", color="green"];
+    leaderSchedule -> blocks [label="assigns", color="green"];
+    
+    // Action flows
+    windowStarts -> EmitParentReady [label="enables", color="red"];
+    EmitParentReady -> parentReady [label="sets", color="red"];
+    parentReady -> ProduceBlock [label="enables", color="red"];
+    ProduceBlock -> blocks [label="creates", color="red"];
+    blocks -> FinalizeBlock [label="enables", color="red"];
+    FinalizeBlock -> finalized [label="adds to", color="red"];
+    
+    // Timeout flow
+    timeouts -> TimeoutSlot [label="triggers", color="orange"];
+    TimeoutSlot -> slotState [label="sets TIMEOUT", color="orange"];
+    StandstillTime -> ExtendTimeouts [label="conditions", color="orange"];
+    ExtendTimeouts -> timeoutExtension [label="increases", color="orange"];
+    
+    // Window management
+    blocks -> CompleteHandoff [label="all produced →", color="purple"];
+    CompleteHandoff -> handoffComplete [label="marks", color="purple"];
+    
+    // Time progression
+    AdvanceSlot -> currentSlot [label="increments", color="gray"];
+    
+    // Properties verify system behavior
+    leaderSchedule -> LeaderUniqueness [label="ensures", color="darkgreen", style="dashed"];
+    windowStarts -> WindowIntegrity [label="maintains", color="darkgreen", style="dashed"];
+    parentReady -> BlockProductionSafety [label="enforces", color="darkgreen", style="dashed"];
+    blocks -> WindowEfficiency [label="measures", color="darkgreen", style="dashed"];
+    
+    // Legend
+    subgraph cluster_legend {
+        label="Legend";
+        style="filled";
+        fillcolor="white";
+        fontcolor="black";
+        
+        node [shape="plaintext", fillcolor="white"];
+        legend [label=<
+        <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+        <TR><TD>Blue arrows</TD><TD>Configuration/Initialization</TD></TR>
+        <TR><TD>Green arrows</TD><TD>State updates</TD></TR>
+        <TR><TD>Red arrows</TD><TD>Block production flow</TD></TR>
+        <TR><TD>Orange arrows</TD><TD>Timeout handling</TD></TR>
+        <TR><TD>Purple arrows</TD><TD>Window management</TD></TR>
+        <TR><TD>Dashed green</TD><TD>Property verification</TD></TR>
+        </TABLE>
+        >];
+    }
+}

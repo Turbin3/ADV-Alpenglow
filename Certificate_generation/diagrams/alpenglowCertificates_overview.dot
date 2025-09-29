@@ -1,0 +1,121 @@
+digraph AlpenglowCertificates {
+    // Graph attributes
+    rankdir=TB;
+    compound=true;
+    fontname="Arial,sans-serif";
+    fontsize=12;
+    bgcolor="white";
+    
+    // Node styling
+    node [fontname="Arial,sans-serif", fontsize=10];
+    edge [fontname="Arial,sans-serif", fontsize=8];
+    
+    // Title
+    label="Alpenglow Consensus Protocol - Certificate Generation System";
+    labelloc="t";
+    fontsize=16;
+    
+    // Subgraph for System Components
+    subgraph cluster_system {
+        label="System Components";
+        style=filled;
+        fillcolor="#f0f0f0";
+        
+        // Core entities
+        nodes [shape=ellipse, style=filled, fillcolor="#e6f3ff", label="Nodes\n(Network Participants)"];
+        slots [shape=ellipse, style=filled, fillcolor="#ffe6e6", label="Slots\n(Time Periods)"];
+        blocks [shape=ellipse, style=filled, fillcolor="#e6ffe6", label="Blocks\n(Data to Finalize)"];
+        stakes [shape=box, style=filled, fillcolor="#fff0e6", label="Node Stakes\n(Voting Power)"];
+    }
+    
+    // Subgraph for Vote Types (from Table 5)
+    subgraph cluster_votes {
+        label="Vote Types (Table 5)";
+        style=filled;
+        fillcolor="#f9f9f9";
+        
+        notar_vote [shape=box, style=filled, fillcolor="#cce5ff", label="NotarVote\n(Primary)"];
+        skip_vote [shape=box, style=filled, fillcolor="#ffcccc", label="SkipVote\n(Primary)"];
+        notar_fallback [shape=box, style=filled, fillcolor="#ccf0ff", label="NotarFallbackVote\n(Backup)"];
+        skip_fallback [shape=box, style=filled, fillcolor="#ffdddd", label="SkipFallbackVote\n(Backup)"];
+        final_vote [shape=box, style=filled, fillcolor="#ffffcc", label="FinalVote\n(Confirmation)"];
+    }
+    
+    // Subgraph for Certificate Types (from Table 6)
+    subgraph cluster_certificates {
+        label="Certificate Types (Table 6)";
+        style=filled;
+        fillcolor="#f0f9f0";
+        
+        fast_cert [shape=diamond, style=filled, fillcolor="#90EE90", label="FastFinalizationCert\n≥80% NotarVote"];
+        notar_cert [shape=diamond, style=filled, fillcolor="#98FB98", label="NotarizationCert\n≥60% NotarVote"];
+        notar_fallback_cert [shape=diamond, style=filled, fillcolor="#ADFF2F", label="NotarFallbackCert\n≥60% Combined Notar"];
+        skip_cert [shape=diamond, style=filled, fillcolor="#FFB6C1", label="SkipCert\n≥60% Combined Skip"];
+        final_cert [shape=diamond, style=filled, fillcolor="#FFD700", label="FinalizationCert\n≥60% FinalVote"];
+    }
+    
+    // Subgraph for Finalization
+    subgraph cluster_finalization {
+        label="Block Finalization";
+        style=filled;
+        fillcolor="#fff5f5";
+        
+        fast_finalize [shape=hexagon, style=filled, fillcolor="#FF6B6B", label="Fast Finalization\n(Direct)"];
+        slow_finalize [shape=hexagon, style=filled, fillcolor="#FFA07A", label="Slow Finalization\n(Via Final Cert)"];
+        finalized_blocks [shape=octagon, style=filled, fillcolor="#32CD32", label="Finalized Blocks"];
+    }
+    
+    // Vote to Certificate relationships
+    notar_vote -> notar_cert [label="≥60%", color="blue"];
+    notar_vote -> fast_cert [label="≥80%", color="darkblue", style=bold];
+    
+    notar_vote -> notar_fallback_cert [label="Combined", color="lightblue"];
+    notar_fallback -> notar_fallback_cert [label="≥60%", color="lightblue"];
+    
+    skip_vote -> skip_cert [label="Combined", color="red"];
+    skip_fallback -> skip_cert [label="≥60%", color="red"];
+    
+    final_vote -> final_cert [label="≥60%", color="gold"];
+    
+    // Certificate hierarchy and dependencies
+    notar_cert -> fast_cert [label="Required", style=dashed, color="green"];
+    notar_cert -> final_vote [label="Triggers", color="orange"];
+    
+    // Finalization paths
+    fast_cert -> fast_finalize [label="Direct Path", color="red", style=bold];
+    final_cert -> slow_finalize [label="Conditional", color="orange"];
+    notar_cert -> slow_finalize [label="Required", style=dashed, color="orange"];
+    
+    fast_finalize -> finalized_blocks [color="red", style=bold];
+    slow_finalize -> finalized_blocks [color="orange"];
+    
+    // Node participation
+    nodes -> notar_vote [label="Cast"];
+    nodes -> skip_vote [label="Cast"];
+    nodes -> notar_fallback [label="Cast\n(SafeToNotar)"];
+    nodes -> skip_fallback [label="Cast\n(SafeToSkip)"];
+    nodes -> final_vote [label="Cast"];
+    
+    // Stake influence
+    stakes -> notar_vote [label="Weighted", style=dotted];
+    stakes -> skip_vote [label="Weighted", style=dotted];
+    stakes -> notar_fallback [label="Weighted", style=dotted];
+    stakes -> skip_fallback [label="Weighted", style=dotted];
+    stakes -> final_vote [label="Weighted", style=dotted];
+    
+    // Slot and block context
+    slots -> notar_vote [style=dotted, color=gray];
+    slots -> skip_vote [style=dotted, color=gray];
+    blocks -> notar_vote [style=dotted, color=gray];
+    blocks -> notar_cert [style=dotted, color=gray];
+    
+    // Safety conditions (invisible nodes for layout)
+    safety [shape=note, style=filled, fillcolor="#FFFACD", 
+            label="Safety Properties:\n• No conflicting fast-finalization\n• Certificate hierarchy\n• Threshold enforcement\n• Pool storage limits"];
+    
+    liveness [shape=note, style=filled, fillcolor="#F0FFFF", 
+             label="Liveness Properties:\n• Finalized blocks have certificates\n• Eventually blocks get finalized"];
+    
+    // Position safety and liveness notes
+    {rank=same; safety; liveness}
+}

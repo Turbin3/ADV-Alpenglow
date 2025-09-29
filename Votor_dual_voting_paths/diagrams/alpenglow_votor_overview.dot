@@ -1,0 +1,189 @@
+digraph AlpenglowVotor {
+    // Graph attributes
+    rankdir=TB;
+    bgcolor="white";
+    fontname="Arial";
+    fontsize=14;
+    
+    // Node styles
+    node [shape=box, style=filled, fontname="Arial", fontsize=12];
+    
+    // Color scheme
+    // Blue: System components
+    // Green: Fast path (80%)
+    // Orange: Slow path (60%)
+    // Red: Byzantine/Safety
+    // Purple: Finalization
+    
+    // ============================================================================
+    // NETWORK AND NODE LAYER
+    // ============================================================================
+    
+    subgraph cluster_network {
+        label="Network Layer";
+        style=filled;
+        color=lightgray;
+        fontsize=14;
+        fontname="Arial";
+        
+        // Nodes
+        n1 [label="Node 1\n(25% stake)", fillcolor=lightblue];
+        n2 [label="Node 2\n(25% stake)", fillcolor=lightblue];
+        n3 [label="Node 3\n(25% stake)", fillcolor=lightblue];
+        n4 [label="Node 4\n(15% stake)", fillcolor=lightblue];
+        n5 [label="Node 5\n(10% stake)", fillcolor=lightblue];
+        
+        byzantine [label="Byzantine Nodes\n(<20% stake)", fillcolor=lightcoral, shape=octagon];
+        gst [label="Global Stabilization Time\n(GST)", fillcolor=wheat, shape=diamond];
+    }
+    
+    // ============================================================================
+    // BLOCK PROPOSAL LAYER
+    // ============================================================================
+    
+    subgraph cluster_proposal {
+        label="Block Proposal";
+        style=filled;
+        color=lightcyan;
+        
+        propose [label="ProposeBlock(slot, block)", fillcolor=lightsteelblue];
+        block [label="Proposed Block\nfor Slot S", fillcolor=lightsteelblue];
+    }
+    
+    // ============================================================================
+    // DUAL VOTING PATHS (CORE OF ALPENGLOW)
+    // ============================================================================
+    
+    subgraph cluster_voting {
+        label="Dual Voting Paths";
+        style=filled;
+        color=lightyellow;
+        
+        // Fast Path (80% threshold)
+        subgraph cluster_fast {
+            label="Fast Path (Single Round)";
+            style=filled;
+            color=lightgreen;
+            
+            notar_80 [label="Notarization Votes\n≥80% Stake", fillcolor=lightgreen];
+            fast_cert [label="Fast Final Certificate", fillcolor=green];
+            fast_final [label="Fast Finalization\nmin(δ₈₀%)", fillcolor=darkgreen, fontcolor=white];
+        }
+        
+        // Slow Path (60% threshold, two rounds)
+        subgraph cluster_slow {
+            label="Slow Path (Two Rounds)";
+            style=filled;
+            color=lightsalmon;
+            
+            // Round 1
+            notar_60 [label="Round 1:\nNotarization Votes\n≥60% Stake", fillcolor=orange];
+            notar_cert [label="Notarization Certificate", fillcolor=orange];
+            
+            // Round 2  
+            final_60 [label="Round 2:\nFinalization Votes\n≥60% Stake", fillcolor=darkorange];
+            final_cert [label="Finalization Certificate", fillcolor=darkorange];
+            slow_final [label="Slow Finalization\n2δ₆₀%", fillcolor=orangered, fontcolor=white];
+        }
+    }
+    
+    // ============================================================================
+    // FINALIZATION LAYER
+    // ============================================================================
+    
+    subgraph cluster_finalization {
+        label="Finalization Layer";
+        style=filled;
+        color=lavender;
+        
+        finalized [label="Finalized Block\nfor Slot S", fillcolor=mediumpurple, fontcolor=white];
+        
+        // Safety Properties
+        safety [label="Safety Properties:\n• Chain Consistency\n• No Conflicting Finalization\n• Byzantine Fault Tolerance", 
+               fillcolor=lightpink, shape=note];
+        
+        // Liveness Properties
+        liveness [label="Liveness Properties:\n• Eventual Finalization\n• Fast Path Liveness\n• Slow Path Liveness\n• Concurrent Execution", 
+                 fillcolor=lightcyan, shape=note];
+    }
+    
+    // ============================================================================
+    // SYSTEM STATE AND MONITORING
+    // ============================================================================
+    
+    subgraph cluster_state {
+        label="System State";
+        style=filled;
+        color=whitesmoke;
+        
+        votes_db [label="Votes Database\n• Round One Votes\n• Round Two Votes", fillcolor=lightgray];
+        certificates [label="Certificates Store\n• Notar Certificates\n• Final Certificates", fillcolor=lightgray];
+        clock [label="Global Clock", fillcolor=lightgray];
+        sync [label="Network Synchrony\nStatus", fillcolor=lightgray];
+    }
+    
+    // ============================================================================
+    // FLOW CONNECTIONS
+    // ============================================================================
+    
+    // Block proposal flow
+    {n1, n2, n3, n4, n5} -> propose;
+    propose -> block;
+    
+    // Fast path flow (80% threshold)
+    block -> notar_80 [label="80% participate", color=green, fontcolor=green];
+    notar_80 -> fast_cert [color=green];
+    fast_cert -> fast_final [color=green];
+    fast_final -> finalized [color=green, label="Single Round"];
+    
+    // Slow path flow (60% threshold, two rounds)
+    block -> notar_60 [label="60% participate", color=orange, fontcolor=orange];
+    notar_60 -> notar_cert [color=orange, label="Round 1"];
+    notar_cert -> final_60 [color=orange];
+    final_60 -> final_cert [color=orange, label="Round 2"];
+    final_cert -> slow_final [color=orange];
+    slow_final -> finalized [color=orange, label="Two Rounds"];
+    
+    // Concurrent execution (whichever completes first)
+    fast_final -> finalized [style=dashed, label="min(δ₈₀%, 2δ₆₀%)", color=purple];
+    slow_final -> finalized [style=dashed, color=purple];
+    
+    // State tracking
+    {notar_80, notar_60} -> votes_db [style=dotted];
+    final_60 -> votes_db [style=dotted];
+    {notar_cert, final_cert, fast_cert} -> certificates [style=dotted];
+    
+    // Safety and liveness monitoring
+    finalized -> safety [style=dotted, color=red];
+    finalized -> liveness [style=dotted, color=blue];
+    
+    // Time and synchrony
+    gst -> sync [label="After GST"];
+    clock -> sync;
+    sync -> {fast_final, slow_final} [style=dotted, label="Network Sync Required"];
+    
+    // Byzantine influence (negative impact)
+    byzantine -> {notar_80, notar_60, final_60} [color=red, style=dashed, label="<20% attack"];
+    
+    // ============================================================================
+    // LEGEND
+    // ============================================================================
+    
+    subgraph cluster_legend {
+        label="Legend";
+        style=filled;
+        color=white;
+        
+        legend_fast [label="Fast Path (80%)", fillcolor=lightgreen, shape=box];
+        legend_slow [label="Slow Path (60%)", fillcolor=lightsalmon, shape=box];
+        legend_byzantine [label="Byzantine Threat", fillcolor=lightcoral, shape=octagon];
+        legend_finalization [label="Finalization", fillcolor=mediumpurple, shape=box];
+        
+        // Invisible edges for layout
+        legend_fast -> legend_slow -> legend_byzantine -> legend_finalization [style=invis];
+    }
+    
+    // Title
+    labelloc="t";
+    label="Solana Alpenglow Votor: Dual Voting Paths Overview\nFast Finalization (80% stake, 1 round) vs Slow Finalization (60% stake, 2 rounds)";
+}

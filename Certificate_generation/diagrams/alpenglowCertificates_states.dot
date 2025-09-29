@@ -1,0 +1,78 @@
+digraph AlpenglowStateTransitions {
+    // Graph attributes
+    rankdir=LR;
+    fontname="Arial,sans-serif";
+    fontsize=12;
+    bgcolor="white";
+    
+    // Title
+    label="Alpenglow Certificate Generation - State Transitions";
+    labelloc="t";
+    fontsize=16;
+    
+    // Node styling
+    node [fontname="Arial,sans-serif", fontsize=10, shape=ellipse];
+    edge [fontname="Arial,sans-serif", fontsize=8];
+    
+    // Initial state
+    init [shape=circle, style=filled, fillcolor="#FFE4E1", label="Initial State\n• Empty pools\n• No votes\n• No certificates"];
+    
+    // Voting states
+    voting [shape=box, style=filled, fillcolor="#E6F3FF", label="Voting Phase\n• Nodes cast votes\n• Stakes counted\n• Thresholds checked"];
+    
+    // Certificate generation states
+    cert_gen [shape=diamond, style=filled, fillcolor="#E6FFE6", label="Certificate\nGeneration\n• Thresholds met\n• Certificates created"];
+    
+    // Finalization states
+    finalization [shape=hexagon, style=filled, fillcolor="#FFFACD", label="Block\nFinalization\n• Fast or Slow path\n• Blocks finalized"];
+    
+    // Final state
+    final_state [shape=doublecircle, style=filled, fillcolor="#F0FFF0", label="Finalized\nState\n• Blocks committed\n• Consensus reached"];
+    
+    // Main flow
+    init -> voting [label="Nodes start\nvoting"];
+    voting -> cert_gen [label="Thresholds\nreached"];
+    cert_gen -> finalization [label="Certificates\ngenerated"];
+    finalization -> final_state [label="Blocks\nfinalized"];
+    
+    // Feedback loops
+    voting -> voting [label="More votes\ncast", style=dashed];
+    cert_gen -> voting [label="Trigger final\nvotes", style=dashed, color="orange"];
+    
+    // Subgraph for vote types detail
+    subgraph cluster_vote_detail {
+        label="Vote Types & Thresholds";
+        style=filled;
+        fillcolor="#F5F5F5";
+        
+        notar_60 [shape=box, fillcolor="#CCE5FF", label="NotarVote\n≥60%\n→ NotarizationCert"];
+        notar_80 [shape=box, fillcolor="#99CCFF", label="NotarVote\n≥80%\n→ FastFinalizationCert"];
+        skip_60 [shape=box, fillcolor="#FFCCCC", label="Skip Combined\n≥60%\n→ SkipCert"];
+        final_60 [shape=box, fillcolor="#FFFFCC", label="FinalVote\n≥60%\n→ FinalizationCert"];
+    }
+    
+    // Connect vote details to main flow
+    voting -> notar_60 [style=dotted];
+    voting -> notar_80 [style=dotted];
+    voting -> skip_60 [style=dotted];
+    voting -> final_60 [style=dotted];
+    
+    notar_60 -> cert_gen [style=dotted];
+    notar_80 -> cert_gen [style=dotted];
+    skip_60 -> cert_gen [style=dotted];
+    final_60 -> cert_gen [style=dotted];
+    
+    // Subgraph for safety conditions
+    subgraph cluster_safety {
+        label="Safety & Liveness";
+        style=filled;
+        fillcolor="#FFF8DC";
+        
+        safety_props [shape=note, label="Safety:\n• No conflicting fast-finalization\n• Certificate hierarchy\n• Threshold enforcement"];
+        liveness_props [shape=note, label="Liveness:\n• Eventual finalization\n• Certificate requirements"];
+    }
+    
+    // Connect safety to states
+    cert_gen -> safety_props [style=dotted, color="red"];
+    finalization -> liveness_props [style=dotted, color="blue"];
+}

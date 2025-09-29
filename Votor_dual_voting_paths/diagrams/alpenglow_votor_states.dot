@@ -1,0 +1,131 @@
+digraph AlpenglowVotorStates {
+    // Graph attributes for state machine
+    rankdir=LR;
+    bgcolor="white";
+    fontname="Arial";
+    fontsize=14;
+    
+    // Node styles
+    node [shape=circle, style=filled, fontname="Arial", fontsize=11];
+    
+    // ============================================================================
+    // INITIAL STATE
+    // ============================================================================
+    
+    init [label="Init", fillcolor=lightcyan, shape=doublecircle];
+    
+    // ============================================================================
+    // BLOCK PROPOSAL STATES
+    // ============================================================================
+    
+    proposed [label="Block\nProposed", fillcolor=lightblue];
+    
+    // ============================================================================
+    // VOTING STATES
+    // ============================================================================
+    
+    voting_round1 [label="Round 1\nVoting\n(Notarization)", fillcolor=lightyellow];
+    
+    // Intermediate certificate states
+    notar_cert_created [label="Notarization\nCertificate\nCreated", fillcolor=orange];
+    
+    voting_round2 [label="Round 2\nVoting\n(Finalization)", fillcolor=lightsalmon];
+    
+    // ============================================================================
+    // THRESHOLD ACHIEVEMENT STATES
+    // ============================================================================
+    
+    threshold_60_r1 [label="60% Stake\nRound 1\nAchieved", fillcolor=gold];
+    threshold_80_r1 [label="80% Stake\nRound 1\nAchieved", fillcolor=lightgreen];
+    threshold_60_r2 [label="60% Stake\nRound 2\nAchieved", fillcolor=darkorange];
+    
+    // ============================================================================
+    // FINALIZATION STATES  
+    // ============================================================================
+    
+    fast_finalized [label="Fast\nFinalized", fillcolor=green, fontcolor=white];
+    slow_finalized [label="Slow\nFinalized", fillcolor=red, fontcolor=white];
+    
+    // Final state
+    finalized [label="Block\nFinalized", fillcolor=purple, fontcolor=white, shape=doublecircle];
+    
+    // ============================================================================
+    // ERROR STATES
+    // ============================================================================
+    
+    byzantine_attack [label="Byzantine\nAttack\nDetected", fillcolor=crimson, fontcolor=white, shape=octagon];
+    timeout [label="Timeout\n(No Consensus)", fillcolor=gray, fontcolor=white, shape=octagon];
+    
+    // ============================================================================
+    // STATE TRANSITIONS
+    // ============================================================================
+    
+    // Initialization
+    init -> proposed [label="ProposeBlock(s,b)"];
+    
+    // Start voting
+    proposed -> voting_round1 [label="CastNotarVote(n,s,b)"];
+    
+    // Round 1 outcomes
+    voting_round1 -> threshold_60_r1 [label="60% ≤ stake < 80%", color=orange];
+    voting_round1 -> threshold_80_r1 [label="stake ≥ 80%", color=green];
+    
+    // Certificate creation
+    threshold_60_r1 -> notar_cert_created [label="CreateNotarCert(s,b)", color=orange];
+    threshold_80_r1 -> fast_finalized [label="CreateFastFinalCert(s,b)\n+\nFastFinalize(s,b)", color=green];
+    
+    // Round 2 (slow path only)
+    notar_cert_created -> voting_round2 [label="CastFinalVote(n,s)", color=orange];
+    voting_round2 -> threshold_60_r2 [label="stake ≥ 60%", color=orange];
+    threshold_60_r2 -> slow_finalized [label="CreateFinalCert(s)\n+\nSlowFinalize(s,b)", color=red];
+    
+    // Final convergence (concurrent execution)
+    fast_finalized -> finalized [label="Single Round\nmin(δ₈₀%)", color=green];
+    slow_finalized -> finalized [label="Two Rounds\n2δ₆₀%", color=red];
+    
+    // Error conditions
+    voting_round1 -> byzantine_attack [label="Byzantine nodes\n≥ 20% stake", color=crimson, style=dashed];
+    voting_round2 -> byzantine_attack [label="Byzantine nodes\n≥ 20% stake", color=crimson, style=dashed];
+    
+    voting_round1 -> timeout [label="Insufficient\nparticipation", color=gray, style=dashed];
+    voting_round2 -> timeout [label="Insufficient\nparticipation", color=gray, style=dashed];
+    
+    // Self-loops for continuous operations
+    voting_round1 -> voting_round1 [label="Additional\nvotes", style=dotted];
+    voting_round2 -> voting_round2 [label="Additional\nvotes", style=dotted];
+    
+    // ============================================================================
+    // INVARIANT ANNOTATIONS
+    // ============================================================================
+    
+    // Safety invariants (always hold)
+    safety_inv [label="Safety Invariants:\n• ChainConsistency\n• NoConflictingFinalization\n• ByzantineFaultSafety", 
+               shape=note, fillcolor=lightpink, style=dashed];
+    
+    // Liveness properties (eventually hold)
+    liveness_prop [label="Liveness Properties:\n• EventualFinalization\n• FastPathLiveness\n• SlowPathLiveness", 
+                  shape=note, fillcolor=lightcyan, style=dashed];
+    
+    // Connect invariants to relevant states
+    {fast_finalized, slow_finalized, finalized} -> safety_inv [style=dotted, color=red];
+    {threshold_80_r1, threshold_60_r2} -> liveness_prop [style=dotted, color=blue];
+    
+    // ============================================================================
+    // TIMING ANNOTATIONS
+    // ============================================================================
+    
+    gst_marker [label="GST\n(Global Stabilization\nTime)", shape=diamond, fillcolor=wheat];
+    sync_marker [label="Network\nSynchrony", shape=diamond, fillcolor=lightsteelblue];
+    
+    gst_marker -> sync_marker [label="clock ≥ GST"];
+    sync_marker -> {fast_finalized, slow_finalized} [style=dotted, label="Required for\nliveness"];
+    
+    // Title and layout
+    labelloc="t";
+    label="Alpenglow Votor State Transition Diagram\nFormal Verification Model with Dual Finalization Paths";
+    
+    // Rank same level nodes
+    {rank=same; threshold_60_r1; threshold_80_r1;}
+    {rank=same; fast_finalized; slow_finalized;}
+    {rank=same; byzantine_attack; timeout;}
+}
