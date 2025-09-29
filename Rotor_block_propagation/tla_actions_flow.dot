@@ -1,0 +1,71 @@
+digraph TLAProtocolActions {
+    rankdir=LR;
+    node [shape=box, style=rounded];
+    
+    // Initial state
+    init [label="Init\nnetworkTime = 0\nmessagePool = {}\nshreds = {}", shape=ellipse, fillcolor=lightgreen, style=filled];
+    
+    // Time advancement phase
+    time_advance [label="TimeAdvance\nnetworkTime++\n(until 210)", fillcolor=lightyellow, style=filled];
+    
+    // Leader action
+    leader_gen [label="LeaderGenerateSlice\n• Check: isLeader[slot] = TRUE\n• Generate 4 shreds\n• Send SHRED messages\n• dest = assignments[shred.shredIdx]\n• assignments = relayAssignments[sliceId]", fillcolor=gold, style=filled];
+    
+    // Message pool state
+    msgs_shred [label="MessagePool\nContains SHRED messages\ntimestamp = networkTime\ntype = 'SHRED'", fillcolor=lightblue, style=filled];
+    
+    // Relay forwarding
+    relay_forward [label="RelayForwardShred\n• Check: msg.type = 'SHRED'\n• Check: networkTime ≥ timestamp + Delta\n• Forward as RELAY_SHRED\n• dest = all other nodes", fillcolor=orange, style=filled];
+    
+    // Message pool with relay messages
+    msgs_relay [label="MessagePool\nContains RELAY_SHRED messages\ntype = 'RELAY_SHRED'\nfrom relays", fillcolor=lightcyan, style=filled];
+    
+    // Node reception
+    node_receive [label="NodeReceiveShred\n• Check: type ∈ {'SHRED', 'RELAY_SHRED'}\n• Check: networkTime ≥ timestamp + Delta\n• Update receivedShreds\n• Check reconstruction threshold", fillcolor=lightcoral, style=filled];
+    
+    // Reconstruction state
+    reconstructed [label="Nodes State\nreconstructedSlices updated\nCardinality(receivedShreds) ≥ 2", fillcolor=lightgreen, style=filled];
+    
+    // Block completion
+    complete_block [label="CompleteBlock\n• Check: all slices reconstructed\n• Update completedBlocks\n• Protocol success!", fillcolor=green, style=filled];
+    
+    // Final state
+    final [label="Final State\nBlocks completed\nProtocol verified ✓", shape=ellipse, fillcolor=green, style=filled];
+    
+    // Flow connections
+    init -> time_advance [label="Start"];
+    time_advance -> leader_gen [label="networkTime = 200"];
+    leader_gen -> msgs_shred [label="Creates SHRED\nmessages"];
+    
+    msgs_shred -> time_advance [label="Continue time"];
+    time_advance -> relay_forward [label="networkTime ≥ 201\n(timestamp + Delta)"];
+    
+    relay_forward -> msgs_relay [label="Creates RELAY_SHRED\nmessages"];
+    msgs_relay -> node_receive [label="Process messages"];
+    
+    node_receive -> reconstructed [label="Update state"];
+    reconstructed -> complete_block [label="Threshold met"];
+    complete_block -> final [label="Success"];
+    
+    // Timing constraints
+    subgraph cluster_constraints {
+        label="TLA+ Constraints & Invariants";
+        style=filled;
+        fillcolor=lightyellow;
+        
+        constraints [label="• Delta = 1 (network delay)\n• SmallGamma = 2 (reconstruction threshold)\n• Gamma = 4 (total shreds)\n• MaxSlots = 1, MaxSlices = 1\n• TimeAdvance < 210", shape=note];
+    }
+    
+    // Actions legend
+    subgraph cluster_actions {
+        label="TLA+ Actions";
+        style=filled;
+        fillcolor=white;
+        
+        action1 [label="LeaderGenerateSlice", fillcolor=gold, style=filled];
+        action2 [label="RelayForwardShred", fillcolor=orange, style=filled];
+        action3 [label="NodeReceiveShred", fillcolor=lightcoral, style=filled];
+        action4 [label="TimeAdvance", fillcolor=lightyellow, style=filled];
+        action5 [label="CompleteBlock", fillcolor=green, style=filled];
+    }
+}

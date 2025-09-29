@@ -1,0 +1,74 @@
+digraph RotorProtocol {
+    rankdir=TB;
+    node [shape=box, style=rounded];
+    
+    // Define node styles
+    subgraph cluster_phase1 {
+        label="Phase 1: Leader → Assigned Relays";
+        style=filled;
+        fillcolor=lightblue;
+        
+        leader [label="Leader (n1)\nSlot 1 Leader", shape=ellipse, fillcolor=gold, style=filled];
+        
+        // Shred generation
+        shreds [label="Generate 4 Shreds\n(Gamma=4, SmallGamma=2)\nReed-Solomon Encoding", shape=diamond, fillcolor=lightgreen, style=filled];
+        
+        // Relay assignments - non-deterministic in TLA+
+        relays [label="Assigned Relays\n(relayAssignments[sliceId][shredIdx])\nNon-deterministic assignment", fillcolor=orange, style=filled];
+    }
+    
+    subgraph cluster_phase2 {
+        label="Phase 2: Relays → All Nodes";
+        style=filled;
+        fillcolor=lightcyan;
+        
+        // All nodes for phase 2
+        node1 [label="Node n1\n(Leader)", fillcolor=gold, style=filled];
+        node2 [label="Node n2", fillcolor=lightgray, style=filled];
+        node3 [label="Node n3", fillcolor=lightgray, style=filled];
+    }
+    
+    subgraph cluster_reconstruction {
+        label="Phase 3: Reconstruction & Completion";
+        style=filled;
+        fillcolor=lightyellow;
+        
+        recon [label="Reed-Solomon\nReconstruction\n(≥2 shreds needed)", shape=diamond, fillcolor=lightcoral, style=filled];
+        complete [label="Block Completion\nAll slices reconstructed", shape=ellipse, fillcolor=lightgreen, style=filled];
+    }
+    
+    // Phase 1 flows
+    leader -> shreds [label="Generate"];
+    shreds -> relays [label="SHRED messages\ntype: 'SHRED'\ndest: assignments[shred.shredIdx]"];
+    
+    // Phase 2 flows - Relays forward to all other nodes
+    relays -> node1 [label="RELAY_SHRED\nto all nodes except\nsource and relay", color=blue];
+    relays -> node2 [label="RELAY_SHRED\nto all nodes except\nsource and relay", color=blue];
+    relays -> node3 [label="RELAY_SHRED\nto all nodes except\nsource and relay", color=blue];
+    
+    // Phase 3 flows
+    node1 -> recon [label="Receives ≥2 shreds"];
+    node2 -> recon [label="Receives ≥2 shreds"];
+    node3 -> recon [label="Receives ≥2 shreds"];
+    
+    recon -> complete [label="Slice reconstructed"];
+    
+    // Network timing constraints
+    timing [label="Network Timing\nDelta = 1\nTimeAdvance < 210", shape=note, fillcolor=yellow, style=filled];
+    
+    // TLA+ Implementation Note
+    implementation [label="⚠️ TLA+ Implementation Note:\nrelayAssignments uses CHOOSE operator\nwhich is non-deterministic.\nActual relay selection varies per execution.", shape=note, fillcolor=lightcoral, style=filled];
+    
+    // Legend
+    subgraph cluster_legend {
+        label="Message Types";
+        style=filled;
+        fillcolor=white;
+        
+        msg1 [label="SHRED\nLeader → Relay", shape=note, fillcolor=lightgreen];
+        msg2 [label="RELAY_SHRED\nRelay → All Nodes", shape=note, fillcolor=lightblue];
+    }
+    
+    // Add network delay annotations
+    {rank=same; node1; node2; node3;}
+}
