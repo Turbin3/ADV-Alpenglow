@@ -1,0 +1,2280 @@
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2.20 of Day Month 20?? (rev: 4c54d98)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 27 and seed -1051002536649922818 with 1 worker on 16 cores with 7097MB heap and 64MB offheap memory [pid: 107798] (Linux 6.16.8-200.fc42.x86_64 amd64, Red Hat, Inc. 21.0.8 x86_64, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file /home/apaar/code/tla+/Rotor_block_propagation/rotorBlockPropagation.tla
+Parsing file /tmp/tlc-10239947706770887936/Integers.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Parsing file /tmp/tlc-10239947706770887936/Sequences.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-10239947706770887936/FiniteSets.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-10239947706770887936/TLC.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-10239947706770887936/Naturals.tla (jar:file:/home/apaar/.vscode/extensions/tlaplus.vscode-ide-2025.9.251809/tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module rotorBlockPropagation
+Linting of module rotorBlockPropagation
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2025-09-30 02:36:10)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2025-09-30 02:36:10.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(9) at 2025-09-30 02:36:13: 108,177 states generated (108,177 s/min), 40,401 distinct states found (40,401 ds/min), 30,932 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(11) at 2025-09-30 02:37:13: 2,741,444 states generated (2,633,267 s/min), 909,493 distinct states found (869,092 ds/min), 643,921 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2201:0 @!@!@
+The coverage statistics at 2025-09-30 02:37:13 (see https://explain.tlapl.us/module-coverage-statistics for how to interpret the following statistics).
+@!@!@ENDMSG 2201 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<messagePool line 16, col 10 to line 16, col 20 of module rotorBlockPropagation>: 390646
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<relayAssignments line 19, col 10 to line 19, col 25 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<blocks line 17, col 10 to line 17, col 15 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<byzantineNodes line 22, col 10 to line 22, col 23 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<networkTime line 20, col 10 to line 20, col 20 of module rotorBlockPropagation>: 10
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<shreds line 18, col 10 to line 18, col 15 of module rotorBlockPropagation>: 2
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<nodeStates line 15, col 11 to line 15, col 20 of module rotorBlockPropagation>: 715
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<correctNodes line 21, col 10 to line 21, col 21 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2773:0 @!@!@
+<Init line 69, col 1 to line 69, col 4 of module rotorBlockPropagation>: 1:1
+@!@!@ENDMSG 2773 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 70, col 21 to line 78, col 43 of module rotorBlockPropagation: 1:3
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 70, col 28 to line 70, col 32 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 79, col 8 to line 79, col 23 of module rotorBlockPropagation: 1:22
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 80, col 17 to line 81, col 99 of module rotorBlockPropagation: 1:2
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 80, col 24 to line 80, col 34 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 82, col 17 to line 82, col 62 of module rotorBlockPropagation: 1:4
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |line 82, col 24 to line 82, col 54 of module rotorBlockPropagation: 1:8
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 82, col 25 to line 82, col 35 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 82, col 42 to line 82, col 53 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 83, col 27 to line 83, col 115 of module rotorBlockPropagation: 1:4
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |line 83, col 34 to line 83, col 64 of module rotorBlockPropagation: 1:8
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 83, col 35 to line 83, col 45 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 83, col 52 to line 83, col 63 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 85, col 8 to line 85, col 88 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 86, col 8 to line 86, col 44 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<LeaderGenerateSlice line 181, col 1 to line 181, col 19 of module rotorBlockPropagation>: 9:9
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 183, col 12 to line 183, col 51 of module rotorBlockPropagation: 796830
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 183, col 12 to line 183, col 44 of module rotorBlockPropagation: 796821
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 183, col 48 to line 183, col 51 of module rotorBlockPropagation: 796821
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 184, col 12 to line 184, col 35 of module rotorBlockPropagation: 265617
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 184, col 12 to line 184, col 28 of module rotorBlockPropagation: 265608
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 184, col 32 to line 184, col 35 of module rotorBlockPropagation: 265608
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 185, col 12 to line 185, col 55 of module rotorBlockPropagation: 265608
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 185, col 60 to line 185, col 95 of module rotorBlockPropagation: 265618
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 185, col 60 to line 185, col 90 of module rotorBlockPropagation: 265609
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 185, col 94 to line 185, col 95 of module rotorBlockPropagation: 265609
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 197, col 18 to line 197, col 65 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 197, col 28 to line 197, col 65 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 29 to line 197, col 34 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 43 to line 197, col 64 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 56 to line 197, col 64 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 186, col 29 to line 186, col 80 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 157, col 22 to line 157, col 101 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 156, col 23 to line 156, col 78 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 158, col 25 to line 158, col 44 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 159, col 8 to line 167, col 41 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 159, col 9 to line 167, col 23 of module rotorBlockPropagation: 36
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 167, col 33 to line 167, col 40 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 44 to line 186, col 49 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 52 to line 186, col 55 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 58 to line 186, col 65 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 198, col 18 to line 198, col 62 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 198, col 33 to line 198, col 62 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 198, col 33 to line 198, col 43 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 198, col 50 to line 198, col 62 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |||line 190, col 33 to line 196, col 72 of module rotorBlockPropagation: 9:24925
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 190, col 34 to line 195, col 47 of module rotorBlockPropagation: 72
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 196, col 42 to line 196, col 50 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 186, col 29 to line 186, col 80 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 157, col 22 to line 157, col 101 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 156, col 23 to line 156, col 78 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 158, col 25 to line 158, col 44 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||||line 159, col 8 to line 167, col 41 of module rotorBlockPropagation: 9:99
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 159, col 9 to line 167, col 23 of module rotorBlockPropagation: 36
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 167, col 33 to line 167, col 40 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 44 to line 186, col 49 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 52 to line 186, col 55 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 58 to line 186, col 65 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 196, col 63 to line 196, col 71 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 22 to line 182, col 33 of module rotorBlockPropagation: 265614
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 45 to line 182, col 55 of module rotorBlockPropagation: 265614
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 71 to line 182, col 82 of module rotorBlockPropagation: 265614
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 199, col 8 to line 199, col 100 of module rotorBlockPropagation: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<RelayForwardShred line 202, col 1 to line 202, col 17 of module rotorBlockPropagation>: 497473:975472
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 204, col 12 to line 204, col 29 of module rotorBlockPropagation: 2694818
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 204, col 12 to line 204, col 19 of module rotorBlockPropagation: 1719343
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 205, col 12 to line 205, col 36 of module rotorBlockPropagation: 1951014
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 205, col 12 to line 205, col 19 of module rotorBlockPropagation: 975541
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 205, col 25 to line 205, col 36 of module rotorBlockPropagation: 975542
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 206, col 12 to line 206, col 47 of module rotorBlockPropagation: 975479
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 206, col 12 to line 206, col 22 of module rotorBlockPropagation: 975545
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 206, col 27 to line 206, col 47 of module rotorBlockPropagation: 975545
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 211, col 18 to line 217, col 60 of module rotorBlockPropagation: 975481
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 211, col 33 to line 217, col 60 of module rotorBlockPropagation: 975481
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 211, col 34 to line 211, col 52 of module rotorBlockPropagation: 975482
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||line 212, col 18 to line 217, col 60 of module rotorBlockPropagation: 975484:1950952
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 212, col 19 to line 217, col 34 of module rotorBlockPropagation: 975484
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 217, col 47 to line 217, col 59 of module rotorBlockPropagation: 975484
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 203, col 19 to line 203, col 29 of module rotorBlockPropagation: 265618
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 218, col 8 to line 218, col 108 of module rotorBlockPropagation: 975475
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<NodeReceiveShred line 221, col 1 to line 221, col 16 of module rotorBlockPropagation>: 125091:1427513
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 223, col 12 to line 223, col 26 of module rotorBlockPropagation: 6585631
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 223, col 12 to line 223, col 19 of module rotorBlockPropagation: 5158113
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 223, col 23 to line 223, col 26 of module rotorBlockPropagation: 5158121
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 224, col 12 to line 224, col 48 of module rotorBlockPropagation: 3146894
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 224, col 12 to line 224, col 19 of module rotorBlockPropagation: 1719376
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 224, col 25 to line 224, col 48 of module rotorBlockPropagation: 1719377
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 225, col 12 to line 225, col 47 of module rotorBlockPropagation: 1427525
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 225, col 12 to line 225, col 22 of module rotorBlockPropagation: 1719378
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 225, col 27 to line 225, col 47 of module rotorBlockPropagation: 1719378
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 99, col 8 to line 99, col 33 of module rotorBlockPropagation: 2855055
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 99, col 8 to line 99, col 17 of module rotorBlockPropagation: 1427530
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 99, col 23 to line 99, col 33 of module rotorBlockPropagation: 1427530
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 100, col 8 to line 100, col 38 of module rotorBlockPropagation: 2855060
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 100, col 8 to line 100, col 21 of module rotorBlockPropagation: 1427530
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 100, col 27 to line 100, col 38 of module rotorBlockPropagation: 1427530
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 101, col 8 to line 101, col 34 of module rotorBlockPropagation: 2855061
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 101, col 8 to line 101, col 21 of module rotorBlockPropagation: 1427532
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 101, col 27 to line 101, col 34 of module rotorBlockPropagation: 1427534
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 102, col 8 to line 102, col 30 of module rotorBlockPropagation: 1427534
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 102, col 8 to line 102, col 17 of module rotorBlockPropagation: 1427535
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 102, col 22 to line 102, col 30 of module rotorBlockPropagation: 1427535
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 103, col 8 to line 103, col 22 of module rotorBlockPropagation: 2855070
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 103, col 8 to line 103, col 17 of module rotorBlockPropagation: 1427536
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 104, col 8 to line 104, col 29 of module rotorBlockPropagation: 2855075
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 104, col 8 to line 104, col 24 of module rotorBlockPropagation: 1427540
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 105, col 8 to line 105, col 28 of module rotorBlockPropagation: 2855080
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 105, col 8 to line 105, col 23 of module rotorBlockPropagation: 1427540
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 106, col 8 to line 106, col 27 of module rotorBlockPropagation: 2855080
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 106, col 8 to line 106, col 22 of module rotorBlockPropagation: 1427540
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 226, col 23 to line 226, col 33 of module rotorBlockPropagation: 1427540
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 89, col 24 to line 89, col 44 of module rotorBlockPropagation: 2855083
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 89, col 24 to line 89, col 27 of module rotorBlockPropagation: 1427544
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 89, col 33 to line 89, col 44 of module rotorBlockPropagation: 1427545
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 227, col 26 to line 227, col 29 of module rotorBlockPropagation: 1427547
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 231, col 18 to line 235, col 57 of module rotorBlockPropagation: 1427547
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 231, col 32 to line 235, col 57 of module rotorBlockPropagation: 1427547
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 231, col 33 to line 231, col 42 of module rotorBlockPropagation: 1427547
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 232, col 21 to line 232, col 72 of module rotorBlockPropagation: 1427517
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 232, col 56 to line 232, col 72 of module rotorBlockPropagation: 1427548
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 230, col 37 to line 230, col 90 of module rotorBlockPropagation: 1427550
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 230, col 37 to line 230, col 77 of module rotorBlockPropagation: 1427552
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||line 230, col 84 to line 230, col 90 of module rotorBlockPropagation: 1427552:1388598
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 230, col 85 to line 230, col 89 of module rotorBlockPropagation: 1427552
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 233, col 21 to line 235, col 56 of module rotorBlockPropagation: 1427518
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 233, col 51 to line 235, col 56 of module rotorBlockPropagation: 1427557
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 233, col 54 to line 233, col 97 of module rotorBlockPropagation: 1427557
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 233, col 54 to line 233, col 83 of module rotorBlockPropagation: 1427557
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 233, col 66 to line 233, col 82 of module rotorBlockPropagation: 1427557
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 230, col 37 to line 230, col 90 of module rotorBlockPropagation: 1427557
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 230, col 37 to line 230, col 77 of module rotorBlockPropagation: 1427557
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |||||||line 230, col 84 to line 230, col 90 of module rotorBlockPropagation: 1427559:1388606
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||||line 230, col 85 to line 230, col 89 of module rotorBlockPropagation: 1427561
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 233, col 88 to line 233, col 97 of module rotorBlockPropagation: 1427563
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 234, col 56 to line 234, col 72 of module rotorBlockPropagation: 637206
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||line 234, col 63 to line 234, col 72 of module rotorBlockPropagation: 637206:356204
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 234, col 64 to line 234, col 71 of module rotorBlockPropagation: 637206
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 236, col 18 to line 236, col 51 of module rotorBlockPropagation: 1427566
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 222, col 19 to line 222, col 29 of module rotorBlockPropagation: 265628
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 222, col 41 to line 222, col 45 of module rotorBlockPropagation: 265628
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 237, col 8 to line 237, col 96 of module rotorBlockPropagation: 1427518
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<TimeAdvance line 240, col 1 to line 240, col 11 of module rotorBlockPropagation>: 265628:265628
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 241, col 8 to line 241, col 24 of module rotorBlockPropagation: 265628
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 242, col 8 to line 242, col 37 of module rotorBlockPropagation: 265628
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 243, col 8 to line 243, col 108 of module rotorBlockPropagation: 265628
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<CompleteBlock line 246, col 1 to line 246, col 13 of module rotorBlockPropagation>: 21445:73314
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 248, col 12 to line 248, col 55 of module rotorBlockPropagation: 870201
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 248, col 12 to line 248, col 15 of module rotorBlockPropagation: 796887
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 248, col 24 to line 248, col 55 of module rotorBlockPropagation: 796887
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 250, col 14 to line 250, col 72 of module rotorBlockPropagation: 851499
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 250, col 14 to line 250, col 31 of module rotorBlockPropagation: 778188
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 250, col 37 to line 250, col 72 of module rotorBlockPropagation: 778188
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 249, col 28 to line 249, col 39 of module rotorBlockPropagation: 778188
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 251, col 12 to line 252, col 53 of module rotorBlockPropagation: 73314
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 247, col 20 to line 247, col 31 of module rotorBlockPropagation: 265630
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 247, col 43 to line 247, col 53 of module rotorBlockPropagation: 265630
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 253, col 8 to line 253, col 109 of module rotorBlockPropagation: 73314
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<ByzantineAction line 256, col 1 to line 256, col 15 of module rotorBlockPropagation>: 0:0
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 260, col 16 to line 260, col 49 of module rotorBlockPropagation: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 257, col 20 to line 257, col 33 of module rotorBlockPropagation: 265631
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 261, col 8 to line 261, col 92 of module rotorBlockPropagation: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<TypeInvariant line 360, col 1 to line 360, col 13 of module rotorBlockPropagation>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 361, col 5 to line 368, col 40 of module rotorBlockPropagation: 909691
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 361, col 8 to line 363, col 41 of module rotorBlockPropagation: 909692
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 362, col 9 to line 363, col 41 of module rotorBlockPropagation: 2729079
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 361, col 20 to line 361, col 24 of module rotorBlockPropagation: 909693
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 364, col 8 to line 368, col 40 of module rotorBlockPropagation: 909693
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 365, col 9 to line 368, col 40 of module rotorBlockPropagation: 5854385
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 365, col 12 to line 365, col 31 of module rotorBlockPropagation: 5854385
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 366, col 12 to line 366, col 29 of module rotorBlockPropagation: 5854391
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 367, col 12 to line 367, col 34 of module rotorBlockPropagation: 5854392
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 99, col 5 to line 106, col 27 of module rotorBlockPropagation: 5854392
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 99, col 8 to line 99, col 33 of module rotorBlockPropagation: 5854392
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 100, col 8 to line 100, col 38 of module rotorBlockPropagation: 5854399
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 101, col 8 to line 101, col 34 of module rotorBlockPropagation: 5854399
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 102, col 8 to line 102, col 30 of module rotorBlockPropagation: 5854399
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 103, col 8 to line 103, col 22 of module rotorBlockPropagation: 5854399
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 104, col 8 to line 104, col 29 of module rotorBlockPropagation: 5854399
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 104, col 8 to line 104, col 24 of module rotorBlockPropagation: 5854406
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 105, col 8 to line 105, col 28 of module rotorBlockPropagation: 5854413
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 105, col 8 to line 105, col 23 of module rotorBlockPropagation: 5854420
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 106, col 8 to line 106, col 27 of module rotorBlockPropagation: 5854427
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 106, col 8 to line 106, col 22 of module rotorBlockPropagation: 5854433
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 106, col 8 to line 106, col 12 of module rotorBlockPropagation: 5854437
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 367, col 23 to line 367, col 33 of module rotorBlockPropagation: 5854441
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 368, col 12 to line 368, col 40 of module rotorBlockPropagation: 5854441
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 364, col 19 to line 364, col 29 of module rotorBlockPropagation: 909702
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2202:0 @!@!@
+End of statistics.
+@!@!@ENDMSG 2202 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(12) at 2025-09-30 02:38:13: 5,380,468 states generated (2,639,024 s/min), 1,751,069 distinct states found (841,576 ds/min), 1,221,098 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(12) at 2025-09-30 02:39:13: 8,044,484 states generated (2,664,016 s/min), 2,562,173 distinct states found (811,104 ds/min), 1,754,250 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2201:0 @!@!@
+The coverage statistics at 2025-09-30 02:39:13 (see https://explain.tlapl.us/module-coverage-statistics for how to interpret the following statistics).
+@!@!@ENDMSG 2201 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<messagePool line 16, col 10 to line 16, col 20 of module rotorBlockPropagation>: 1028256
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<relayAssignments line 19, col 10 to line 19, col 25 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<blocks line 17, col 10 to line 17, col 15 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<byzantineNodes line 22, col 10 to line 22, col 23 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<networkTime line 20, col 10 to line 20, col 20 of module rotorBlockPropagation>: 11
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<shreds line 18, col 10 to line 18, col 15 of module rotorBlockPropagation>: 2
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<nodeStates line 15, col 11 to line 15, col 20 of module rotorBlockPropagation>: 717
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<correctNodes line 21, col 10 to line 21, col 21 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2773:0 @!@!@
+<Init line 69, col 1 to line 69, col 4 of module rotorBlockPropagation>: 1:1
+@!@!@ENDMSG 2773 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 70, col 21 to line 78, col 43 of module rotorBlockPropagation: 1:3
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 70, col 28 to line 70, col 32 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 79, col 8 to line 79, col 23 of module rotorBlockPropagation: 1:22
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 80, col 17 to line 81, col 99 of module rotorBlockPropagation: 1:2
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 80, col 24 to line 80, col 34 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 82, col 17 to line 82, col 62 of module rotorBlockPropagation: 1:4
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |line 82, col 24 to line 82, col 54 of module rotorBlockPropagation: 1:8
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 82, col 25 to line 82, col 35 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 82, col 42 to line 82, col 53 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 83, col 27 to line 83, col 115 of module rotorBlockPropagation: 1:4
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |line 83, col 34 to line 83, col 64 of module rotorBlockPropagation: 1:8
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 83, col 35 to line 83, col 45 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 83, col 52 to line 83, col 63 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 85, col 8 to line 85, col 88 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 86, col 8 to line 86, col 44 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<LeaderGenerateSlice line 181, col 1 to line 181, col 19 of module rotorBlockPropagation>: 10:10
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 183, col 12 to line 183, col 51 of module rotorBlockPropagation: 2423791
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 183, col 12 to line 183, col 44 of module rotorBlockPropagation: 2423784
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 183, col 48 to line 183, col 51 of module rotorBlockPropagation: 2423784
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 184, col 12 to line 184, col 35 of module rotorBlockPropagation: 807938
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 184, col 12 to line 184, col 28 of module rotorBlockPropagation: 807928
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 184, col 32 to line 184, col 35 of module rotorBlockPropagation: 807928
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 185, col 12 to line 185, col 55 of module rotorBlockPropagation: 807928
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 185, col 60 to line 185, col 95 of module rotorBlockPropagation: 807938
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 185, col 60 to line 185, col 90 of module rotorBlockPropagation: 807928
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 185, col 94 to line 185, col 95 of module rotorBlockPropagation: 807928
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 197, col 18 to line 197, col 65 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 197, col 28 to line 197, col 65 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 29 to line 197, col 34 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 43 to line 197, col 64 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 56 to line 197, col 64 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 186, col 29 to line 186, col 80 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 157, col 22 to line 157, col 101 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 156, col 23 to line 156, col 78 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 158, col 25 to line 158, col 44 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 159, col 8 to line 167, col 41 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 159, col 9 to line 167, col 23 of module rotorBlockPropagation: 40
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 167, col 33 to line 167, col 40 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 44 to line 186, col 49 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 52 to line 186, col 55 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 58 to line 186, col 65 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 198, col 18 to line 198, col 62 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 198, col 33 to line 198, col 62 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 198, col 33 to line 198, col 43 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 198, col 50 to line 198, col 62 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |||line 190, col 33 to line 196, col 72 of module rotorBlockPropagation: 10:24934
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 190, col 34 to line 195, col 47 of module rotorBlockPropagation: 80
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 196, col 42 to line 196, col 50 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 186, col 29 to line 186, col 80 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 157, col 22 to line 157, col 101 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 156, col 23 to line 156, col 78 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 158, col 25 to line 158, col 44 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||||line 159, col 8 to line 167, col 41 of module rotorBlockPropagation: 10:110
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 159, col 9 to line 167, col 23 of module rotorBlockPropagation: 40
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 167, col 33 to line 167, col 40 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 44 to line 186, col 49 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 52 to line 186, col 55 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 58 to line 186, col 65 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 196, col 63 to line 196, col 71 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 22 to line 182, col 33 of module rotorBlockPropagation: 807930
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 45 to line 182, col 55 of module rotorBlockPropagation: 807930
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 71 to line 182, col 82 of module rotorBlockPropagation: 807930
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 199, col 8 to line 199, col 100 of module rotorBlockPropagation: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<RelayForwardShred line 202, col 1 to line 202, col 17 of module rotorBlockPropagation>: 1447405:2656687
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 204, col 12 to line 204, col 29 of module rotorBlockPropagation: 7879864
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 204, col 12 to line 204, col 19 of module rotorBlockPropagation: 5223176
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 205, col 12 to line 205, col 36 of module rotorBlockPropagation: 5313449
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 205, col 12 to line 205, col 19 of module rotorBlockPropagation: 2656761
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 205, col 25 to line 205, col 36 of module rotorBlockPropagation: 2656762
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 206, col 12 to line 206, col 47 of module rotorBlockPropagation: 2656689
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 206, col 12 to line 206, col 22 of module rotorBlockPropagation: 2656762
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 206, col 27 to line 206, col 47 of module rotorBlockPropagation: 2656762
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 211, col 18 to line 217, col 60 of module rotorBlockPropagation: 2656690
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 211, col 33 to line 217, col 60 of module rotorBlockPropagation: 2656690
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 211, col 34 to line 211, col 52 of module rotorBlockPropagation: 2656690
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||line 212, col 18 to line 217, col 60 of module rotorBlockPropagation: 2656690:5313364
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 212, col 19 to line 217, col 34 of module rotorBlockPropagation: 2656690
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 217, col 47 to line 217, col 59 of module rotorBlockPropagation: 2656690
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 203, col 19 to line 203, col 29 of module rotorBlockPropagation: 807932
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 218, col 8 to line 218, col 108 of module rotorBlockPropagation: 2656687
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<NodeReceiveShred line 221, col 1 to line 221, col 16 of module rotorBlockPropagation>: 255111:4359489
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 223, col 12 to line 223, col 26 of module rotorBlockPropagation: 20029055
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 223, col 12 to line 223, col 19 of module rotorBlockPropagation: 15669565
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 223, col 23 to line 223, col 26 of module rotorBlockPropagation: 15669570
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 224, col 12 to line 224, col 48 of module rotorBlockPropagation: 9582685
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 224, col 12 to line 224, col 19 of module rotorBlockPropagation: 5223190
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 224, col 25 to line 224, col 48 of module rotorBlockPropagation: 5223190
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 225, col 12 to line 225, col 47 of module rotorBlockPropagation: 4359495
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 225, col 12 to line 225, col 22 of module rotorBlockPropagation: 5223190
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 225, col 27 to line 225, col 47 of module rotorBlockPropagation: 5223190
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 99, col 8 to line 99, col 33 of module rotorBlockPropagation: 8718990
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 99, col 8 to line 99, col 17 of module rotorBlockPropagation: 4359496
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 99, col 23 to line 99, col 33 of module rotorBlockPropagation: 4359496
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 100, col 8 to line 100, col 38 of module rotorBlockPropagation: 8718994
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 100, col 8 to line 100, col 21 of module rotorBlockPropagation: 4359498
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 100, col 27 to line 100, col 38 of module rotorBlockPropagation: 4359499
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 101, col 8 to line 101, col 34 of module rotorBlockPropagation: 8718999
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 101, col 8 to line 101, col 21 of module rotorBlockPropagation: 4359500
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 101, col 27 to line 101, col 34 of module rotorBlockPropagation: 4359501
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 102, col 8 to line 102, col 30 of module rotorBlockPropagation: 4359501
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 103, col 8 to line 103, col 22 of module rotorBlockPropagation: 8719002
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 103, col 8 to line 103, col 17 of module rotorBlockPropagation: 4359501
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 104, col 8 to line 104, col 29 of module rotorBlockPropagation: 8719002
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 104, col 8 to line 104, col 24 of module rotorBlockPropagation: 4359501
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 105, col 8 to line 105, col 28 of module rotorBlockPropagation: 8719002
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 105, col 8 to line 105, col 23 of module rotorBlockPropagation: 4359501
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 106, col 8 to line 106, col 27 of module rotorBlockPropagation: 8719002
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 106, col 8 to line 106, col 22 of module rotorBlockPropagation: 4359502
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 226, col 23 to line 226, col 33 of module rotorBlockPropagation: 4359503
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 89, col 24 to line 89, col 44 of module rotorBlockPropagation: 8719007
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 89, col 24 to line 89, col 27 of module rotorBlockPropagation: 4359504
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 89, col 33 to line 89, col 44 of module rotorBlockPropagation: 4359505
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 227, col 26 to line 227, col 29 of module rotorBlockPropagation: 4359506
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 231, col 18 to line 235, col 57 of module rotorBlockPropagation: 4359506
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 231, col 32 to line 235, col 57 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 231, col 33 to line 231, col 42 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 232, col 21 to line 232, col 72 of module rotorBlockPropagation: 4359490
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 232, col 56 to line 232, col 72 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 230, col 37 to line 230, col 90 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 230, col 37 to line 230, col 77 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||line 230, col 84 to line 230, col 90 of module rotorBlockPropagation: 4359507:4233432
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 230, col 85 to line 230, col 89 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 233, col 21 to line 235, col 56 of module rotorBlockPropagation: 4359490
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 233, col 51 to line 235, col 56 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 233, col 54 to line 233, col 97 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 233, col 54 to line 233, col 83 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 233, col 66 to line 233, col 82 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 230, col 37 to line 230, col 90 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 230, col 37 to line 230, col 77 of module rotorBlockPropagation: 4359507
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |||||||line 230, col 84 to line 230, col 90 of module rotorBlockPropagation: 4359507:4233432
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||||line 230, col 85 to line 230, col 89 of module rotorBlockPropagation: 4359508
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 233, col 88 to line 233, col 97 of module rotorBlockPropagation: 4359509
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 234, col 56 to line 234, col 72 of module rotorBlockPropagation: 1920664
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||line 234, col 63 to line 234, col 72 of module rotorBlockPropagation: 1920664:1139152
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 234, col 64 to line 234, col 71 of module rotorBlockPropagation: 1920664
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 236, col 18 to line 236, col 51 of module rotorBlockPropagation: 4359511
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 236, col 33 to line 236, col 51 of module rotorBlockPropagation: 4359513
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 222, col 19 to line 222, col 29 of module rotorBlockPropagation: 807935
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 222, col 41 to line 222, col 45 of module rotorBlockPropagation: 807935
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 237, col 8 to line 237, col 96 of module rotorBlockPropagation: 4359492
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<TimeAdvance line 240, col 1 to line 240, col 11 of module rotorBlockPropagation>: 807935:807935
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 241, col 8 to line 241, col 24 of module rotorBlockPropagation: 807934
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 241, col 8 to line 241, col 18 of module rotorBlockPropagation: 807935
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 242, col 8 to line 242, col 37 of module rotorBlockPropagation: 807935
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 242, col 23 to line 242, col 37 of module rotorBlockPropagation: 807935
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 243, col 8 to line 243, col 108 of module rotorBlockPropagation: 807934
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<CompleteBlock line 246, col 1 to line 246, col 13 of module rotorBlockPropagation>: 51747:220473
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 248, col 12 to line 248, col 55 of module rotorBlockPropagation: 2644278
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 248, col 12 to line 248, col 15 of module rotorBlockPropagation: 2423805
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 248, col 24 to line 248, col 55 of module rotorBlockPropagation: 2423805
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 250, col 14 to line 250, col 72 of module rotorBlockPropagation: 2582641
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 250, col 14 to line 250, col 31 of module rotorBlockPropagation: 2362168
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 250, col 37 to line 250, col 72 of module rotorBlockPropagation: 2362168
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 249, col 28 to line 249, col 39 of module rotorBlockPropagation: 2362168
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 251, col 12 to line 252, col 53 of module rotorBlockPropagation: 220473
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 247, col 20 to line 247, col 31 of module rotorBlockPropagation: 807936
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 247, col 43 to line 247, col 53 of module rotorBlockPropagation: 807936
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 253, col 8 to line 253, col 109 of module rotorBlockPropagation: 220473
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<ByzantineAction line 256, col 1 to line 256, col 15 of module rotorBlockPropagation>: 0:0
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 260, col 16 to line 260, col 49 of module rotorBlockPropagation: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 257, col 20 to line 257, col 33 of module rotorBlockPropagation: 807936
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 261, col 8 to line 261, col 92 of module rotorBlockPropagation: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<TypeInvariant line 360, col 1 to line 360, col 13 of module rotorBlockPropagation>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 361, col 5 to line 368, col 40 of module rotorBlockPropagation: 2562224
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 361, col 8 to line 363, col 41 of module rotorBlockPropagation: 2562224
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 362, col 9 to line 363, col 41 of module rotorBlockPropagation: 7686672
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 361, col 20 to line 361, col 24 of module rotorBlockPropagation: 2562224
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 364, col 8 to line 368, col 40 of module rotorBlockPropagation: 2562224
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 365, col 9 to line 368, col 40 of module rotorBlockPropagation: 16515360
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 364, col 19 to line 364, col 29 of module rotorBlockPropagation: 2562224
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2202:0 @!@!@
+End of statistics.
+@!@!@ENDMSG 2202 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(12) at 2025-09-30 02:40:13: 10,675,454 states generated (2,630,970 s/min), 3,374,715 distinct states found (812,542 ds/min), 2,303,635 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(13) at 2025-09-30 02:41:13: 13,308,841 states generated (2,633,387 s/min), 4,220,539 distinct states found (845,824 ds/min), 2,889,582 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2201:0 @!@!@
+The coverage statistics at 2025-09-30 02:41:13 (see https://explain.tlapl.us/module-coverage-statistics for how to interpret the following statistics).
+@!@!@ENDMSG 2201 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<messagePool line 16, col 10 to line 16, col 20 of module rotorBlockPropagation>: 1853268
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<relayAssignments line 19, col 10 to line 19, col 25 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<blocks line 17, col 10 to line 17, col 15 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<byzantineNodes line 22, col 10 to line 22, col 23 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<networkTime line 20, col 10 to line 20, col 20 of module rotorBlockPropagation>: 12
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<shreds line 18, col 10 to line 18, col 15 of module rotorBlockPropagation>: 2
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<nodeStates line 15, col 11 to line 15, col 20 of module rotorBlockPropagation>: 732
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<correctNodes line 21, col 10 to line 21, col 21 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2773:0 @!@!@
+<Init line 69, col 1 to line 69, col 4 of module rotorBlockPropagation>: 1:1
+@!@!@ENDMSG 2773 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 70, col 21 to line 78, col 43 of module rotorBlockPropagation: 1:3
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 70, col 28 to line 70, col 32 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 79, col 8 to line 79, col 23 of module rotorBlockPropagation: 1:22
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 80, col 17 to line 81, col 99 of module rotorBlockPropagation: 1:2
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 80, col 24 to line 80, col 34 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 82, col 17 to line 82, col 62 of module rotorBlockPropagation: 1:4
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |line 82, col 24 to line 82, col 54 of module rotorBlockPropagation: 1:8
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 82, col 25 to line 82, col 35 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 82, col 42 to line 82, col 53 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 83, col 27 to line 83, col 115 of module rotorBlockPropagation: 1:4
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |line 83, col 34 to line 83, col 64 of module rotorBlockPropagation: 1:8
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 83, col 35 to line 83, col 45 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 83, col 52 to line 83, col 63 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 85, col 8 to line 85, col 88 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 86, col 8 to line 86, col 44 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<LeaderGenerateSlice line 181, col 1 to line 181, col 19 of module rotorBlockPropagation>: 11:11
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 183, col 12 to line 183, col 51 of module rotorBlockPropagation: 3992906
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 183, col 12 to line 183, col 44 of module rotorBlockPropagation: 3992895
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 183, col 48 to line 183, col 51 of module rotorBlockPropagation: 3992895
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 184, col 12 to line 184, col 35 of module rotorBlockPropagation: 1330976
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 184, col 12 to line 184, col 28 of module rotorBlockPropagation: 1330965
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 184, col 32 to line 184, col 35 of module rotorBlockPropagation: 1330965
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 185, col 12 to line 185, col 55 of module rotorBlockPropagation: 1330965
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 185, col 60 to line 185, col 95 of module rotorBlockPropagation: 1330976
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 185, col 60 to line 185, col 90 of module rotorBlockPropagation: 1330965
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 185, col 94 to line 185, col 95 of module rotorBlockPropagation: 1330965
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 197, col 18 to line 197, col 65 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 197, col 28 to line 197, col 65 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 29 to line 197, col 34 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 43 to line 197, col 64 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 56 to line 197, col 64 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 186, col 29 to line 186, col 80 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 157, col 22 to line 157, col 101 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 156, col 23 to line 156, col 78 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 158, col 25 to line 158, col 44 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 159, col 8 to line 167, col 41 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 159, col 9 to line 167, col 23 of module rotorBlockPropagation: 44
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 167, col 33 to line 167, col 40 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 44 to line 186, col 49 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 52 to line 186, col 55 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 58 to line 186, col 65 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 198, col 18 to line 198, col 62 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 198, col 33 to line 198, col 62 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 198, col 33 to line 198, col 43 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 198, col 50 to line 198, col 62 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |||line 190, col 33 to line 196, col 72 of module rotorBlockPropagation: 11:24943
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 190, col 34 to line 195, col 47 of module rotorBlockPropagation: 88
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 196, col 42 to line 196, col 50 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 186, col 29 to line 186, col 80 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 157, col 22 to line 157, col 101 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 156, col 23 to line 156, col 78 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 158, col 25 to line 158, col 44 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||||line 159, col 8 to line 167, col 41 of module rotorBlockPropagation: 11:121
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 159, col 9 to line 167, col 23 of module rotorBlockPropagation: 44
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 167, col 33 to line 167, col 40 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 44 to line 186, col 49 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 52 to line 186, col 55 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 58 to line 186, col 65 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 196, col 63 to line 196, col 71 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 22 to line 182, col 33 of module rotorBlockPropagation: 1330966
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 45 to line 182, col 55 of module rotorBlockPropagation: 1330966
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 71 to line 182, col 82 of module rotorBlockPropagation: 1330966
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 199, col 8 to line 199, col 100 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<RelayForwardShred line 202, col 1 to line 202, col 17 of module rotorBlockPropagation>: 2440194:4413225
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 204, col 12 to line 204, col 29 of module rotorBlockPropagation: 13062656
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 204, col 12 to line 204, col 19 of module rotorBlockPropagation: 8649431
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 205, col 12 to line 205, col 36 of module rotorBlockPropagation: 8826530
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 205, col 12 to line 205, col 19 of module rotorBlockPropagation: 4413305
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 205, col 25 to line 205, col 36 of module rotorBlockPropagation: 4413305
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 206, col 12 to line 206, col 47 of module rotorBlockPropagation: 4413225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 206, col 12 to line 206, col 22 of module rotorBlockPropagation: 4413305
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 206, col 27 to line 206, col 47 of module rotorBlockPropagation: 4413305
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 211, col 18 to line 217, col 60 of module rotorBlockPropagation: 4413225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 211, col 33 to line 217, col 60 of module rotorBlockPropagation: 4413225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 211, col 34 to line 211, col 52 of module rotorBlockPropagation: 4413225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||line 212, col 18 to line 217, col 60 of module rotorBlockPropagation: 4413226:8826388
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 212, col 19 to line 217, col 34 of module rotorBlockPropagation: 4413226
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 217, col 47 to line 217, col 59 of module rotorBlockPropagation: 4413226
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 203, col 19 to line 203, col 29 of module rotorBlockPropagation: 1330967
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 218, col 8 to line 218, col 108 of module rotorBlockPropagation: 4413225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<NodeReceiveShred line 221, col 1 to line 221, col 16 of module rotorBlockPropagation>: 373793:7211173
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 223, col 12 to line 223, col 26 of module rotorBlockPropagation: 33159482
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 223, col 12 to line 223, col 19 of module rotorBlockPropagation: 25948309
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 223, col 23 to line 223, col 26 of module rotorBlockPropagation: 25948309
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 224, col 12 to line 224, col 48 of module rotorBlockPropagation: 15860611
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 224, col 12 to line 224, col 19 of module rotorBlockPropagation: 8649435
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 224, col 25 to line 224, col 48 of module rotorBlockPropagation: 8649435
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 225, col 12 to line 225, col 47 of module rotorBlockPropagation: 7211177
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 225, col 12 to line 225, col 22 of module rotorBlockPropagation: 8649436
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 225, col 27 to line 225, col 47 of module rotorBlockPropagation: 8649436
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 99, col 8 to line 99, col 33 of module rotorBlockPropagation: 14422357
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 99, col 8 to line 99, col 17 of module rotorBlockPropagation: 7211179
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 99, col 23 to line 99, col 33 of module rotorBlockPropagation: 7211179
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 100, col 8 to line 100, col 38 of module rotorBlockPropagation: 14422359
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 100, col 8 to line 100, col 21 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 100, col 27 to line 100, col 38 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 101, col 8 to line 101, col 34 of module rotorBlockPropagation: 14422360
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 101, col 8 to line 101, col 21 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 101, col 27 to line 101, col 34 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 102, col 8 to line 102, col 30 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 103, col 8 to line 103, col 22 of module rotorBlockPropagation: 14422360
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 103, col 8 to line 103, col 17 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 104, col 8 to line 104, col 29 of module rotorBlockPropagation: 14422360
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 104, col 8 to line 104, col 24 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 105, col 8 to line 105, col 28 of module rotorBlockPropagation: 14422360
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 105, col 8 to line 105, col 23 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 106, col 8 to line 106, col 27 of module rotorBlockPropagation: 14422360
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 106, col 8 to line 106, col 22 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 226, col 23 to line 226, col 33 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 89, col 24 to line 89, col 44 of module rotorBlockPropagation: 14422360
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 89, col 24 to line 89, col 27 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 89, col 33 to line 89, col 44 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 227, col 26 to line 227, col 29 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 231, col 18 to line 235, col 57 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 231, col 32 to line 235, col 57 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 231, col 33 to line 231, col 42 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 232, col 21 to line 232, col 72 of module rotorBlockPropagation: 7211174
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 232, col 56 to line 232, col 72 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 230, col 37 to line 230, col 90 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 230, col 37 to line 230, col 77 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||line 230, col 84 to line 230, col 90 of module rotorBlockPropagation: 7211180:6860922
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 230, col 85 to line 230, col 89 of module rotorBlockPropagation: 7211180
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 233, col 21 to line 235, col 56 of module rotorBlockPropagation: 7211174
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 233, col 51 to line 235, col 56 of module rotorBlockPropagation: 7211181
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 233, col 54 to line 233, col 97 of module rotorBlockPropagation: 7211181
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 233, col 54 to line 233, col 83 of module rotorBlockPropagation: 7211181
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 233, col 66 to line 233, col 82 of module rotorBlockPropagation: 7211182
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 230, col 37 to line 230, col 90 of module rotorBlockPropagation: 7211182
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 230, col 37 to line 230, col 77 of module rotorBlockPropagation: 7211182
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |||||||line 230, col 84 to line 230, col 90 of module rotorBlockPropagation: 7211183:6860922
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||||line 230, col 85 to line 230, col 89 of module rotorBlockPropagation: 7211183
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 233, col 88 to line 233, col 97 of module rotorBlockPropagation: 7211183
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 234, col 56 to line 234, col 72 of module rotorBlockPropagation: 3122803
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||line 234, col 63 to line 234, col 72 of module rotorBlockPropagation: 3122803:1827146
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 234, col 64 to line 234, col 71 of module rotorBlockPropagation: 3122803
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 236, col 18 to line 236, col 51 of module rotorBlockPropagation: 7211184
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 222, col 19 to line 222, col 29 of module rotorBlockPropagation: 1330968
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 222, col 41 to line 222, col 45 of module rotorBlockPropagation: 1330968
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 237, col 8 to line 237, col 96 of module rotorBlockPropagation: 7211174
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<TimeAdvance line 240, col 1 to line 240, col 11 of module rotorBlockPropagation>: 1330967:1330967
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 241, col 8 to line 241, col 24 of module rotorBlockPropagation: 1330967
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 242, col 8 to line 242, col 37 of module rotorBlockPropagation: 1330967
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 242, col 23 to line 242, col 37 of module rotorBlockPropagation: 1330968
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 242, col 23 to line 242, col 33 of module rotorBlockPropagation: 1330968
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 243, col 8 to line 243, col 108 of module rotorBlockPropagation: 1330967
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<CompleteBlock line 246, col 1 to line 246, col 13 of module rotorBlockPropagation>: 75598:353559
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 248, col 12 to line 248, col 55 of module rotorBlockPropagation: 4346463
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 248, col 12 to line 248, col 15 of module rotorBlockPropagation: 3992904
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 248, col 24 to line 248, col 55 of module rotorBlockPropagation: 3992904
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 250, col 14 to line 250, col 72 of module rotorBlockPropagation: 4246119
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 250, col 14 to line 250, col 31 of module rotorBlockPropagation: 3892560
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 250, col 37 to line 250, col 72 of module rotorBlockPropagation: 3892560
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 249, col 28 to line 249, col 39 of module rotorBlockPropagation: 3892560
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 251, col 12 to line 252, col 53 of module rotorBlockPropagation: 353559
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 247, col 20 to line 247, col 31 of module rotorBlockPropagation: 1330968
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 247, col 43 to line 247, col 53 of module rotorBlockPropagation: 1330968
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 253, col 8 to line 253, col 109 of module rotorBlockPropagation: 353559
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<ByzantineAction line 256, col 1 to line 256, col 15 of module rotorBlockPropagation>: 0:0
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 260, col 16 to line 260, col 49 of module rotorBlockPropagation: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 257, col 20 to line 257, col 33 of module rotorBlockPropagation: 1330969
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 261, col 8 to line 261, col 92 of module rotorBlockPropagation: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<TypeInvariant line 360, col 1 to line 360, col 13 of module rotorBlockPropagation>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 361, col 5 to line 368, col 40 of module rotorBlockPropagation: 4220572
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 361, col 8 to line 363, col 41 of module rotorBlockPropagation: 4220572
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 362, col 9 to line 363, col 41 of module rotorBlockPropagation: 12661716
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 361, col 20 to line 361, col 24 of module rotorBlockPropagation: 4220572
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 364, col 8 to line 368, col 40 of module rotorBlockPropagation: 4220572
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 365, col 9 to line 368, col 40 of module rotorBlockPropagation: 27385701
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 364, col 19 to line 364, col 29 of module rotorBlockPropagation: 4220572
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2777:0 @!@!@
+End of statistics (please note that for performance reasons large models
+are best checked with coverage and cost statistics disabled).
+@!@!@ENDMSG 2777 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(13) at 2025-09-30 02:42:13: 15,921,373 states generated (2,612,532 s/min), 4,982,211 distinct states found (761,672 ds/min), 3,363,297 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(13) at 2025-09-30 02:43:13: 18,551,072 states generated (2,629,699 s/min), 5,748,696 distinct states found (766,485 ds/min), 3,841,041 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2201:0 @!@!@
+The coverage statistics at 2025-09-30 02:43:13 (see https://explain.tlapl.us/module-coverage-statistics for how to interpret the following statistics).
+@!@!@ENDMSG 2201 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<messagePool line 16, col 10 to line 16, col 20 of module rotorBlockPropagation>: 2284858
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<relayAssignments line 19, col 10 to line 19, col 25 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<blocks line 17, col 10 to line 17, col 15 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<byzantineNodes line 22, col 10 to line 22, col 23 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<networkTime line 20, col 10 to line 20, col 20 of module rotorBlockPropagation>: 12
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<shreds line 18, col 10 to line 18, col 15 of module rotorBlockPropagation>: 2
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<nodeStates line 15, col 11 to line 15, col 20 of module rotorBlockPropagation>: 732
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<correctNodes line 21, col 10 to line 21, col 21 of module rotorBlockPropagation>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2773:0 @!@!@
+<Init line 69, col 1 to line 69, col 4 of module rotorBlockPropagation>: 1:1
+@!@!@ENDMSG 2773 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 70, col 21 to line 78, col 43 of module rotorBlockPropagation: 1:3
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 70, col 28 to line 70, col 32 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 79, col 8 to line 79, col 23 of module rotorBlockPropagation: 1:22
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 80, col 17 to line 81, col 99 of module rotorBlockPropagation: 1:2
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 80, col 24 to line 80, col 34 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 82, col 17 to line 82, col 62 of module rotorBlockPropagation: 1:4
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |line 82, col 24 to line 82, col 54 of module rotorBlockPropagation: 1:8
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 82, col 25 to line 82, col 35 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 82, col 42 to line 82, col 53 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 83, col 27 to line 83, col 115 of module rotorBlockPropagation: 1:4
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |line 83, col 34 to line 83, col 64 of module rotorBlockPropagation: 1:8
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 83, col 35 to line 83, col 45 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 83, col 52 to line 83, col 63 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 85, col 8 to line 85, col 88 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 86, col 8 to line 86, col 44 of module rotorBlockPropagation: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<LeaderGenerateSlice line 181, col 1 to line 181, col 19 of module rotorBlockPropagation>: 11:11
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 183, col 12 to line 183, col 51 of module rotorBlockPropagation: 5723000
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 183, col 12 to line 183, col 44 of module rotorBlockPropagation: 5722989
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 183, col 48 to line 183, col 51 of module rotorBlockPropagation: 5722989
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 184, col 12 to line 184, col 35 of module rotorBlockPropagation: 1907674
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 184, col 12 to line 184, col 28 of module rotorBlockPropagation: 1907663
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 184, col 32 to line 184, col 35 of module rotorBlockPropagation: 1907663
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 185, col 12 to line 185, col 55 of module rotorBlockPropagation: 1907663
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 185, col 60 to line 185, col 95 of module rotorBlockPropagation: 1907674
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 185, col 60 to line 185, col 90 of module rotorBlockPropagation: 1907663
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 185, col 94 to line 185, col 95 of module rotorBlockPropagation: 1907663
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 197, col 18 to line 197, col 65 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 197, col 28 to line 197, col 65 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 29 to line 197, col 34 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 43 to line 197, col 64 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 197, col 56 to line 197, col 64 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 186, col 29 to line 186, col 80 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 157, col 22 to line 157, col 101 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 156, col 23 to line 156, col 78 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 158, col 25 to line 158, col 44 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 159, col 8 to line 167, col 41 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 159, col 9 to line 167, col 23 of module rotorBlockPropagation: 44
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 167, col 33 to line 167, col 40 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 44 to line 186, col 49 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 52 to line 186, col 55 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 186, col 58 to line 186, col 65 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 198, col 18 to line 198, col 62 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 198, col 33 to line 198, col 62 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 198, col 33 to line 198, col 43 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 198, col 50 to line 198, col 62 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |||line 190, col 33 to line 196, col 72 of module rotorBlockPropagation: 11:24943
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 190, col 34 to line 195, col 47 of module rotorBlockPropagation: 88
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 196, col 42 to line 196, col 50 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 186, col 29 to line 186, col 80 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 157, col 22 to line 157, col 101 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 156, col 23 to line 156, col 78 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 158, col 25 to line 158, col 44 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||||line 159, col 8 to line 167, col 41 of module rotorBlockPropagation: 11:121
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 159, col 9 to line 167, col 23 of module rotorBlockPropagation: 44
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 167, col 33 to line 167, col 40 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 44 to line 186, col 49 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 52 to line 186, col 55 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 186, col 58 to line 186, col 65 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 196, col 63 to line 196, col 71 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 22 to line 182, col 33 of module rotorBlockPropagation: 1907666
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 45 to line 182, col 55 of module rotorBlockPropagation: 1907666
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 182, col 71 to line 182, col 82 of module rotorBlockPropagation: 1907666
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 199, col 8 to line 199, col 100 of module rotorBlockPropagation: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<RelayForwardShred line 202, col 1 to line 202, col 17 of module rotorBlockPropagation>: 3319014:5810254
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 204, col 12 to line 204, col 29 of module rotorBlockPropagation: 18120880
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 204, col 12 to line 204, col 19 of module rotorBlockPropagation: 12310631
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 205, col 12 to line 205, col 36 of module rotorBlockPropagation: 11620590
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 205, col 12 to line 205, col 19 of module rotorBlockPropagation: 5810335
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 205, col 25 to line 205, col 36 of module rotorBlockPropagation: 5810335
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 206, col 12 to line 206, col 47 of module rotorBlockPropagation: 5810255
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 206, col 12 to line 206, col 22 of module rotorBlockPropagation: 5810335
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 206, col 27 to line 206, col 47 of module rotorBlockPropagation: 5810335
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 211, col 18 to line 217, col 60 of module rotorBlockPropagation: 5810255
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 211, col 33 to line 217, col 60 of module rotorBlockPropagation: 5810255
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 211, col 34 to line 211, col 52 of module rotorBlockPropagation: 5810255
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||line 212, col 18 to line 217, col 60 of module rotorBlockPropagation: 5810256:11620420
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 212, col 19 to line 217, col 34 of module rotorBlockPropagation: 5810257
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 217, col 47 to line 217, col 59 of module rotorBlockPropagation: 5810257
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 203, col 19 to line 203, col 29 of module rotorBlockPropagation: 1907668
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 218, col 8 to line 218, col 108 of module rotorBlockPropagation: 5810254
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<NodeReceiveShred line 221, col 1 to line 221, col 16 of module rotorBlockPropagation>: 424304:10314217
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 223, col 12 to line 223, col 26 of module rotorBlockPropagation: 47246136
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 223, col 12 to line 223, col 19 of module rotorBlockPropagation: 36931920
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 223, col 23 to line 223, col 26 of module rotorBlockPropagation: 36931922
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 224, col 12 to line 224, col 48 of module rotorBlockPropagation: 22624861
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 224, col 12 to line 224, col 19 of module rotorBlockPropagation: 12310641
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 224, col 25 to line 224, col 48 of module rotorBlockPropagation: 12310641
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 225, col 12 to line 225, col 47 of module rotorBlockPropagation: 10314221
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 225, col 12 to line 225, col 22 of module rotorBlockPropagation: 12310641
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 225, col 27 to line 225, col 47 of module rotorBlockPropagation: 12310641
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 99, col 8 to line 99, col 33 of module rotorBlockPropagation: 20628442
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 99, col 8 to line 99, col 17 of module rotorBlockPropagation: 10314222
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 99, col 23 to line 99, col 33 of module rotorBlockPropagation: 10314222
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 100, col 8 to line 100, col 38 of module rotorBlockPropagation: 20628445
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 100, col 8 to line 100, col 21 of module rotorBlockPropagation: 10314224
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 100, col 27 to line 100, col 38 of module rotorBlockPropagation: 10314224
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 101, col 8 to line 101, col 34 of module rotorBlockPropagation: 20628449
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 101, col 8 to line 101, col 21 of module rotorBlockPropagation: 10314225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 101, col 27 to line 101, col 34 of module rotorBlockPropagation: 10314225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 102, col 8 to line 102, col 30 of module rotorBlockPropagation: 10314225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 103, col 8 to line 103, col 22 of module rotorBlockPropagation: 20628450
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 103, col 8 to line 103, col 17 of module rotorBlockPropagation: 10314225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 104, col 8 to line 104, col 29 of module rotorBlockPropagation: 20628450
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 104, col 8 to line 104, col 24 of module rotorBlockPropagation: 10314225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 105, col 8 to line 105, col 28 of module rotorBlockPropagation: 20628450
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 105, col 8 to line 105, col 23 of module rotorBlockPropagation: 10314225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 106, col 8 to line 106, col 27 of module rotorBlockPropagation: 20628450
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 106, col 8 to line 106, col 22 of module rotorBlockPropagation: 10314225
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 226, col 23 to line 226, col 33 of module rotorBlockPropagation: 10314226
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 89, col 24 to line 89, col 44 of module rotorBlockPropagation: 20628452
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 89, col 24 to line 89, col 27 of module rotorBlockPropagation: 10314227
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 89, col 33 to line 89, col 44 of module rotorBlockPropagation: 10314228
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 227, col 26 to line 227, col 29 of module rotorBlockPropagation: 10314229
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 231, col 18 to line 235, col 57 of module rotorBlockPropagation: 10314228
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 231, col 32 to line 235, col 57 of module rotorBlockPropagation: 10314230
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 231, col 33 to line 231, col 42 of module rotorBlockPropagation: 10314231
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 232, col 21 to line 232, col 72 of module rotorBlockPropagation: 10314217
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 232, col 56 to line 232, col 72 of module rotorBlockPropagation: 10314231
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 230, col 37 to line 230, col 90 of module rotorBlockPropagation: 10314231
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 230, col 37 to line 230, col 77 of module rotorBlockPropagation: 10314231
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||line 230, col 84 to line 230, col 90 of module rotorBlockPropagation: 10314231:9998960
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 230, col 85 to line 230, col 89 of module rotorBlockPropagation: 10314231
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 233, col 21 to line 235, col 56 of module rotorBlockPropagation: 10314217
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 233, col 51 to line 235, col 56 of module rotorBlockPropagation: 10314232
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 233, col 54 to line 233, col 97 of module rotorBlockPropagation: 10314233
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 233, col 54 to line 233, col 83 of module rotorBlockPropagation: 10314234
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 233, col 66 to line 233, col 82 of module rotorBlockPropagation: 10314234
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||line 230, col 37 to line 230, col 90 of module rotorBlockPropagation: 10314235
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||||line 230, col 37 to line 230, col 77 of module rotorBlockPropagation: 10314235
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |||||||line 230, col 84 to line 230, col 90 of module rotorBlockPropagation: 10314235:9998968
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||||||line 230, col 85 to line 230, col 89 of module rotorBlockPropagation: 10314235
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 233, col 88 to line 233, col 97 of module rotorBlockPropagation: 10314235
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 234, col 56 to line 234, col 72 of module rotorBlockPropagation: 4517856
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||||line 234, col 63 to line 234, col 72 of module rotorBlockPropagation: 4517856:2743432
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 234, col 64 to line 234, col 71 of module rotorBlockPropagation: 4517856
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 236, col 18 to line 236, col 51 of module rotorBlockPropagation: 10314235
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 236, col 33 to line 236, col 51 of module rotorBlockPropagation: 10314236
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 222, col 19 to line 222, col 29 of module rotorBlockPropagation: 1907673
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 222, col 41 to line 222, col 45 of module rotorBlockPropagation: 1907673
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 237, col 8 to line 237, col 96 of module rotorBlockPropagation: 10314218
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<TimeAdvance line 240, col 1 to line 240, col 11 of module rotorBlockPropagation>: 1907672:1907673
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 241, col 8 to line 241, col 24 of module rotorBlockPropagation: 1907672
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 241, col 8 to line 241, col 18 of module rotorBlockPropagation: 1907673
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 242, col 8 to line 242, col 37 of module rotorBlockPropagation: 1907673
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 242, col 23 to line 242, col 37 of module rotorBlockPropagation: 1907673
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 243, col 8 to line 243, col 108 of module rotorBlockPropagation: 1907672
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<CompleteBlock line 246, col 1 to line 246, col 13 of module rotorBlockPropagation>: 97734:519015
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 248, col 12 to line 248, col 55 of module rotorBlockPropagation: 6242037
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 248, col 12 to line 248, col 15 of module rotorBlockPropagation: 5723022
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 248, col 24 to line 248, col 55 of module rotorBlockPropagation: 5723022
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 250, col 14 to line 250, col 72 of module rotorBlockPropagation: 6084843
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 250, col 14 to line 250, col 31 of module rotorBlockPropagation: 5565828
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 250, col 37 to line 250, col 72 of module rotorBlockPropagation: 5565828
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 249, col 28 to line 249, col 39 of module rotorBlockPropagation: 5565828
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 251, col 12 to line 252, col 53 of module rotorBlockPropagation: 519015
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 247, col 20 to line 247, col 31 of module rotorBlockPropagation: 1907674
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 247, col 43 to line 247, col 53 of module rotorBlockPropagation: 1907674
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 253, col 8 to line 253, col 109 of module rotorBlockPropagation: 519015
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<ByzantineAction line 256, col 1 to line 256, col 15 of module rotorBlockPropagation>: 0:0
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 260, col 16 to line 260, col 49 of module rotorBlockPropagation: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 257, col 20 to line 257, col 33 of module rotorBlockPropagation: 1907674
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 261, col 8 to line 261, col 92 of module rotorBlockPropagation: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<TypeInvariant line 360, col 1 to line 360, col 13 of module rotorBlockPropagation>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 361, col 5 to line 368, col 40 of module rotorBlockPropagation: 5748746
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 361, col 8 to line 363, col 41 of module rotorBlockPropagation: 5748746
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 362, col 9 to line 363, col 41 of module rotorBlockPropagation: 17246238
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 361, col 20 to line 361, col 24 of module rotorBlockPropagation: 5748746
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 364, col 8 to line 368, col 40 of module rotorBlockPropagation: 5748746
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 365, col 9 to line 368, col 40 of module rotorBlockPropagation: 37102606
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 364, col 19 to line 364, col 29 of module rotorBlockPropagation: 5748746
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2777:0 @!@!@
+End of statistics (please note that for performance reasons large models
+are best checked with coverage and cost statistics disabled).
+@!@!@ENDMSG 2777 @!@!@

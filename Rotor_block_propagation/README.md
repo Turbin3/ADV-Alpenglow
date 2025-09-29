@@ -1,23 +1,18 @@
 # Rotor's erasure-coded block propagation
 
-## Coverage
+## Flow Diagrams
 
-![alt text](coverage.png)
-To Test Byzantine Behavior:
-Change your config to:
-```
-CONSTANTS
-    MaxFailures = 1    (* Allow 1 Byzantine node *)
-```
-
-## Flow
-
-### Protocol overview
 Shows: 3-phase process (Leader→Relays→Nodes→Reconstruction)
 
-![alt text](rotor_protocol_flow.png)
+### Rotor overview (One To One)
 
-### Technical implementation
-Shows: State machine transitions, action sequences, timing constraints
+![alt text](rotor_one-to-one/diagrams/rotor_protocol_flow.png)
 
-![alt text](tla_actions_flow.png)
+### Rotor overview (One To Many)
+
+![alt text](rotor_one-to-many/diagrams/one_to_many_rotor_protocol.svg)
+
+### Rotor overview (Many To Many)
+
+![alt text](rotor_many-to-many/diagrams/many_to_many_rotor_protocol.svg)
+

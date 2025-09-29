@@ -1,0 +1,165 @@
+digraph ManyToManyRotorProtocol {
+    rankdir=TB;
+    node [shape=rectangle, style="rounded,filled"];
+    edge [fontsize=10];
+    
+    // Graph properties
+    graph [
+        fontname="Arial",
+        fontsize=14,
+        label="Solana Rotor Block Propagation: Many-to-Many Relay Protocol\nΓ=4 shreds, γ=2 minimum, 3-node network (n1=leader, n2,n3=relays)",
+        labelloc=top,
+        pad=0.5
+    ];
+    
+    // Color scheme
+    subgraph cluster_leader {
+        label="Leader Node (n1)";
+        style="rounded,filled";
+        fillcolor="#E8F4FD";
+        color="#4A90E2";
+        
+        leader [label="Leader n1\n(Block Generator)", fillcolor="#4A90E2", fontcolor="white"];
+        block_gen [label="Block Generation\n• Slice 1: 4 shreds\n• Reed-Solomon coding\n• Merkle proofs", fillcolor="#87CEEB", shape=box];
+        
+        leader -> block_gen [label="generates"];
+    }
+    
+    subgraph cluster_relays {
+        label="Relay Nodes";
+        style="rounded,filled";
+        fillcolor="#FFF4E6";
+        color="#FF8C00";
+        
+        relay1 [label="Relay n2\n(Forwarding Node)", fillcolor="#FF8C00", fontcolor="white"];
+        relay2 [label="Relay n3\n(Forwarding Node)", fillcolor="#FF8C00", fontcolor="white"];
+    }
+    
+    subgraph cluster_shreds {
+        label="Generated Shreds (Γ=4)";
+        style="rounded,filled";
+        fillcolor="#F0F8FF";
+        color="#6495ED";
+        
+        shred1 [label="Shred 1\n{slot,slice,idx=1,data,proof}", fillcolor="#98FB98", shape=ellipse];
+        shred2 [label="Shred 2\n{slot,slice,idx=2,data,proof}", fillcolor="#98FB98", shape=ellipse];
+        shred3 [label="Shred 3\n{slot,slice,idx=3,data,proof}", fillcolor="#98FB98", shape=ellipse];
+        shred4 [label="Shred 4\n{slot,slice,idx=4,data,proof}", fillcolor="#98FB98", shape=ellipse];
+    }
+    
+    // Many-to-Many Distribution Phase
+    subgraph cluster_distribution {
+        label="Many-to-Many Distribution";
+        style="rounded,filled";
+        fillcolor="#FFF0F5";
+        color="#DB7093";
+        
+        dist_label [label="EACH shred → ALL relays\nTotal: 4 × 2 = 8 SHRED messages", 
+                   shape=plaintext, fillcolor="transparent", fontsize=12, fontweight=bold];
+    }
+    
+    // Block generation to shreds
+    block_gen -> shred1 [style=dashed, color="#4A90E2"];
+    block_gen -> shred2 [style=dashed, color="#4A90E2"];
+    block_gen -> shred3 [style=dashed, color="#4A90E2"];
+    block_gen -> shred4 [style=dashed, color="#4A90E2"];
+    
+    // Many-to-Many: Each shred to ALL relays
+    shred1 -> relay1 [label="SHRED\nmsg", color="#FF4500", fontweight=bold];
+    shred1 -> relay2 [label="SHRED\nmsg", color="#FF4500", fontweight=bold];
+    
+    shred2 -> relay1 [label="SHRED\nmsg", color="#FF4500", fontweight=bold];
+    shred2 -> relay2 [label="SHRED\nmsg", color="#FF4500", fontweight=bold];
+    
+    shred3 -> relay1 [label="SHRED\nmsg", color="#FF4500", fontweight=bold];
+    shred3 -> relay2 [label="SHRED\nmsg", color="#FF4500", fontweight=bold];
+    
+    shred4 -> relay1 [label="SHRED\nmsg", color="#FF4500", fontweight=bold];
+    shred4 -> relay2 [label="SHRED\nmsg", color="#FF4500", fontweight=bold];
+    
+    // Relay forwarding to network
+    subgraph cluster_network {
+        label="Network Nodes";
+        style="rounded,filled";
+        fillcolor="#F5F5F5";
+        color="#696969";
+        
+        network1 [label="Node A", fillcolor="#D3D3D3", shape=circle];
+        network2 [label="Node B", fillcolor="#D3D3D3", shape=circle];
+        network3 [label="Node C", fillcolor="#D3D3D3", shape=circle];
+        network_more [label="...", shape=plaintext, fillcolor="transparent"];
+    }
+    
+    // Relay forwarding (parallel paths)
+    relay1 -> network1 [label="RELAY_SHRED", color="#32CD32", style=bold];
+    relay1 -> network2 [label="RELAY_SHRED", color="#32CD32", style=bold];
+    relay1 -> network3 [label="RELAY_SHRED", color="#32CD32", style=bold];
+    
+    relay2 -> network1 [label="RELAY_SHRED", color="#32CD32", style=bold];
+    relay2 -> network2 [label="RELAY_SHRED", color="#32CD32", style=bold];
+    relay2 -> network3 [label="RELAY_SHRED", color="#32CD32", style=bold];
+    
+    // Block reconstruction
+    subgraph cluster_reconstruction {
+        label="Block Reconstruction";
+        style="rounded,filled";
+        fillcolor="#F0FFF0";
+        color="#228B22";
+        
+        reconstruct [label="Reed-Solomon Decode\nγ=2 minimum shreds\nAny 2 of 4 sufficient", 
+                    fillcolor="#90EE90", shape=box];
+        complete_block [label="Complete Block\n✓ Verified\n✓ Reconstructed", 
+                       fillcolor="#32CD32", fontcolor="white"];
+    }
+    
+    network1 -> reconstruct [style=dashed, color="#228B22"];
+    network2 -> reconstruct [style=dashed, color="#228B22"];
+    network3 -> reconstruct [style=dashed, color="#228B22"];
+    
+    reconstruct -> complete_block;
+    
+    // Protocol phases annotation
+    subgraph cluster_phases {
+        label="Protocol Phases";
+        style="rounded,filled";
+        fillcolor="#FFFACD";
+        color="#DAA520";
+        
+        phase1 [label="Phase 1: Leader Generate\n• LeaderGenerateSlice\n• allRelays = Nodes \\ {leader}", 
+               fillcolor="#FFD700", shape=note];
+        phase2 [label="Phase 2: Relay Forward\n• RelayForwardShred\n• Parallel distribution", 
+               fillcolor="#FFA500", shape=note];
+        phase3 [label="Phase 3: Block Complete\n• NodeReceiveShred\n• Reed-Solomon decode", 
+               fillcolor="#FF8C00", shape=note];
+    }
+    
+    // Benefits and trade-offs
+    subgraph cluster_benefits {
+        label="Many-to-Many Benefits vs Trade-offs";
+        style="rounded,filled";
+        fillcolor="#F8F8FF";
+        color="#9370DB";
+        
+        benefits [label="✓ Higher fault tolerance\n✓ Multiple redundant paths\n✓ Better load distribution\n✓ Resilient to relay failures", 
+                 fillcolor="#DDA0DD", shape=box];
+        tradeoffs [label="✗ Higher bandwidth usage\n✗ More messages (8 vs 4)\n✗ Higher processing load", 
+                  fillcolor="#F0E68C", shape=box];
+    }
+    
+    // Key metrics
+    subgraph cluster_metrics {
+        label="Key Metrics (Γ=4, 2 relays)";
+        style="rounded,filled";
+        fillcolor="#FFF8DC";
+        color="#B8860B";
+        
+        metrics [label="• SHRED messages: 4 × 2 = 8\n• RELAY_SHRED messages: 8 × 3 = 24\n• Fault tolerance: 100% if ≥1 relay works\n• Bandwidth overhead: 2× vs one-to-one", 
+                fillcolor="#F5DEB3", shape=box];
+    }
+    
+    // Invisible edges for layout
+    leader -> dist_label [style=invis];
+    dist_label -> relay1 [style=invis];
+    phase1 -> phase2 -> phase3 [style=invis];
+    benefits -> tradeoffs [style=invis];
+}

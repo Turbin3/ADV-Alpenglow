@@ -1,0 +1,161 @@
+digraph OneToManyRotorProtocol {
+    rankdir=TB;
+    node [shape=rectangle, style="rounded,filled"];
+    edge [fontsize=10];
+    
+    // Graph properties
+    graph [
+        fontname="Arial",
+        fontsize=14,
+        label="Solana Rotor Block Propagation: 1-to-Many Relay Protocol\nCritical Edge Protection: Γ=4 shreds, γ=2 minimum, 3-node network",
+        labelloc=top,
+        pad=0.5
+    ];
+    
+    // Color scheme
+    subgraph cluster_leader {
+        label="Leader Node (n1)";
+        style="rounded,filled";
+        fillcolor="#E8F4FD";
+        color="#4A90E2";
+        
+        leader [label="Leader n1\n(Block Generator)", fillcolor="#4A90E2", fontcolor="white"];
+        block_gen [label="Block Generation\n• Slice 1: 4 shreds\n• Reed-Solomon coding\n• Critical Edge Protection", fillcolor="#87CEEB", shape=box];
+        
+        leader -> block_gen [label="generates"];
+    }
+    
+    subgraph cluster_relays {
+        label="Relay Nodes";
+        style="rounded,filled";
+        fillcolor="#FFF4E6";
+        color="#FF8C00";
+        
+        relay1 [label="Relay n2\n(Primary Relay)", fillcolor="#FF8C00", fontcolor="white"];
+        relay2 [label="Relay n3\n(Secondary Relay)", fillcolor="#FF8C00", fontcolor="white"];
+    }
+    
+    subgraph cluster_shreds {
+        label="Generated Shreds with Selective Assignment";
+        style="rounded,filled";
+        fillcolor="#F0F8FF";
+        color="#6495ED";
+        
+        // Critical shreds
+        shred1 [label="Shred 1 (CRITICAL)\n{slot,slice,idx=1,data,proof}\n→ ALL relays", fillcolor="#FF6B6B", fontcolor="white", shape=ellipse];
+        shred4 [label="Shred 4 (CRITICAL)\n{slot,slice,idx=4,data,proof}\n→ ALL relays", fillcolor="#FF6B6B", fontcolor="white", shape=ellipse];
+        
+        // Normal shreds
+        shred2 [label="Shred 2 (Even)\n{slot,slice,idx=2,data,proof}\n→ relay1", fillcolor="#4ECDC4", fontcolor="white", shape=ellipse];
+        shred3 [label="Shred 3 (Odd)\n{slot,slice,idx=3,data,proof}\n→ relay2", fillcolor="#45B7D1", fontcolor="white", shape=ellipse];
+    }
+    
+    // Block generation to shreds
+    block_gen -> shred1 [style=dashed, color="#4A90E2"];
+    block_gen -> shred2 [style=dashed, color="#4A90E2"];
+    block_gen -> shred3 [style=dashed, color="#4A90E2"];
+    block_gen -> shred4 [style=dashed, color="#4A90E2"];
+    
+    // Selective Distribution Pattern
+    subgraph cluster_distribution {
+        label="1-to-Many Distribution Pattern";
+        style="rounded,filled";
+        fillcolor="#FFF0F5";
+        color="#DB7093";
+        
+        pattern_label [label="Critical shreds → Multiple relays\nNormal shreds → Single relay\nTotal: 6 SHRED messages", 
+                      shape=plaintext, fillcolor="transparent", fontsize=12, fontweight=bold];
+    }
+    
+    // Critical shreds to ALL relays (redundancy)
+    shred1 -> relay1 [label="SHRED\n(CRITICAL)", color="#FF4500", fontweight=bold, penwidth=3];
+    shred1 -> relay2 [label="SHRED\n(CRITICAL)", color="#FF4500", fontweight=bold, penwidth=3];
+    
+    shred4 -> relay1 [label="SHRED\n(CRITICAL)", color="#FF4500", fontweight=bold, penwidth=3];
+    shred4 -> relay2 [label="SHRED\n(CRITICAL)", color="#FF4500", fontweight=bold, penwidth=3];
+    
+    // Normal shreds to single relays (efficiency)
+    shred2 -> relay1 [label="SHRED\n(Even→n2)", color="#32CD32", fontweight=bold];
+    shred3 -> relay2 [label="SHRED\n(Odd→n3)", color="#1E90FF", fontweight=bold];
+    
+    // Relay forwarding to network
+    subgraph cluster_network {
+        label="Network Nodes";
+        style="rounded,filled";
+        fillcolor="#F5F5F5";
+        color="#696969";
+        
+        network1 [label="Node A", fillcolor="#D3D3D3", shape=circle];
+        network2 [label="Node B", fillcolor="#D3D3D3", shape=circle];
+        network3 [label="Node C", fillcolor="#D3D3D3", shape=circle];
+        network_more [label="...", shape=plaintext, fillcolor="transparent"];
+    }
+    
+    // Relay forwarding (balanced load)
+    relay1 -> network1 [label="RELAY_SHRED", color="#32CD32", style=bold];
+    relay1 -> network2 [label="RELAY_SHRED", color="#32CD32", style=bold];
+    relay1 -> network3 [label="RELAY_SHRED", color="#32CD32", style=bold];
+    
+    relay2 -> network1 [label="RELAY_SHRED", color="#1E90FF", style=bold];
+    relay2 -> network2 [label="RELAY_SHRED", color="#1E90FF", style=bold];
+    relay2 -> network3 [label="RELAY_SHRED", color="#1E90FF", style=bold];
+    
+    // Block reconstruction
+    subgraph cluster_reconstruction {
+        label="Block Reconstruction";
+        style="rounded,filled";
+        fillcolor="#F0FFF0";
+        color="#228B22";
+        
+        reconstruct [label="Reed-Solomon Decode\nγ=2 minimum shreds\nCritical shreds protected", 
+                    fillcolor="#90EE90", shape=box];
+        complete_block [label="Complete Block\n✓ Verified\n✓ Critical shreds safe", 
+                       fillcolor="#32CD32", fontcolor="white"];
+    }
+    
+    network1 -> reconstruct [style=dashed, color="#228B22"];
+    network2 -> reconstruct [style=dashed, color="#228B22"];
+    network3 -> reconstruct [style=dashed, color="#228B22"];
+    
+    reconstruct -> complete_block;
+    
+    // Assignment strategy visualization
+    subgraph cluster_strategy {
+        label="Critical Edge Protection Strategy";
+        style="rounded,filled";
+        fillcolor="#FFFACD";
+        color="#DAA520";
+        
+        strategy [label="• Shred 1: → n2, n3 (CRITICAL)\n• Shred 2: → n2 (Even)\n• Shred 3: → n3 (Odd)\n• Shred 4: → n2, n3 (CRITICAL)", 
+                 fillcolor="#FFD700", shape=box];
+    }
+    
+    // Benefits and efficiency
+    subgraph cluster_benefits {
+        label="1-to-Many Benefits";
+        style="rounded,filled";
+        fillcolor="#F8F8FF";
+        color="#9370DB";
+        
+        benefits [label="✓ Critical shred protection\n✓ Selective redundancy\n✓ Load balancing\n✓ 25% fewer messages vs many-to-many", 
+                 fillcolor="#DDA0DD", shape=box];
+        efficiency [label="✓ 6 vs 8 messages (25% savings)\n✓ Better than 1-to-1 fault tolerance\n✓ Smart redundancy allocation", 
+                   fillcolor="#98FB98", shape=box];
+    }
+    
+    // Message flow metrics
+    subgraph cluster_metrics {
+        label="Message Flow (Γ=4, Critical Edge Protection)";
+        style="rounded,filled";
+        fillcolor="#FFF8DC";
+        color="#B8860B";
+        
+        metrics [label="• SHRED messages: 6 total\n  - Critical (1,4): 2×2 = 4 msgs\n  - Normal (2,3): 1×2 = 2 msgs\n• RELAY_SHRED: 6×3 = 18 msgs\n• Efficiency: 75% of many-to-many", 
+                fillcolor="#F5DEB3", shape=box];
+    }
+    
+    // Invisible edges for layout
+    leader -> pattern_label [style=invis];
+    pattern_label -> relay1 [style=invis];
+    strategy -> benefits -> efficiency [style=invis];
+}
