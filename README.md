@@ -53,6 +53,9 @@ What it shows: The theoretical basis and formal verification
 
 Shows: 3-phase process (Leader→Relays→Nodes→Reconstruction)
 
+<img width="1056" height="784" alt="image" src="https://github.com/user-attachments/assets/4d48fc9e-2a19-4f0f-b3c9-0572f9ba1c5c" />
+
+
 ### Rotor overview (One To One)
 
 - Shows: 3-phase process (Leader→Relays→Nodes→Reconstruction)
@@ -62,6 +65,13 @@ Shows: 3-phase process (Leader→Relays→Nodes→Reconstruction)
 ![alt text](Rotor_block_propagation/rotor_one-to-one/diagrams/rotor_protocol_flow.png)
 
 ![alt text](Rotor_block_propagation/rotor_one-to-one/coverage.png)
+
+To Test Byzantine Behavior:
+Change your config to:
+```
+CONSTANTS
+    MaxFailures = 1    (* Allow 1 Byzantine node *)
+```
 
 ---
 
@@ -86,6 +96,13 @@ Key benefit: Smart selective redundancy - protect what's critical, optimize what
 
 ![alt text](Rotor_block_propagation/rotor_one-to-many/coverage.png)
 
+To Test Byzantine Behavior:
+Change your config to:
+```
+CONSTANTS
+    MaxFailures = 1    (* Allow 1 Byzantine node *)
+```
+
 ---
 
 ### Rotor overview (Many To Many)
@@ -102,6 +119,13 @@ Numbers: 8 SHRED messages + 24 RELAY_SHRED messages for a 3-node network with 4 
 ![alt text](Rotor_block_propagation/rotor_many-to-many/diagrams/many_to_many_rotor_protocol.svg)
 
 ![alt text](Rotor_block_propagation/rotor_many-to-many/coverage.png)
+
+To Test Byzantine Behavior:
+Change your config to:
+```
+CONSTANTS
+    MaxFailures = 1    (* Allow 1 Byzantine node *)
+```
 
 ---
 <br><br>
