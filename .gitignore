@@ -2,8 +2,6 @@
 states/
 *.log
 
-# White-paper 
-*.pdf
 
 # Temporary files
 *.tmp
